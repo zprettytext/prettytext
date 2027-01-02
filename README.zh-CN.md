@@ -191,15 +191,19 @@ prettytext/
 
 主仓库构建依赖以下公开子模块，默认分支均为 `main`：
 
-- [zprettytext/zprettyui](https://github.com/zprettytext/zprettyui) — UI 组件与 elements 集成
-- [zprettytext/contour](https://github.com/zprettytext/contour) — 终端模拟器
-- [zprettytext/corehost](https://github.com/zprettytext/corehost) — ConPTY / corehost 后端
+| 子模块 | 说明 |
+| --- | --- |
+| [zprettytext/zprettyui](https://github.com/zprettytext/zprettyui) | PrettyText UI 组件与 elements 集成 |
+| [zprettytext/contour](https://github.com/zprettytext/contour) | Fork 自 [contour-terminal/contour](https://github.com/contour-terminal/contour) 的 PrettyText 终端模拟器 |
+| [zprettytext/corehost](https://github.com/zprettytext/corehost) | Fork 自 [YexuanXiao/corehost](https://github.com/YexuanXiao/corehost) 的 PrettyText ConPTY / conhost 后端 |
+
+> **Fork 说明：** `zprettytext/contour` fork 自 [contour-terminal/contour](https://github.com/contour-terminal/contour)，`zprettytext/corehost` fork 自 [YexuanXiao/corehost](https://github.com/YexuanXiao/corehost)。两个 fork 在上游基础上加入了 PrettyText 专用的 Windows 集成与构建适配。上游项目相互独立，与 PrettyText 无隶属关系。
 
 `webapp` 独立发布在 [zprettytext/webapp](https://github.com/zprettytext/webapp)。
 
 ## 说明与致谢
 
-- 终端能力基于 contour 及其依赖项目，ConPTY 后端基于 Windows Terminal / corehost 相关开源实现。
+- 终端能力使用 [contour-terminal/contour](https://github.com/contour-terminal/contour) 的 PrettyText fork；ConPTY 后端使用 [YexuanXiao/corehost](https://github.com/YexuanXiao/corehost) 的 PrettyText fork（一个独立从零实现的 Windows conhost 替代实现）。
 - UI 控件与布局使用了 elements、yoga 等开源项目；语法高亮基于 tree-sitter 及社区 grammar；Markdown 渲染基于 md4c 等项目。
 - 第三方组件的版权与许可归各自作者所有，详见对应源码目录中的 LICENSE 文件。
 - 发布包使用 GitHub Actions 自动构建；如需启用代码签名或同步到自建更新服务器，请在仓库 Secrets 中配置证书与部署凭据后扩展 `release.yml`。

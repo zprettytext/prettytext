@@ -191,15 +191,19 @@ prettytext/
 
 The main build depends on the following public submodules (all use `main` as the default branch):
 
-- [zprettytext/zprettyui](https://github.com/zprettytext/zprettyui) — UI components and elements integration
-- [zprettytext/contour](https://github.com/zprettytext/contour) — terminal emulator
-- [zprettytext/corehost](https://github.com/zprettytext/corehost) — ConPTY / corehost backend
+| Submodule | Description |
+| --- | --- |
+| [zprettytext/zprettyui](https://github.com/zprettytext/zprettyui) | PrettyText UI components and elements integration |
+| [zprettytext/contour](https://github.com/zprettytext/contour) | PrettyText fork of [contour-terminal/contour](https://github.com/contour-terminal/contour), the terminal emulator |
+| [zprettytext/corehost](https://github.com/zprettytext/corehost) | PrettyText fork of [YexuanXiao/corehost](https://github.com/YexuanXiao/corehost), the ConPTY / conhost backend |
+
+> **Fork notice:** `zprettytext/contour` is forked from [contour-terminal/contour](https://github.com/contour-terminal/contour), and `zprettytext/corehost` is forked from [YexuanXiao/corehost](https://github.com/YexuanXiao/corehost). Both forks contain PrettyText-specific Windows integration and build changes on top of upstream. The upstream projects are independent and are not affiliated with PrettyText.
 
 The web apps are published separately at [zprettytext/webapp](https://github.com/zprettytext/webapp).
 
 ## Notes and Credits
 
-- Terminal support is based on contour and its dependencies; the ConPTY backend is based on Windows Terminal / corehost open-source implementations.
+- Terminal support uses the PrettyText fork of [contour-terminal/contour](https://github.com/contour-terminal/contour). The ConPTY backend uses the PrettyText fork of [YexuanXiao/corehost](https://github.com/YexuanXiao/corehost), an independent from-scratch reimplementation of Windows conhost.
 - UI controls and layout use elements, yoga, and other open-source projects; syntax highlighting uses tree-sitter and community grammars; Markdown rendering uses md4c and related projects.
 - Copyrights and licenses of third-party components belong to their respective authors. See the LICENSE files in the corresponding source directories.
 - Release packages are built automatically with GitHub Actions. To enable code signing or synchronization to a self-hosted update server, configure certificates and deployment credentials in repository Secrets and extend `release.yml`.
