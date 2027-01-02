@@ -1,5 +1,7 @@
 # PrettyText
 
+**简体中文 | [English](README.en.md)**
+
 PrettyText 是一款面向 Windows 的 **编辑器 × 终端 × 文件工具** 一体化桌面工作台。它把文本/代码编辑、CMD/PowerShell 终端、文件树、全局搜索、便签和扩展应用收进同一个窗口，适合需要频繁查看日志、修改配置、执行命令和检索文件的开发者与日常用户。
 
 - 项目主页：<https://github.com/zprettytext/prettytext>
