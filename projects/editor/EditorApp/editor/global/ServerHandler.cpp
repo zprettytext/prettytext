@@ -374,10 +374,7 @@ void ServerHandler::checkForNewVersion()
     }
 
     std::string requestId;
-    std::string installType = "Public";
-    if (!IsPublicInstall()) {
-        installType = "Zoom";
-    }
+    const std::string installType = "Public";
     LOG(INFO) << __FUNCTION__ << " installType: " << installType;
 
     AriaDowloadMgr::getInstance().Get(L"https://prettytext.cc/update/latest", {}, requestId,

@@ -103,7 +103,6 @@ Section -Post
 
   WriteRegStr HKCU "${PRODUCT_DIR_REGKEY}" "" "$INSTDIR\PrettyText.exe"
   WriteRegStr HKCU "${PRODUCT_DIR_REGKEY}" "InstallDir" "$INSTDIR"
-  WriteRegStr HKCU "${PRODUCT_DIR_REGKEY}" "InstallType" "${INSTTYPE}"
   WriteRegStr HKCU "${PRODUCT_DIR_REGKEY}" "PackType" "${PACKTYPE}"
 
 

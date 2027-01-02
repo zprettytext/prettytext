@@ -335,7 +335,7 @@ prettytext-plugin/tree-sitter/v15/
       .tmp\                     # 下载/解压中的临时目录
 ```
 
-- 同一用户下 Zoom / Public 共用缓存。
+- 同一用户下共用缓存。
 - 版本化目录便于回滚与 GC。
 - 安装脚本卸载时需清理：`RMDir /r "$LOCALAPPDATA\PrettyTextPlugins"`（见第 7 节）。
 
@@ -406,7 +406,7 @@ prettytext-plugin/tree-sitter/v15/
 | **Full 包** | 客户端 + 全部语言插件（预置到插件缓存目录） | 企业 / 离线 / 内网 |
 
 - 两个包由同一 build 产物生成，NSIS 用不同 define 区分（如 `/DPACKTYPE=Min|Full`）。
-- **不要复用现有 `INSTTYPE`**：它当前表示发布渠道（Zoom / Public）。Min/Full 是正交维度，建议新增 `PACKTYPE`。
+- Min/Full 通过 NSIS 的 `/DPACKTYPE=Min|Full` 区分。
 - Full 包需把插件写入 `%LOCALAPPDATA%\PrettyTextPlugins\`（而非 `$INSTDIR`），使其免于更新清空：
   ```
   SetOutPath "$LOCALAPPDATA\PrettyTextPlugins\python\0.25.0-1"
@@ -416,11 +416,11 @@ prettytext-plugin/tree-sitter/v15/
 
 ### 7.2 自动更新
 
-现有 `ServerHandler::checkForNewVersion()` 请求 `https://prettytext.cc/update/latest`，返回 `Zoom/Public` 两键。加入 Min/Full 后建议：
+现有 `ServerHandler::checkForNewVersion()` 请求 `https://prettytext.cc/update/latest`，返回 `Public` 键。加入 Min/Full 后建议：
 
 - 注册表记录安装时的 `PackType`；
-- `latest.json` 扩展为四键（`ZoomMin/ZoomFull/PublicMin/PublicFull`）或嵌套 `{Zoom:{Min,Full},Public:{...}}`；
-- 客户端按 `InstallType + PackType` 选对应更新包；
+- `latest.json` 的 `Public` 下提供 Min/Full 两键：`{Public:{version,releaseNotes,Min,Full}}`；
+- 客户端按 `PackType` 选对应更新包；
 - Min 用户更新只下 Min 包；Full 用户下 Full 包。
 - 允许用户在设置里切换（Min↔Full），切换即触发一次对应包安装。
 
@@ -512,7 +512,7 @@ manifest 不携带 `baseline` 标记：是否随包发布由安装包内容决�
 | 2 | 是否后台预热 top-N | 建议启用，默认 `c, cpp, python, javascript` |
 | 3 | 查询编排放 manifest 还是代码 | 建议 manifest 为主 + 内置 catalog 兜底 |
 | 4 | Full 包插件写入位置 | `%LOCALAPPDATA%\PrettyTextPlugins`（免更新清空） |
-| 5 | Min/Full 与 Zoom/Public 的组合与更新键 | 4 键或嵌套 JSON |
+| 5 | Min/Full 与更新键 | `Public` 下包含 Min/Full 两键 |
 | 6 | 是否启用 pinned catalog | 建议启用（可复现） |
 | 7 | 是否直接拆 per-language vcxproj | 建议直接拆到位 |
 
@@ -562,9 +562,9 @@ manifest 不携带 `baseline` 标记：是否随包发布由安装包内容决�
      `ClearLastInstall` 更新前把 `tree-sitter-plugin` 移出再还原，避免更新丢插件；卸载随 `$INSTDIR` 清理；
      安装根目录只保留 `TreeSitterCore.dll`；`release_to_github.py` 发布前会清掉发布目录里遗留的根级 `TreeSitter*.dll`，
      `verify_syntax_plugins.ps1` 会检测安装根目录的冗余 grammar DLL；
-  4. `release_prettytext.py`：**Public 和 Zoom 都出 Min + Full**（`prettytext_<ver>_min.exe` / `_full.exe`）；
-     `generate-latest.js` 对缺失的 Min/Full 容错（每个渠道至少一个即可）；
-     `generate-latest.js` 输出 `{Zoom|Public:{version,releaseNotes,Min,Full}}`；
+  4. `release_prettytext.py`：**Public 输出 Min + Full**（`prettytext_<ver>_min.exe` / `_full.exe`）；
+     `generate-latest.js` 对缺失的 Min/Full 容错（至少一个即可）；
+     `generate-latest.js` 输出 `{Public:{version,releaseNotes,Min,Full}}`；
      客户端按注册表 `PackType` 选更新包（`wintools::GetInstallPackType`）；NSIS 写 `PackType`；
   5. `server.js` 的 `/client/download/latest/:type` 兼容新旧格式。
      覆盖安装：`ClearLastInstall` 保留 `tree-sitter-plugin` 后会先删掉其顶层 `*.dll`，

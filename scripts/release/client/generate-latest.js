@@ -40,8 +40,8 @@ function readConfig(versionDir) {
 
   try {
     const config = JSON.parse(fs.readFileSync(configPath, 'utf-8'));
-    if (!config.install_type || !config.version) {
-      console.error(`❌ Invalid config.json: missing "install_type" or "version"`);
+    if (!config.version) {
+      console.error(`❌ Invalid config.json: missing "version"`);
       process.exit(1);
     }
     return config;
@@ -91,56 +91,38 @@ if (versions.length === 0) {
 
 versions.sort(compareVersions); // Sort by version descending
 
-// Group by install_type
-const latestByType = { Zoom: null, Public: null };
+const version = versions[0];
+const versionDir = path.join(releasesDir, version);
+const config = readConfig(versionDir);
 
-for (const version of versions) {
-  const versionDir = path.join(releasesDir, version);
-  const config = readConfig(versionDir);
+const noteFile = path.join(versionDir, `release-note_${version}.txt`);
+const releaseNotes = fs.existsSync(noteFile) ? fs.readFileSync(noteFile, 'utf-8') : '';
 
-  if (!latestByType[config.install_type]) {
-    latestByType[config.install_type] = { version, dir: versionDir };
-  }
-
-  if (latestByType.Zoom && latestByType.Public) break;
+const legacy = findInstaller(versionDir, version, null);
+let minFile = findInstaller(versionDir, version, 'min');
+let fullFile = findInstaller(versionDir, version, 'full');
+if (!minFile && !fullFile) {
+  minFile = legacy;
+  fullFile = legacy;
+}
+if (!minFile && !fullFile) {
+  console.error(`❌ Missing installer for ${version}`);
+  process.exit(1);
 }
 
-const finalResult = {};
+const entry = { version: config.version, installType: 'Public', releaseNotes };
+if (minFile) entry.Min = packageEntry(version, minFile);
+if (fullFile) entry.Full = packageEntry(version, fullFile);
 
-for (const [installType, data] of Object.entries(latestByType)) {
-  if (!data) continue;
+// Legacy flat fields (older clients) point at Full when present, else Min.
+const primary = entry.Full || entry.Min;
+entry.url = primary.url;
+entry.md5 = primary.md5;
 
-  const noteFile = path.join(data.dir, `release-note_${data.version}.txt`);
-  const releaseNotes = fs.existsSync(noteFile) ? fs.readFileSync(noteFile, 'utf-8') : '';
-
-  // Include whichever packages this release provides (Public ships Min+Full,
-  // Zoom ships Full only). Fall back to the legacy single installer.
-  const legacy = findInstaller(data.dir, data.version, null);
-  let minFile = findInstaller(data.dir, data.version, 'min');
-  let fullFile = findInstaller(data.dir, data.version, 'full');
-  if (!minFile && !fullFile) {
-    minFile = legacy;
-    fullFile = legacy;
-  }
-  if (!minFile && !fullFile) {
-    console.error(`❌ Missing installer for ${installType} ${data.version}`);
-    process.exit(1);
-  }
-
-  const entry = { version: data.version, installType, releaseNotes };
-  if (minFile) entry.Min = packageEntry(data.version, minFile);
-  if (fullFile) entry.Full = packageEntry(data.version, fullFile);
-
-  // Legacy flat fields (older clients) point at Full when present, else Min.
-  const primary = entry.Full || entry.Min;
-  entry.url = primary.url;
-  entry.md5 = primary.md5;
-
-  finalResult[installType] = entry;
-}
-
-// Top-level so every install type shares it; clients read it from here.
-finalResult['sync.server_url'] = SYNC_SERVER_URL;
+const finalResult = {
+  Public: entry,
+  'sync.server_url': SYNC_SERVER_URL,
+};
 
 fs.writeFileSync(latestJsonPath, JSON.stringify(finalResult, null, 2), 'utf-8');
-console.log('✅ latest.json generated (Min/Full per install type, legacy fallback)');
+console.log('✅ latest.json generated (Min/Full, legacy fallback)');

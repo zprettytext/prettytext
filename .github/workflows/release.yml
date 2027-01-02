@@ -138,7 +138,7 @@ jobs:
             --version $env:VERSION
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-          python scripts/release_prettytext.py $env:VERSION 1 `
+          python scripts/release_prettytext.py $env:VERSION `
             --bin-path "release/PrettyText" `
             --no-latest `
             --no-sync

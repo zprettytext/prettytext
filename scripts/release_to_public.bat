@@ -43,7 +43,7 @@ if %ERRORLEVEL% NEQ 0 exit /b %ERRORLEVEL%
 python "%REPO_ROOT%\scripts\release_to_github.py" --src_folder "%REPO_ROOT%\bin\FinalRelease\x64" --version %VERSION%
 if %ERRORLEVEL% NEQ 0 exit /b %ERRORLEVEL%
 
-python "%REPO_ROOT%\scripts\release_prettytext.py" %VERSION% 1
+python "%REPO_ROOT%\scripts\release_prettytext.py" %VERSION%
 if %ERRORLEVEL% NEQ 0 exit /b %ERRORLEVEL%
 
 echo [OK] all done

@@ -1,24 +1,11 @@
 import os
-import re
 import shutil
-import subprocess
-import json
 import sys
 import argparse
 from pathlib import Path
 from datetime import datetime
 
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def get_changeset_from_file(file_path):
-    try:
-        with open(file_path, 'r') as file:
-            file_content = json.load(file)
-        #matches = re.findall(r'changeset\[\]\s*=\s*L"([^"]+)"', file_content)
-        return file_content["commit_id"]
-    except Exception as e:
-        return None
 
 
 def copy_files_by_extension(source_dir, destination_dir, extension):
@@ -28,22 +15,6 @@ def copy_files_by_extension(source_dir, destination_dir, extension):
                 source_file_path = os.path.join(root, file)
                 destination_file_path = os.path.join(destination_dir, file)
                 shutil.copy2(source_file_path, destination_file_path)
-
-def get_current_changeset(directory):
-    try:
-        output = subprocess.check_output(['git', '-C', directory, 'log', '-1', '--pretty=format:%H'])
-        changeset = output.decode('utf-8').strip()
-        return changeset
-    except subprocess.CalledProcessError:
-        print("Error: Unable to get current changeset.")
-        return None
-
-def run_git_command(command):
-    try:
-        result = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding="utf-8", errors="replace", check=True)
-        print(f"Git command executed successfully:\n{result.stdout}")
-    except subprocess.CalledProcessError as e:
-        print(f"Git command failed with error:\n{e.stderr}")
 
 # build_prettytext.py writes this header right before MSBuild, so it marks the build start time.
 build_stamp_path = ROOT / "include" / "PrettyUtils" / "PrettyVersion.h"
@@ -172,9 +143,8 @@ def copy_files(source_folder, destination_folder, files_to_copy, destination_onl
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Deploy and optionally sign binaries.")
-    parser.add_argument("--sign", action="store_true", help="Sign all exe files after copying")
-    parser.add_argument("--src_folder", type=str, default=str(ROOT / "bin" / "Release" / "x64"), help="Source folder for binaries")
+    parser = argparse.ArgumentParser(description="Deploy release binaries for packaging.")
+    parser.add_argument("--src_folder", type=str, default=str(ROOT / "bin" / "FinalRelease" / "x64"), help="Source folder for binaries")
     parser.add_argument("--dest-folder", type=str, default=None, help="Staging folder for release binaries")
     parser.add_argument("--contour-bin", type=str, default=None,
                         help="Folder holding the contour-built terminal.dll (default: derived from --src_folder)")
@@ -186,7 +156,7 @@ def main():
     if args.dest_folder:
         destination_folder = str(Path(args.dest_folder).resolve())
     else:
-        destination_folder = str(ROOT / "release" / ("prettytext_gitee" if args.sign else "PrettyText"))
+        destination_folder = str(ROOT / "release" / "PrettyText")
     Path(destination_folder).mkdir(parents=True, exist_ok=True)
 
     # 由本工程构建产出，必须存在且必须比版本头文件新
@@ -242,7 +212,7 @@ def main():
         "libcurl.dll",
         "OpenConsole.exe",
         # In-process ConPTY provider that terminal.dll loads by name. Copied
-        # into the build output by release_to_{public,zoom}.bat.
+        # into the build output by release_to_public.bat.
         "conpty_inproc.dll",
         "sqlite3.dll",
         "tinyxml2.dll",
@@ -344,54 +314,6 @@ def main():
     copy_files_by_extension(source_folder, dist_version_dir, ".pdb")
     copy_files_by_extension(source_folder, dist_version_dir, ".exe")
     copy_files_by_extension(source_folder, dist_version_dir, ".dll")
-
-    # 如果开启签名参数，执行 sign.bat
-    if args.sign:
-        print("Signing enabled. Running sign.bat for exe files...")
-        dir_info = os.walk(destination_folder)
-        for path, dir_list, file_list in dir_info:
-            for file_name in file_list:
-                if file_name in files_to_copy and file_name.endswith(".exe"):
-                    full_path = os.path.join(path, file_name)
-                    print(f"Signing {full_path}")
-                    # `call` runs the batch file in the same cmd and keeps its exit
-                    # code: a failed signature must abort the release instead of
-                    # silently publishing unsigned binaries.
-                    result = subprocess.run(f'call sign.bat "{full_path}"', shell=True)
-                    if result.returncode != 0:
-                        print(f"[X] Signing failed (exit {result.returncode}): {full_path}")
-                        sys.exit(3)
-
-        webview_agent_folder = str(ROOT / "release" / "webview-agent")
-        if not copy_files(destination_folder, webview_agent_folder, files_to_copy, destination_only_files):
-            sys.exit(2)
-        os.replace(os.path.join(webview_agent_folder, "PrettyText.exe"),
-                   os.path.join(webview_agent_folder, "zWebView2Agent.exe"))
-    else:
-        print("Skipping signing step (no --sign parameter provided).")
-
-    git_folder = str(ROOT / "release" / "webview-agent")
-    remove_stale_artifacts(git_folder)
-    if args.sign:
-        # zWebView2Agent uses the same syntax loader, so it needs the same
-        # plugin tree. Drop legacy root-level grammars and replace the plugin
-        # directory wholesale to avoid mixing DLLs from an older build.
-        remove_stale_grammar_dlls(git_folder)
-        dest_plugins = os.path.join(git_folder, plugin_dir)
-        if os.path.isdir(dest_plugins):
-            shutil.rmtree(dest_plugins)
-        if not copy_files(destination_folder, git_folder, [plugin_dir], ()):
-            sys.exit(2)
-
-        git_commands = [
-            ["git", "-C", git_folder, "status"],
-            ["git", "-C", git_folder, "add", "."],
-            ["git", "-C", git_folder, "commit", "-m", "up", "-a"],
-            ["git", "-C", git_folder, "push"]
-        ]
-    
-        for cmd in git_commands:
-            run_git_command(cmd)
 
 if __name__ == "__main__":
     main()

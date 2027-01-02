@@ -60,10 +60,8 @@ def create_portable_zip(source_dir: Path, pack_type: str, target_path: Path, ver
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Build PrettyText installers with NSIS.")
+    parser = argparse.ArgumentParser(description="Build PrettyText installers and portable archives with NSIS.")
     parser.add_argument("version", help="Version number, e.g. 0.7.5.390")
-    parser.add_argument("install_type", nargs="?", default="1",
-                        help="0 = Zoom, 1 = Public (default: 1)")
     parser.add_argument("--bin-path", default=None,
                         help="Staging folder with release binaries")
     parser.add_argument("--out-dir", default=None,
@@ -75,14 +73,11 @@ def main():
     args = parser.parse_args()
 
     version = args.version
-    is_public = args.install_type == "1"
-    install_type = "Public" if is_public else "Zoom"
-    install_flag = "/DINSTTYPE=Public" if is_public else "/DINSTTYPE=Zoom"
 
     if args.bin_path:
         bin_path = Path(args.bin_path).resolve()
     else:
-        bin_path = ROOT / "release" / ("PrettyText" if is_public else "prettytext_gitee")
+        bin_path = ROOT / "release" / "PrettyText"
     if not bin_path.is_dir():
         print(f"[X] staging folder not found: {bin_path}")
         return 2
@@ -112,7 +107,6 @@ def main():
         print(f"[*] Calling makensis for {pack_type} ...")
         cmd = [
             makensis,
-            install_flag,
             f"/DPACKTYPE={pack_type}",
             f"/DF_PATH={bin_path}",
             f"/DPRODUCT_VERSION={version}",
@@ -147,7 +141,6 @@ def main():
 
     config = {
         "version": version,
-        "install_type": install_type,
         "packages": [pack for pack, _, _ in packages],
     }
     (target_folder / "config.json").write_text(

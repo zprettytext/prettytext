@@ -536,35 +536,6 @@ bool IsPublicInstall()
 #else
     return true;
 #endif
-#if 0
-  static int installType = -1;
-  if (installType >= 0)
-  {
-    return installType == 0;
-  }
-
-  HKEY hKey;
-  std::string value;
-  char buffer[256];
-  DWORD bufferSize = sizeof(buffer);
-  
-  if (RegOpenKeyExA(HKEY_CURRENT_USER, "Software\\Microsoft\\Windows\\CurrentVersion\\PrettyText", 0,
-        KEY_READ, &hKey)
-      == ERROR_SUCCESS) {
-    if (RegQueryValueExA(hKey, "InstallType", nullptr, nullptr, (LPBYTE)buffer, &bufferSize) == ERROR_SUCCESS) {
-      if (std::string(buffer) == "Zoom")
-      {
-        installType = 1;
-      }
-      else
-      {
-         installType == 0;
-      }
-    }
-    RegCloseKey(hKey);
-  }
-  return installType == 0;
-#endif
 }
 
 std::string GetInstallPackType()
