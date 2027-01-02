@@ -1,7 +1,7 @@
 # Local overlay port: pins WebView2 SDK to 1.0.4258.31 (newer than the version
-# shipped by the vcpkg baseline at D:/work/thirdparty/vcpkg).
+# shipped by the vcpkg baseline at <vcpkg-root>).
 # Install with:
-#   vcpkg install webview2:x64-windows --overlay-ports=D:/work/prettytext/3rdparty/vcpkg-ports
+#   vcpkg install webview2:x64-windows --overlay-ports=<repo>/3rdparty/vcpkg-ports
 if(VCPKG_TARGET_IS_UWP)
     vcpkg_check_linkage(ONLY_DYNAMIC_LIBRARY)
 endif()

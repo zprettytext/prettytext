@@ -68,9 +68,9 @@ python release_to_github.py --src_folder <源目录> --version <版本号> [--si
 |------|------|
 | ① 清理旧产物 | 删除 `removed_artifacts` 中列出的历史文件（改名/下线的 exe/pdb，以及 `jsoncpp.dll`、`wpty.dll` 等遗留依赖），避免被 NSIS 的 `*.dll`/`*.exe` 通配打到安装包里 |
 | ② 校验并拷贝主文件 | 先检查产物是否比 `PrettyVersion.h` 新、是否齐全，再把 DLL/EXE/资源文件列表从源目录拷贝到目标发布目录 |
-| ③ 收集 PDB | 从 `--src_folder` 递归查找所有 `.pdb` 文件，拷贝到 `D:/work/release/pdb/<版本号>/` |
+| ③ 收集 PDB | 从 `--src_folder` 递归查找所有 `.pdb` 文件，拷贝到 `<repo>/release/pdb/<版本号>/` |
 | ④ 签名（可选） | 若附带 `--sign`，对目标目录中所有 `.exe` 调用 `sign.bat` 逐个签名（`.dll` 不再签名）；任一文件签名失败立即中止发布 |
-| ⑤ WebView2Agent（仅签名模式） | 将签名后的文件拷贝到 `D:/work/release/webview-agent/` 并重命名 `PrettyText.exe` → `zWebView2Agent.exe`；清掉根目录遗留的旧 grammar DLL，并同步 `tree-sitter-plugin/` 插件目录 |
+| ⑤ WebView2Agent（仅签名模式） | 将签名后的文件拷贝到 `<repo>/release/webview-agent/` 并重命名 `PrettyText.exe` → `zWebView2Agent.exe`；清掉根目录遗留的旧 grammar DLL，并同步 `tree-sitter-plugin/` 插件目录 |
 | ⑥ Git 提交（仅签名模式） | 对 `webview-agent` 目录执行 `git add .` → `git commit -m "up"` → `git push` |
 
 **两个入口的关键差异：**
@@ -79,7 +79,7 @@ python release_to_github.py --src_folder <源目录> --version <版本号> [--si
 |---|---|---|
 | `--src_folder` | `bin/FinalRelease/x64` | `bin/Release/x64` |
 | `--sign` | ❌ 不带 | ✅ 带 `--sign` |
-| 目标目录 | `D:/work/release/PrettyText` | `D:/work/release/prettytext_gitee` |
+| 目标目录 | `<repo>/release/PrettyText` | `<repo>/release/prettytext_gitee` |
 | WebView2Agent | ❌ 不处理 | ✅ 拷贝并重命名 |
 | Git 推送 | ❌ 不推送 | ✅ 推送到 webview-agent 仓库 |
 
@@ -102,17 +102,17 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 > 重构前遗留的 `TreeSitter*.dll`（`TreeSitterCore.dll` 保留），它们已不被语法加载器使用。
 
 > **预编译依赖说明：** `WebView2Loader.dll` / `minizip.dll` 是延迟加载（delay-load）依赖，vcpkg applocal 不会自动拷贝。
-> 两个入口 `.bat` 在 MSBuild 成功后会从 `D:\work\thirdparty\vcpkg\installed\x64-windows\bin` 手动复制到输出目录，
+> 两个入口 `.bat` 在 MSBuild 成功后会从 `<vcpkg-root>\installed\x64-windows\bin` 手动复制到输出目录，
 > 再由本脚本统一分发（依赖缺失时脚本会拒绝发布）。
 
 > **WebView2 SDK 版本说明：** 客户端实际编译使用的是 vcpkg 的 `webview2` 包
-> （`D:\work\thirdparty\vcpkg\installed\x64-windows\include\WebView2.h`），而非仓库内的 `3rdparty/webview2`（已删除）。
+> （`<vcpkg-root>\installed\x64-windows\include\WebView2.h`），而非仓库内的 `3rdparty/webview2`（已删除）。
 > vcpkg baseline 自带的 SDK 版本较旧，项目通过本地 overlay port `3rdparty/vcpkg-ports/webview2` 固定到较新的 SDK。
 > 升级或重装时**必须带 `--overlay-ports`**，否则会退回 vcpkg baseline 的版本：
 >
 > ```batch
-> D:\work\thirdparty\vcpkg\vcpkg.exe upgrade webview2:x64-windows ^
->   --overlay-ports=D:\work\prettytext\3rdparty\vcpkg-ports --no-dry-run
+> <vcpkg-root>\vcpkg.exe upgrade webview2:x64-windows ^
+>   --overlay-ports=<repo>\3rdparty\vcpkg-ports --no-dry-run
 > ```
 >
 > 升级 overlay 端口版本时，需同步更新 `3rdparty/vcpkg-ports/webview2/vcpkg.json` 的 `version`
@@ -132,10 +132,10 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 
 | 步骤 | 说明 |
 |------|------|
-| ① 确定类型 | `0` → Zoom：`/DINSTTYPE=Zoom`，bin 源 = `D:/work/release/prettytext_gitee` |
-|  | `1` → Public：`/DINSTTYPE=Public`，bin 源 = `D:/work/release/PrettyText` |
+| ① 确定类型 | `0` → Zoom：`/DINSTTYPE=Zoom`，bin 源 = `<repo>/release/prettytext_gitee` |
+|  | `1` → Public：`/DINSTTYPE=Public`，bin 源 = `<repo>/release/PrettyText` |
 | ② 调用 NSIS | `makensis.exe /DINSTTYPE=Zoom/Public /DF_PATH=<bin源> /DPRODUCT_VERSION=<版本> prettytext_install.nsi` |
-| ③ 拷贝安装包 | 将生成的 `PrettyTextInstaller.exe` 重命名为 `prettytext_<版本>.exe` 放入 `D:/work/update/update-server/releases/<版本>/` |
+| ③ 拷贝安装包 | 将生成的 `PrettyTextInstaller.exe` 重命名为 `prettytext_<版本>.exe` 放入 `update-server/releases/<版本>/` |
 | ④ 拷贝发布说明 | 将 `scripts/release-note.txt` 拷贝为 `release-note_<版本>.text` |
 | ⑤ 写入配置 | 生成 `config.json`（含 version、install_type） |
 | ⑥ Git 发布 | 在 `releases` 目录执行 `git add` → `git commit -m "up"` → `git push` |
@@ -174,8 +174,8 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 │  ⑦ 分发编译产物：                                                │
 │     python release_to_github.py                                 │
 │     --src_folder bin/FinalRelease/x64 --version %VERSION%       │
-│     → 拷贝到 D:/work/release/PrettyText/                         │
-│     → PDB 归档到 D:/work/release/pdb/<version>/                  │
+│     → 拷贝到 <repo>/release/PrettyText/                         │
+│     → PDB 归档到 <repo>/release/pdb/<version>/                  │
 │     → ❌ 不签名，不处理 WebView2Agent                            │
 │                                                                 │
 │  ⑧ 生成安装包并发布：                                            │
@@ -213,7 +213,7 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 │  ⑦ 分发编译产物 + 签名：                                         │
 │     python release_to_github.py --sign                          │
 │     --src_folder bin/Release/x64 --version %VERSION%            │
-│     → 拷贝到 D:/work/release/prettytext_gitee/                   │
+│     → 拷贝到 <repo>/release/prettytext_gitee/                   │
 │     → 对 exe 逐个调用 sign.bat 签名                              │
 │     → 拷贝到 webview-agent/ 并重命名 PrettyText.exe             │
 │     → Git push webview-agent                                    │
@@ -236,7 +236,7 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 |------|---|---|
 | **MSBuild 配置** | `FinalRelease \| x64` | `Release \| x64` |
 | **源目录** | `bin/FinalRelease/x64` | `bin/Release/x64` |
-| **发布目标目录** | `D:/work/release/PrettyText` | `D:/work/release/prettytext_gitee` |
+| **发布目标目录** | `<repo>/release/PrettyText` | `<repo>/release/prettytext_gitee` |
 | **签名** | 不签名 | 签名（`--sign`） |
 | **WebView2Agent** | 不处理 | 拷贝并重命名为 `zWebView2Agent.exe` |
 | **NSIS 安装类型** | `/DINSTTYPE=Public` | `/DINSTTYPE=Zoom` |
@@ -248,16 +248,16 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 
 | 路径 | 说明 |
 |------|------|
-| `D:/work/prettytext/` | 项目根目录 |
-| `D:/work/prettytext/include/PrettyUtils/PrettyVersion.h` | 由 `build_prettytext.py` 生成的版本头文件 |
-| `D:/work/prettytext/build/PrettyText_New.sln` | VS 解决方案 |
-| `D:/work/prettytext/install/prettytext_install.nsi` | NSIS 安装脚本 |
-| `D:/work/prettytext/install/PrettyTextInstaller.exe` | NSIS 生成的安装包输出 |
-| `D:/work/release/PrettyText/` | Public 版编译产物 |
-| `D:/work/release/prettytext_gitee/` | Zoom 版编译产物（Gitee） |
-| `D:/work/release/pdb/<version>/` | PDB 归档目录 |
-| `D:/work/release/webview-agent/` | WebView2Agent 发布目录 |
-| `D:/work/update/update-server/releases/<version>/` | 更新服务器发布目录 |
+| `<repo>/` | 项目根目录 |
+| `<repo>/include/PrettyUtils/PrettyVersion.h` | 由 `build_prettytext.py` 生成的版本头文件 |
+| `<repo>/build/PrettyText_New.slnx` | VS 解决方案 |
+| `<repo>/install/prettytext_install.nsi` | NSIS 安装脚本 |
+| `<repo>/install/PrettyTextInstaller.exe` | NSIS 生成的安装包输出 |
+| `<repo>/release/PrettyText/` | Public 版编译产物 |
+| `<repo>/release/prettytext_gitee/` | Zoom 版编译产物（Gitee） |
+| `<repo>/release/pdb/<version>/` | PDB 归档目录 |
+| `<repo>/release/webview-agent/` | WebView2Agent 发布目录 |
+| `update-server/releases/<version>/` | 更新服务器发布目录 |
 | `D:/src/depot_tools/python3.bat` | Python3 启动器 |
 | `D:/Program Files/Microsoft Visual Studio/2022/Community/VC/Auxiliary/Build/vcvars64.bat` | VS 2022 环境 |
 

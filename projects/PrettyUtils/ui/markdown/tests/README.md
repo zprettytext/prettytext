@@ -35,7 +35,7 @@ back-edge ranking and nested/composite state machines are supported.
 ## Running
 
 ```
-# from D:/work/prettytext/projects/PrettyUtils/ui/markdown
+# from <repo>/projects/PrettyUtils/ui/markdown
 mdtest.bat
 ```
 

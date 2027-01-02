@@ -104,7 +104,7 @@ themes / syntax / frontmatter / footnotes / document / inline_style / utils
 There is a batch-based regression harness (no IDE project needed):
 
 ```
-# from D:/work/prettytext/projects/PrettyUtils/ui/markdown
+# from <repo>/projects/PrettyUtils/ui/markdown
 mdtest.bat         # compiles the module + tests/markdown_block_test.cpp, runs it
 ```
 
