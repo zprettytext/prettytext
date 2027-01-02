@@ -1,4 +1,4 @@
-<Solution>
+﻿<Solution>
   <Configurations>
     <BuildType Name="FinalRelease" />
     <BuildType Name="Release" />
@@ -137,6 +137,10 @@
       <Platform Project="x64" />
     </Project>
     <Project Path="../external/console/corehost/build/third_parties/libunicode/src/libunicode/unicode_ucd.vcxproj" Id="29dd4feb-5d81-30a8-abfe-3e0c248165c7">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/console/corehost/build/third_parties/libunicode/src/libunicode/unicode_tablegen.vcxproj" Id="a152da14-ff96-312d-a353-549848859845">
       <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
       <Platform Project="x64" />
     </Project>
