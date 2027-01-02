@@ -35,12 +35,17 @@ def find_vs_install() -> Path | None:
         "Microsoft Visual Studio" / "Installer" / "vswhere.exe"
     if vswhere.is_file():
         try:
+            base_cmd = [
+                str(vswhere), "-latest", "-products", "*",
+                "-requires", "Microsoft.VisualStudio.Component.VC.Tools.x86.x64",
+                "-property", "installationPath",
+            ]
             out = subprocess.check_output(
-                [str(vswhere), "-latest", "-products", "*",
-                 "-requires", "Microsoft.VisualStudio.Component.VC.Tools.x86.x64",
-                 "-property", "installationPath"],
+                base_cmd[:-2] + ["-version", "[17.0,18.0)", "-property", "installationPath"],
                 text=True,
             ).strip().splitlines()
+            if not out:
+                out = subprocess.check_output(base_cmd, text=True).strip().splitlines()
             if out:
                 return Path(out[0])
         except Exception:

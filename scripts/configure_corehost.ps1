@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Cmake = "cmake"
 )
 
@@ -11,11 +11,26 @@ if (-not (Test-Path (Join-Path $corehost "CMakeLists.txt"))) {
 }
 
 $vswhere = Join-Path ${env:ProgramFiles(x86)} "Microsoft Visual Studio\Installer\vswhere.exe"
-$vsPath = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+# The solution uses the v143 (VS 2022) toolset, so prefer VS 2022 even when a
+# newer Visual Studio is also installed on the machine/runner.
+$vsPath = & $vswhere -latest -version "[17.0,18.0)" -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+if (-not $vsPath) {
+    $vsPath = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+}
 if (-not $vsPath) {
     throw "Visual Studio with MSVC toolchain not found"
 }
-$vsPath = $vsPath.Trim()
+$vsPath = ($vsPath | Select-Object -First 1).Trim()
+$vsVersion = (& $vswhere -latest -version "[17.0,18.0)" -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationVersion)
+if (-not $vsVersion) {
+    $vsVersion = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationVersion
+}
+$vsMajor = [int]((($vsVersion | Select-Object -First 1).Trim()) -split '\.')[0]
+$generator = switch ($vsMajor) {
+    17 { "Visual Studio 17 2022" }
+    18 { "Visual Studio 18 2026" }
+    default { throw "Unsupported Visual Studio major version: $vsMajor" }
+}
 
 $dxc = Get-ChildItem (Join-Path ${env:ProgramFiles(x86)} "Windows Kits\10\bin\*\x64\dxc.exe") -ErrorAction SilentlyContinue |
     Sort-Object FullName -Descending | Select-Object -First 1
@@ -36,7 +51,7 @@ $buildDir = Join-Path $corehost "build"
 $vcvars = Join-Path $vsPath "VC\Auxiliary\Build\vcvars64.bat"
 
 $cmdLine = 'call "' + $vcvars + '" && "' + $cmakeExe + '" -S "' + $corehost + '" -B "' + $buildDir + '"' +
-    ' -G "Visual Studio 17 2022" -A x64' +
+    ' -G "' + $generator + '" -A x64' +
     ' -DPRETTYTEXT_BIN_DIR="' + $binDir + '"' +
     ' -DBUILD_TESTS=ON' +
     ' -DDXC_EXECUTABLE="' + $dxcPath + '"'

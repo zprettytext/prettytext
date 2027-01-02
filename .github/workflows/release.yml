@@ -48,6 +48,17 @@ jobs:
           }
           "VERSION=$version" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
+      - name: Cache vcpkg
+        uses: actions/cache@v4
+        with:
+          path: |
+            C:\vcpkg\installed
+            C:\vcpkg\packages
+            C:\vcpkg\downloads
+          key: vcpkg-${{ runner.os }}-${{ hashFiles('3rdparty/vcpkg-ports/**') }}
+          restore-keys: |
+            vcpkg-${{ runner.os }}-
+
       - name: Install vcpkg dependencies
         shell: pwsh
         run: |
@@ -103,9 +114,12 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
           $vswhere = Join-Path ${env:ProgramFiles(x86)} "Microsoft Visual Studio\Installer\vswhere.exe"
-          $vsPath = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          $vsPath = & $vswhere -latest -version "[17.0,18.0)" -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          if (-not $vsPath) {
+            $vsPath = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          }
           if (-not $vsPath) { throw "Visual Studio with MSVC toolchain not found" }
-          $msbuild = Join-Path $vsPath.Trim() "MSBuild\Current\Bin\MSBuild.exe"
+          $msbuild = Join-Path (($vsPath | Select-Object -First 1).Trim()) "MSBuild\Current\Bin\MSBuild.exe"
           & $msbuild "build\PrettyText_New.slnx" /t:Rebuild /p:Configuration=FinalRelease /p:Platform=x64 /m /v:minimal
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
