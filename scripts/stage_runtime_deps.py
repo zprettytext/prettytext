@@ -10,15 +10,21 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-VCPKG_RUNTIME_DLLS = [
-    "WebView2Loader.dll",
-    "minizip.dll",
-    "zlib1.dll",
-    "libcurl.dll",
-    "libcrypto-3-x64.dll",
-    "sqlite3.dll",
-    "tinyxml2.dll",
-    "zstd.dll",
+# Different vcpkg baselines/ports may name the same runtime DLLs differently
+# (e.g. zlib 1.3 -> zlib1.dll vs zlib 1.4 -> libz.dll, minizip.dll vs
+# libminizip.dll). Each entry is a list of accepted names; the required flag
+# controls whether at least one of them must exist.
+VCPKG_RUNTIME_DLL_GROUPS = [
+    (["WebView2Loader.dll"], True),
+    (["minizip.dll", "libminizip.dll"], True),
+    (["zlib1.dll", "libz.dll"], True),
+    (["libcurl.dll"], True),
+    (["libcrypto-3-x64.dll"], True),
+    (["sqlite3.dll"], True),
+    (["tinyxml2.dll"], True),
+    (["zstd.dll"], True),
+    # cpr is header-only/static in older releases and a DLL in newer ones.
+    (["cpr.dll"], False),
 ]
 
 CRT_DLLS = ["msvcp140.dll", "vcruntime140.dll", "vcruntime140_1.dll"]
@@ -73,6 +79,22 @@ def copy_required(src: Path, dst: Path, names: list[str], missing: list[str]) ->
         shutil.copy2(source, dst / name)
 
 
+def copy_runtime_groups(src: Path, dst: Path, missing: list[str]) -> None:
+    for candidates, required in VCPKG_RUNTIME_DLL_GROUPS:
+        copied_any = False
+        for name in candidates:
+            source = src / name
+            if source.is_file():
+                shutil.copy2(source, dst / name)
+                copied_any = True
+        if copied_any:
+            continue
+        if any((dst / name).is_file() for name in candidates):
+            continue
+        if required:
+            missing.append(f"{' or '.join(candidates)} (from {src})")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Stage PrettyText runtime dependencies.")
     parser.add_argument("--config", default="FinalRelease", choices=["Release", "FinalRelease"])
@@ -101,7 +123,7 @@ def main() -> int:
         return 2
     vcpkg_bin = vcpkg_root / "installed" / "x64-windows" / "bin"
     missing: list[str] = []
-    copy_required(vcpkg_bin, out_dir, VCPKG_RUNTIME_DLLS, missing)
+    copy_runtime_groups(vcpkg_bin, out_dir, missing)
 
     vs_install = Path(args.vs_install) if args.vs_install else find_vs_install()
     crt_dir = None

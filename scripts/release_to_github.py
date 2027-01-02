@@ -246,13 +246,30 @@ def main():
         "conpty_inproc.dll",
         "sqlite3.dll",
         "tinyxml2.dll",
-        "zlib1.dll",
         "zstd.dll",
         "WebView2Loader.dll",
         "7z.exe",
         "7z.dll",
-        "minizip.dll",
     ]
+
+    # vcpkg port versions may produce different runtime DLL names. Ship
+    # whichever naming scheme the current build staged.
+    runtime_dll_groups = [
+        ("minizip.dll", "libminizip.dll"),
+        ("zlib1.dll", "libz.dll"),
+        ("cpr.dll",),  # optional: older cpr builds are static/header-only
+    ]
+    for group in runtime_dll_groups:
+        present = [
+            name for name in group
+            if os.path.isfile(os.path.join(source_folder, name))
+        ]
+        if present:
+            prebuilt_assets.extend(present)
+        elif group != ("cpr.dll",):
+            print("[X] Refuse to release: missing runtime dependency, expected one of: "
+                  + ", ".join(group))
+            sys.exit(2)
 
     # 只存在于发布目录、不由构建产出的文件
     destination_only_files = []
