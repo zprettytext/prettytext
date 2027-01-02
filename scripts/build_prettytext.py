@@ -90,6 +90,6 @@ MAJOR.MINOR.TAG.DATE
 version_header_path.parent.mkdir(parents=True, exist_ok=True)
 with open(version_header_path, "w", encoding="utf-8") as f:
     f.write(version_header_content)
-print(f"[✔] 写入版本头文件: {version_header_path}")
+print(f"[OK] wrote version header: {version_header_path}")
 
 
