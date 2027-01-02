@@ -3,9 +3,60 @@ import json
 import shutil
 import subprocess
 import sys
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
+MIN_PLUGINS = ("TreeSitterJson.dll", "TreeSitterXml.dll", "TreeSitterMarkdown.dll")
+
+
+def create_portable_zip(source_dir: Path, pack_type: str, target_path: Path, version: str) -> bool:
+    """Create a portable archive that runs after extracting."""
+    if not (source_dir / "PrettyText.exe").is_file():
+        print(f"[X] portable source is missing PrettyText.exe: {source_dir}")
+        return False
+
+    root_files = sorted(
+        p for p in source_dir.iterdir()
+        if p.is_file() and (p.suffix.lower() in (".exe", ".dll") or p.name == "MSVC_Runtime_License.txt")
+    )
+    plugin_dir = source_dir / "tree-sitter-plugin"
+    if not plugin_dir.is_dir():
+        print(f"[X] portable source is missing plugin folder: {plugin_dir}")
+        return False
+
+    plugins = sorted(plugin_dir.glob("*.dll"))
+    if pack_type == "Min":
+        by_name = {p.name: p for p in plugins}
+        missing = [name for name in MIN_PLUGINS if name not in by_name]
+        if missing:
+            print(f"[X] portable Min package is missing plugins: {', '.join(missing)}")
+            return False
+        plugins = [by_name[name] for name in MIN_PLUGINS]
+    elif not plugins:
+        print(f"[X] portable Full package has no plugins in: {plugin_dir}")
+        return False
+
+    readme = (
+        "PrettyText portable package\r\n"
+        f"Version: {version}\r\n"
+        "\r\n"
+        "1. Extract this archive to any folder.\r\n"
+        "2. Run PrettyText.exe. No installation is required.\r\n"
+        "\r\n"
+        "User settings and data are stored under %APPDATA%\\prettytext.\r\n"
+        "Project: https://github.com/zprettytext/prettytext\r\n"
+    )
+
+    target_path.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(target_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+        for path in root_files:
+            zf.write(path, f"PrettyText/{path.name}")
+        for path in plugins:
+            zf.write(path, f"PrettyText/tree-sitter-plugin/{path.name}")
+        zf.writestr("PrettyText/README.txt", readme.encode("utf-8"))
+    return True
 
 
 def main():
@@ -47,6 +98,10 @@ def main():
         ("Min", "PrettyTextInstallerMin.exe", f"prettytext_{version}_min.exe"),
         ("Full", "PrettyTextInstallerFull.exe", f"prettytext_{version}_full.exe"),
     ]
+    portable_packages = [
+        ("Min", f"prettytext_{version}_min_portable.zip"),
+        ("Full", f"prettytext_{version}_full_portable.zip"),
+    ]
 
     makensis = shutil.which("makensis") or shutil.which("makensis.exe")
     if not makensis:
@@ -77,6 +132,12 @@ def main():
         target_installer_path = target_folder / target_name
         shutil.copy2(installer_output_path, target_installer_path)
         print(f"[OK] {pack_type} installer: {target_installer_path}")
+
+    for pack_type, target_name in portable_packages:
+        target_zip = target_folder / target_name
+        if not create_portable_zip(bin_path, pack_type, target_zip, version):
+            return 4
+        print(f"[OK] {pack_type} portable: {target_zip}")
 
     release_note = ROOT / "scripts" / "release-note.txt"
     if release_note.is_file():

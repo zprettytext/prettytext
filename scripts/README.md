@@ -13,7 +13,7 @@ scripts/
 ├── build_prettytext.py      # Step 1: 生成版本头文件 (PrettyVersion.h)
 ├── get_version.py           # 辅助：自动读取版本号并自增 build 号
 ├── release_to_github.py     # Step 2: 复制编译产物到发布目录 + 可选签名
-├── release_prettytext.py    # Step 3: 调用 NSIS 生成安装包 → 推送到更新服务器
+├── release_prettytext.py    # Step 3: 调用 NSIS 生成安装包与便携版压缩包
 ├── release-note.txt         # 发布说明模板（空文件）
 └── release/                 # 发布相关子目录
 ```
@@ -120,13 +120,15 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 
 ---
 
-### 4. `release_prettytext.py` — 安装包生成与发布
+### 4. `release_prettytext.py` — 安装包与便携版生成
 
-**调用方式：** `python release_prettytext.py <版本号> <安装类型>`
+**调用方式：** `python release_prettytext.py <版本号> <安装类型> [--bin-path ...] [--out-dir ...] [--no-latest] [--no-sync]`
 
 **参数说明：**
-- `版本号` — 如 `0.1.2.4`
+- `版本号` — 如 `0.7.5.390`
 - `安装类型` — `0` = Zoom 版，`1` = Public 版
+- `--bin-path` — 发布文件暂存目录，默认 `<repo>/release/PrettyText`（Public）或 `<repo>/release/prettytext_gitee`（Zoom）
+- `--out-dir` — 输出目录，默认 `<repo>/release/client`
 
 **流程：**
 
@@ -134,11 +136,11 @@ WebView2Loader.dll, 7z.exe, 7z.dll, minizip.dll, logo.ico
 |------|------|
 | ① 确定类型 | `0` → Zoom：`/DINSTTYPE=Zoom`，bin 源 = `<repo>/release/prettytext_gitee` |
 |  | `1` → Public：`/DINSTTYPE=Public`，bin 源 = `<repo>/release/PrettyText` |
-| ② 调用 NSIS | `makensis.exe /DINSTTYPE=Zoom/Public /DF_PATH=<bin源> /DPRODUCT_VERSION=<版本> prettytext_install.nsi` |
-| ③ 拷贝安装包 | 将生成的 `PrettyTextInstaller.exe` 重命名为 `prettytext_<版本>.exe` 放入 `update-server/releases/<版本>/` |
-| ④ 拷贝发布说明 | 将 `scripts/release-note.txt` 拷贝为 `release-note_<版本>.text` |
-| ⑤ 写入配置 | 生成 `config.json`（含 version、install_type） |
-| ⑥ Git 发布 | 在 `releases` 目录执行 `git add` → `git commit -m "up"` → `git push` |
+| ② 调用 NSIS | 生成 `prettytext_<版本>_min.exe` 与 `prettytext_<版本>_full.exe` |
+| ③ 生成便携版 | 打包 `prettytext_<版本>_min_portable.zip` 与 `prettytext_<版本>_full_portable.zip` |
+| ④ 拷贝发布说明 | 将 `scripts/release-note.txt` 拷贝为 `release-note_<版本>.txt` |
+| ⑤ 写入配置 | 生成 `config.json`（含 version、install_type、packages） |
+| ⑥ 可选步骤 | 生成 `latest.json`（未传 `--no-latest` 时）并同步更新服务器（未传 `--no-sync` 时） |
 
 ---
 

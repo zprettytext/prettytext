@@ -150,9 +150,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "v$env:VERSION"
-          $assets = Get-ChildItem "release/client/$env:VERSION" -Filter "prettytext_$($env:VERSION)_*.exe" |
-            ForEach-Object { $_.FullName }
-          if ($assets.Count -lt 2) { throw "Expected Min and Full installers" }
+          $installers = @(Get-ChildItem "release/client/$env:VERSION" -Filter "prettytext_$($env:VERSION)_*.exe")
+          $portables = @(Get-ChildItem "release/client/$env:VERSION" -Filter "prettytext_$($env:VERSION)_*_portable.zip")
+          if ($installers.Count -lt 2) { throw "Expected Min and Full installers" }
+          if ($portables.Count -lt 2) { throw "Expected Min and Full portable archives" }
+          $assets = @($installers + $portables | ForEach-Object { $_.FullName })
 
           gh release view $tag *> $null
           if ($LASTEXITCODE -ne 0) {
