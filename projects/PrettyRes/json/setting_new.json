@@ -1,0 +1,251 @@
+﻿{
+    "bottombar_collapsed": true,
+    "sidebar_collapsed": true,
+    "language": "system",
+    "custom_cmds": [],
+    "shortcut": {
+        "pick_color": "Ctrl+Alt+S",
+        "screenshot": "Ctrl+Alt+A"
+    },
+    "theme": "dark",
+    "debug": {
+        "keep_raw_dump": false
+    },
+    "languages": [
+        {
+            "allExt": "*.txt",
+            "ext": ".txt",
+            "name": "Text",
+            "trait": ""
+        },
+        {
+            "allExt": "*.c;*.cpp;*.cxx;*.h;*.cc;*.hpp;*.rc",
+            "blockNote": "/*,*/",
+            "compileCommand": "",
+            "ext": ".cpp",
+            "formatCommand": "",
+            "lineNote": "//",
+            "name": "C/C++",
+            "runCommand": "",
+            "setEnvironment": "",
+            "syntaxFile": "setting/language/cpp.json",
+            "trait": ""
+        },
+        {
+            "allExt": "CMakeLists.txt;*.cmake",
+            "blockNote": "#[[,]]#",
+            "ext": ".cmake",
+            "lineNote": "#",
+            "name": "CMake",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.rs",
+            "blockNote": "/*,*/",
+            "ext": ".rs",
+            "formatCommand": "",
+            "lineNote": "//",
+            "name": "Rust",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.py",
+            "ext": ".py",
+            "name": "Python",
+            "runCommand": "",
+            "syntaxFile": "setting/language/python.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.xml",
+            "blockNote": "<!--,-->",
+            "ext": ".xml",
+            "formatCommand": "xmllint.exe --format \"$full_path\"",
+            "name": "XML",
+            "syntaxFile": "setting/language/xml.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.yaml;*.yml",
+            "ext": ".yml",
+            "lineNote": "#",
+            "name": "YAML",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.php",
+            "compileCommand": "",
+            "ext": ".php",
+            "name": "PHP",
+            "runCommand": "",
+            "setEnvironment": "",
+            "syntaxFile": "setting/language/php.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.sql",
+            "ext": ".sql",
+            "name": "SQL",
+            "syntaxFile": "setting/language/sql.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.proto",
+            "ext": ".proto",
+            "name": "Protobuf",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.ps1;*.psm1;*.psd1",
+            "ext": ".ps1",
+            "name": "PowerShell",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.bat;*.cmd",
+            "ext": ".bat",
+            "name": "Batch",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.sh",
+            "compileCommand": "",
+            "ext": ".sh",
+            "name": "BASH",
+            "runCommand": "",
+            "setEnvironment": "",
+            "syntaxFile": "setting/language/bash.json",
+            "trait": "NOCASEVAR_TOPREDEF"
+        },
+        {
+            "allExt": "*.htm;*.html",
+            "ext": ".html",
+            "formatCommand": "nodejs_pipe",
+            "name": "HTML",
+            "syntaxFile": "setting/language/html.json",
+            "template": "",
+            "trait": "NOCASEVAR_TOPREDEF"
+        },
+        {
+            "allExt": "*.java",
+            "compileCommand": "",
+            "ext": ".java",
+            "name": "JAVA",
+            "runCommand": "",
+            "setEnvironment": "",
+            "syntaxFile": "setting/language/java.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.js;*.jsx;*.mjs;*.cjs",
+            "ext": ".js",
+            "formatCommand": "nodejs_pipe",
+            "name": "JAVASCRIPT",
+            "syntaxFile": "setting/language/javascript.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.ts;*.mts;*.cts",
+            "ext": ".ts",
+            "formatCommand": "nodejs_pipe",
+            "name": "TypeScript",
+            "syntaxFile": "setting/language/javascript.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.tsx",
+            "ext": ".tsx",
+            "formatCommand": "nodejs_pipe",
+            "name": "TSX",
+            "syntaxFile": "setting/language/javascript.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.vue",
+            "ext": ".vue",
+            "blockNote": "<!--,-->",
+            "name": "Vue",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.json",
+            "ext": ".json",
+            "formatCommand": "nodejs_pipe",
+            "name": "JSON",
+            "syntaxFile": "setting/language/json.json",
+            "trait": "NOCASEVAR_TOPREDEF"
+        },
+        {
+            "allExt": "*.md;*.markdown;*.mdown;*.mkd",
+            "ext": ".md",
+            "formatCommand": "",
+            "name": "Markdown",
+            "syntaxFile": "",
+            "trait": ""
+        },
+        {
+            "allExt": "*.css",
+            "ext": "*.css",
+            "formatCommand": "",
+            "name": "CSS",
+            "syntaxFile": "setting/language/css.json",
+            "trait": "NOCASEVAR_TOPREDEF"
+        },
+        {
+            "allExt": "*.mk",
+            "ext": ".mk",
+            "name": "MAKEFILE",
+            "syntaxFile": "setting/language/makefile.json",
+            "trait": ""
+        },
+        {
+            "allExt": "*.go",
+            "ext": ".go",
+            "name": "GO",
+            "syntaxFile": "setting/language/go.json",
+            "trait": "NOCASEVAR_TOPREDEF"
+        },
+        {
+            "allExt": "*.cs",
+            "ext": ".cs",
+            "name": "CSHARP",
+            "syntaxFile": "setting/language/csharp.json",
+            "trait": "NOCASEVAR_TOPREDEF"
+        },
+        {
+            "allExt": "*.gn;*.gni",
+            "ext": ".gn",
+            "name": "GN",
+            "syntaxFile": "setting/language/gn.json",
+            "trait": "NOCASEVAR_TOPREDEF"
+        },
+        {
+            "name": "htmlplaintext",
+            "syntaxFile": "setting/language/htmlplaintext.json",
+            "trait": "NOCASEVAR_TOPREDEF|NO_FileType"
+        }
+    ],
+    "cmd": {
+        "items": [
+            {
+                "name": "CMD",
+                "value": "cmd.exe"
+            },
+          {
+            "name": "pwsh",
+            "value": "pwsh.exe"
+          },
+            {
+                "name": "Git Bash",
+                "value": "C:\\Program Files\\Git\\bin\\bash.exe"
+            }
+        ]
+    }
+}

@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="15.0">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="FinalRelease|Win32">
+      <Configuration>FinalRelease</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="FinalRelease|x64">
+      <Configuration>FinalRelease</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{C4409CAB-88D4-42CB-8D20-195DFD14A202}</ProjectGuid>
+    <RootNamespace>EditorView</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="..\..\..\build\props\release.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'" Label="PropertySheets">
+    <Import Project="..\..\..\build\props\final-release.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="..\..\..\build\props\release.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'" Label="PropertySheets">
+    <Import Project="..\..\..\build\props\release.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>15.0.28127.55</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <IntDir>$(Configuration)\$(ProjectName)\</IntDir>
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'">
+    <IntDir>$(Configuration)\$(ProjectName)\</IntDir>
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+    <PostBuildEventUseInBuild>false</PostBuildEventUseInBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+    <PostBuildEventUseInBuild>false</PostBuildEventUseInBuild>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>../ZwTools/winplatform/base;../ZwTools;./;../ZwTools/third_party/icu/include;../ZwTools/third_party/rapidjson/include;./editor;../ZwTools/third_party/glog/src/windows;../ZwTools/third_party/protobuf/src;../ZwTools/third_party/sqlite3/src;../ZwTools/third_party;../ZwShare;..\ZwTools\third_party\chromium;..\ZwTools\third_party\nano-signal-slot;../ZwTools/third_party/nlohmann-json/include;..\..\PrettyTextSrv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;EDITORVIEW_DLL;EDITORVIEW_EXPORTS;GLOG_NO_ABBREVIATED_SEVERITIES;USE_CRC_CHECK_TEXT_MODIFY;_DISABLE_DEPRECATE_LTL_MESSAGE;COMPONENT_BUILD;ZWSHARE_DLL;_HAS_STD_BYTE=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <Profile>true</Profile>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>../ZwTools/winplatform/base;../ZwTools;./;../ZwTools/third_party/icu/include;../ZwTools/third_party/rapidjson/include;./editor;../ZwTools/third_party/glog/src/windows;../ZwTools/third_party/protobuf/src;../ZwTools/third_party/sqlite3/src;../ZwTools/third_party;../ZwShare;..\ZwTools\third_party\chromium;..\ZwTools\third_party\nano-signal-slot;../ZwTools/third_party/nlohmann-json/include;..\..\PrettyTextSrv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;EDITORVIEW_DLL;EDITORVIEW_EXPORTS;GLOG_NO_ABBREVIATED_SEVERITIES;USE_CRC_CHECK_TEXT_MODIFY;_DISABLE_DEPRECATE_LTL_MESSAGE;COMPONENT_BUILD;ZWSHARE_DLL;_HAS_STD_BYTE=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <Profile>true</Profile>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>./;./editor;../;..\..\PrettyTextSrv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_USRDLL;EDITORAPP_EXPORTS;USE_CRC_CHECK_TEXT_MODIFY;COMPONENT_BUILD;LIBGITAPI_DLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link />
+    <Link />
+    <Link>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>onecore.lib;terminal.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(OutDir)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy $(OutDir)$(TargetName)$(TargetExt) z:\$(TargetName)$(TargetExt)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>./;./editor;../;..\..\PrettyTextSrv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_USRDLL;EDITORAPP_EXPORTS;USE_CRC_CHECK_TEXT_MODIFY;COMPONENT_BUILD;LIBGITAPI_DLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link />
+    <Link />
+    <Link>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>onecore.lib;terminal.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(OutDir)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy $(OutDir)$(TargetName)$(TargetExt) z:\$(TargetName)$(TargetExt)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\external\zprettyui\3rdparty\elements\build\lib\elements.vcxproj">
+      <Project>{c3ee3708-29c2-3f05-9758-7cd58cd4a176}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\chromium\chromium.vcxproj">
+      <Project>{785baa40-99c8-491e-b95b-a7ea0a8abc78}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\yoga\build\yoga\yogacore.vcxproj">
+      <Project>{da025758-23d1-3585-9dae-32a372f01f77}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\ElementUI\ElementUI.vcxproj">
+      <Project>{2863dac7-80e7-486d-9a2d-90720570c7d6}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\PrettyRes\PrettyRes.vcxproj">
+      <Project>{d8573f1f-777f-411f-9298-538afa2ffd00}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\PrettyUtils\PrettyUtils.vcxproj">
+      <Project>{ce554153-14fa-4ce6-9d27-a189f46ac87d}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\EditorModel\EditorModel.vcxproj">
+      <Project>{4dce9c32-085e-4605-b37d-40af93bff7a8}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="editor\app\apps\AppsApp.cpp" />
+    <ClCompile Include="editor\app\apps\AppsData.cpp" />
+    <ClCompile Include="editor\app\apps\AppsPlane.cpp" />
+    <ClCompile Include="editor\app\apps\web\WebApp.cpp" />
+    <ClCompile Include="editor\app\apps\web\WebAppMsgHander.cpp" />
+    <ClCompile Include="editor\app\cmd\CmdApp.cpp" />
+    <ClCompile Include="editor\app\cmd\CmdBuffer.cpp" />
+    <ClCompile Include="editor\app\cmd\AIPluginServer.cpp" />
+    <ClCompile Include="editor\app\common\CloudStorageFactory.cpp" />
+    <ClCompile Include="editor\app\file_search\FileContentSearchApp.cpp" />
+    <ClCompile Include="editor\app\file_search\FileContentSearchSegHelp.cpp" />
+    <ClCompile Include="editor\app\file_search\FileSearchApp.cpp" />
+    <ClCompile Include="editor\app\file_search\FileSearchView.cpp" />
+    <ClCompile Include="editor\app\file_search\SearchFileList.cpp" />
+    <ClCompile Include="editor\app\file_tree\FileDirTreeApp.cpp" />
+    <ClCompile Include="editor\app\launcher\launcher.cpp" />
+    <ClCompile Include="editor\app\notebook\NotebookApp.cpp" />
+    <ClCompile Include="editor\app\markdown\MarkdownApp.cpp" />
+    <ClCompile Include="editor\app\markdown\MarkdownView.cpp" />
+    <ClCompile Include="editor\app\markdown\MarkdownToolbar.cpp" />
+    <ClCompile Include="editor\app\explorer\PrettyTextSrvClient.cpp" />
+    <ClCompile Include="editor\app\explorer\SrvIocpMessageChannel.cpp" />
+    <ClCompile Include="editor\app\explorer\FileSource.cpp" />
+    <ClCompile Include="editor\app\explorer\FileIconCache.cpp" />
+    <ClCompile Include="editor\app\explorer\ExplorerApp.cpp" />
+    <ClCompile Include="editor\app\explorer\ExplorerModel.cpp" />
+    <ClCompile Include="editor\app\explorer\ExplorerSideBarApp.cpp" />
+    <ClCompile Include="editor\app\explorer\ShellContextMenu.cpp" />
+    <ClCompile Include="editor\app\explorer\LocalIndex.cpp" />
+    <ClCompile Include="editor\app\preview\AppPreviewPlane.cpp" />
+    <ClCompile Include="editor\app\image\ImageApp.cpp" />
+    <ClCompile Include="editor\app\home\HomeApp.cpp" />
+    <ClCompile Include="editor\app\home\HomeRecent.cpp" />
+    <ClCompile Include="..\..\PrettyTextSrv\src\mmf\mmf_store.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\PrettyTextSrv\src\mmf\mmf_client_index.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="editor\app\search\GlobalSearchEditbox.cpp" />
+    <ClCompile Include="editor\app\search\SearchEditbox.cpp" />
+    <ClCompile Include="editor\app\search\SearchLineSegHelp.cpp" />
+    <ClCompile Include="editor\app\search\SearchPlane.cpp" />
+    <ClCompile Include="editor\app\search\QuickOpenPlane.cpp" />
+    <ClCompile Include="editor\app\search\ViewSearchApp.cpp" />
+    <ClCompile Include="editor\app\setting\SettingApp.cpp" />
+    <ClCompile Include="editor\draw\TerminalBuiltinGlyphs.cpp" />
+    <ClCompile Include="editor\draw\LineDrawer.cpp" />
+    <ClCompile Include="editor\draw\LineMarker.cpp" />
+    <ClCompile Include="editor\draw\LineTokenizer.cpp" />
+    <ClCompile Include="editor\global\AppApi.cpp" />
+    <ClCompile Include="editor\global\AppImpl.cpp" />
+    <ClCompile Include="editor\global\CmdHandler.cpp" />
+    <ClCompile Include="editor\global\AppMgr.cpp" />
+    <ClCompile Include="editor\global\TaskbarBadge.cpp" />
+    <ClCompile Include="editor\global\EditorAppDb.cpp" />
+    <ClCompile Include="editor\global\EditorStatusBar.cpp" />
+    <ClCompile Include="editor\global\EditorHelper.cpp" />
+    <ClCompile Include="editor\global\ServerHandler.cpp" />
+    <ClCompile Include="editor\logic\Caret.cpp" />
+    <ClCompile Include="editor\logic\LineHandler.cpp" />
+    <ClCompile Include="editor\logic\Selection.cpp" />
+    <ClCompile Include="editor\logic\Heighlight.cpp" />
+    <ClCompile Include="editor\mvc\BaseApp.cpp" />
+    <ClCompile Include="editor\mvc\EditorApp.cpp" />
+    <ClCompile Include="editor\mvc\EditorModel.cpp" />
+    <ClCompile Include="editor\mvc\EditorView.cpp" />
+    <ClCompile Include="editor\utils\DoubleclickSelectHelp.cpp" />
+    <ClCompile Include="editor\utils\EditorAppUtils.cpp" />
+    <ClCompile Include="editor\utils\FindStringMmTrie.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='OptRelease|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="editor\app\apps\AppsApp.h" />
+    <ClInclude Include="editor\app\apps\AppsData.h" />
+    <ClInclude Include="editor\app\apps\AppsPlane.hpp" />
+    <ClInclude Include="editor\app\apps\web\WebApp.h" />
+    <ClInclude Include="editor\app\apps\web\WebAppMsgHander.h" />
+    <ClInclude Include="editor\app\cmd\CmdApp.h" />
+    <ClInclude Include="editor\app\cmd\CmdBuffer.h" />
+    <ClInclude Include="editor\app\cmd\AIPluginProtocol.h" />
+    <ClInclude Include="editor\app\cmd\AIPluginServer.h" />
+    <ClInclude Include="editor\app\common\CloudStorageFactory.h" />
+    <ClInclude Include="editor\app\common\CloundBase.h" />
+    <ClInclude Include="editor\app\file_search\FileContentSearchApp.h" />
+    <ClInclude Include="editor\app\file_search\FileContentSearchSegHelp.h" />
+    <ClInclude Include="editor\app\file_search\FileSearchApp.h" />
+    <ClInclude Include="editor\app\file_search\FileSearchView.h" />
+    <ClInclude Include="editor\app\file_search\SearchFileList.h" />
+    <ClInclude Include="editor\app\explorer\PrettyTextSrvProtocol.h" />
+    <ClInclude Include="editor\app\explorer\PrettyTextSrvClient.h" />
+    <ClInclude Include="editor\app\explorer\SrvIocpMessageChannel.h" />
+    <ClInclude Include="editor\app\explorer\FileSource.h" />
+    <ClInclude Include="editor\app\explorer\FileIconCache.h" />
+    <ClInclude Include="editor\app\explorer\ExplorerApp.h" />
+    <ClInclude Include="editor\app\explorer\ExplorerModel.h" />
+    <ClInclude Include="editor\app\explorer\ExplorerSideBarApp.h" />
+    <ClInclude Include="editor\app\explorer\ShellContextMenu.h" />
+    <ClInclude Include="editor\app\explorer\LocalIndex.h" />
+    <ClInclude Include="editor\app\preview\AppPreviewPlane.h" />
+    <ClInclude Include="editor\app\image\ImageApp.h" />
+    <ClInclude Include="editor\app\home\HomeApp.h" />
+    <ClInclude Include="editor\app\home\HomeRecent.h" />
+    <ClInclude Include="editor\app\file_tree\FileDirTreeApp.h" />
+    <ClInclude Include="editor\app\notebook\NotebookApp.h" />
+    <ClInclude Include="editor\app\search\BmhSearch.h" />
+    <ClInclude Include="editor\app\search\GlobalSearchEditbox.h" />
+    <ClInclude Include="editor\app\search\SearchEditbox.h" />
+    <ClInclude Include="editor\app\search\SearchLineSegHelp.h" />
+    <ClInclude Include="editor\app\search\SearchPlane.h" />
+    <ClInclude Include="editor\app\search\QuickOpenPlane.h" />
+    <ClInclude Include="editor\app\search\ViewSearchApp.h" />
+    <ClInclude Include="editor\app\setting\SettingApp.h" />
+    <ClInclude Include="editor\draw\Syntax.h" />
+    <ClInclude Include="editor\draw\TerminalBuiltinGlyphs.h" />
+    <ClInclude Include="editor\draw\LineDrawer.h" />
+    <ClInclude Include="editor\draw\LineMarker.h" />
+    <ClInclude Include="editor\draw\LineTokenizer.h" />
+    <ClInclude Include="editor\global\AppImpl.h" />
+    <ClInclude Include="editor\global\EditorAppDb.h" />
+    <ClInclude Include="editor\global\EditorStatusBar.h" />
+    <ClInclude Include="editor\global\InnerDefine.h" />
+    <ClInclude Include="editor\global\EditorAppDefine.h" />
+    <ClInclude Include="editor\global\CmdHandler.h" />
+    <ClInclude Include="editor\global\AppMgr.h" />
+    <ClInclude Include="editor\global\EditorHelper.h" />
+    <ClInclude Include="editor\global\ServerHandler.h" />
+    <ClInclude Include="editor\global\TaskbarBadge.h" />
+    <ClInclude Include="editor\logic\Caret.h" />
+    <ClInclude Include="editor\logic\LineHandler.h" />
+    <ClInclude Include="editor\logic\Selection.h" />
+    <ClInclude Include="editor\logic\Heighlight.h" />
+    <ClInclude Include="editor\mvc\BaseApp.h" />
+    <ClInclude Include="editor\mvc\EditorApp.h" />
+    <ClInclude Include="editor\mvc\EditorModel.h" />
+    <ClInclude Include="editor\mvc\EditorView.h" />
+    <ClInclude Include="editor\utils\DoubleclickSelectHelp.h" />
+    <ClInclude Include="editor\utils\EditorAppUtils.h" />
+    <ClInclude Include="editor\utils\FindStringMmTrie.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res.rc">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|x64'">../../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">../../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='OptRelease|x64'">../../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="editor\draw\TerminalBoxDrawingTable.inl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

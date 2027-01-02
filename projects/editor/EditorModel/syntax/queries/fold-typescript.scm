@@ -1,0 +1,21 @@
+; Fold regions for the TypeScript grammar.
+(function_declaration) @fold
+(function_signature) @fold
+(function_expression) @fold
+(arrow_function) @fold
+(method_definition) @fold
+(method_signature) @fold
+(class_declaration) @fold
+(abstract_class_declaration) @fold
+(class_body) @fold
+(interface_declaration) @fold
+(enum_declaration) @fold
+(enum_body) @fold
+(module) @fold
+(type_alias_declaration) @fold
+(object_type) @fold
+(statement_block) @fold
+(switch_body) @fold
+(object) @fold
+(array) @fold
+(comment) @fold

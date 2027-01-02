@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Per-Monitor v2 DPI awareness for PrettyText.exe.
+
+  Without this the process is Per-Monitor v1 (dpiAware True/PM only), and the
+  system does not scale the UI it draws on the app's behalf: popup menus (the
+  Explorer context menu), message boxes and file dialogs keep 96-DPI metrics
+  and look tiny on a scaled monitor. PerMonitorV2 lets the system scale them for
+  the monitor they appear on; the elements UI keeps rendering in DIPs.
+
+  This file is merged into the linker-generated manifest through the project's
+  Manifest tool setting (AdditionalManifestFiles), see PrettyText.vcxproj.
+-->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"
+          xmlns:asmv3="urn:schemas-microsoft-com:asm.v3">
+  <asmv3:application>
+    <asmv3:windowsSettings>
+      <!-- Fallback for Windows 10 versions before 1703, which ignore dpiAwareness. -->
+      <dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true/pm</dpiAware>
+      <dpiAwareness xmlns="http://schemas.microsoft.com/SMI/2016/WindowsSettings">PerMonitorV2</dpiAwareness>
+    </asmv3:windowsSettings>
+  </asmv3:application>
+</assembly>

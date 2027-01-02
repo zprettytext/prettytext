@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="core\EditorRBTree.cpp">
+      <Filter>core</Filter>
+    </ClCompile>
+    <ClCompile Include="io\EditorFile.cpp">
+      <Filter>io</Filter>
+    </ClCompile>
+    <ClCompile Include="io\TextVirtualMemory.cpp">
+      <Filter>io</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\EditorModelUtils.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="io\FileMapping.cpp">
+      <Filter>io</Filter>
+    </ClCompile>
+    <ClCompile Include="textbuffer\TextBlock.cpp">
+      <Filter>textbuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="textbuffer\TextModel.cpp">
+      <Filter>textbuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="line\NormalLine.cpp">
+      <Filter>line</Filter>
+    </ClCompile>
+    <ClCompile Include="line\BufferLine.cpp">
+      <Filter>line</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\TextLineParser.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="src\EditorModel.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\TextlineLoadHelp.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="line\TextLine.cpp">
+      <Filter>line</Filter>
+    </ClCompile>
+    <ClCompile Include="line\LineIterator.cpp">
+      <Filter>line</Filter>
+    </ClCompile>
+    <ClCompile Include="line\LogicLine.cpp">
+      <Filter>line</Filter>
+    </ClCompile>
+    <ClCompile Include="line\LineWrapperHelp.cpp">
+      <Filter>line</Filter>
+    </ClCompile>
+    <ClCompile Include="modify\ModifyRecords.cpp">
+      <Filter>modify</Filter>
+    </ClCompile>
+    <ClCompile Include="modify\ModifyGroup.cpp">
+      <Filter>modify</Filter>
+    </ClCompile>
+    <ClCompile Include="modify\TextModify.cpp">
+      <Filter>modify</Filter>
+    </ClCompile>
+    <ClCompile Include="io\EditorSetting.cpp">
+      <Filter>io</Filter>
+    </ClCompile>
+    <ClCompile Include="textbuffer\TextModelMgr.cpp">
+      <Filter>textbuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="syntax\SyntaxHighlightData.cpp">
+      <Filter>syntax</Filter>
+    </ClCompile>
+    <ClCompile Include="syntax\SyntaxService.cpp">
+      <Filter>syntax</Filter>
+    </ClCompile>
+    <ClCompile Include="syntax\TreeSitterParser.cpp">
+      <Filter>syntax</Filter>
+    </ClCompile>
+    <ClCompile Include="syntax\HighlightCache.cpp">
+      <Filter>syntax</Filter>
+    </ClCompile>
+    <ClCompile Include="syntax\QueryRegistry.cpp">
+      <Filter>syntax</Filter>
+    </ClCompile>
+    <ClCompile Include="syntax\TreeSitterLanguageLoader.cpp">
+      <Filter>syntax</Filter>
+    </ClCompile>
+    <ClCompile Include="search\BackForwardViewSearch.cpp">
+      <Filter>search</Filter>
+    </ClCompile>
+    <ClCompile Include="syntax\TextFormatter.cpp" />
+    <ClCompile Include="syntax\plugin\PluginManifest.cpp" />
+    <ClCompile Include="syntax\plugin\LanguagePluginManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="common\Range.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\LineCol.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="core\EditorRBTree.h">
+      <Filter>core</Filter>
+    </ClInclude>
+    <ClInclude Include="io\EditorFile.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="io\TextVirtualMemory.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\EditorModelUtils.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="io\FileMapping.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="textbuffer\TextBlock.h">
+      <Filter>textbuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="textbuffer\SharedLineText.h">
+      <Filter>textbuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="textbuffer\TextSnapshot.h">
+      <Filter>textbuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="textbuffer\TextModel.h">
+      <Filter>textbuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="line\BufferLine.h">
+      <Filter>line</Filter>
+    </ClInclude>
+    <ClInclude Include="line\NormalLine.h">
+      <Filter>line</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\TextLineParser.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\TextlineLoadHelp.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="line\TextLine.h">
+      <Filter>line</Filter>
+    </ClInclude>
+    <ClInclude Include="line\LineIterator.h">
+      <Filter>line</Filter>
+    </ClInclude>
+    <ClInclude Include="line\LogicLine.h">
+      <Filter>line</Filter>
+    </ClInclude>
+    <ClInclude Include="line\LineWrapperHelp.h">
+      <Filter>line</Filter>
+    </ClInclude>
+    <ClInclude Include="textbuffer\TextMemPool.h">
+      <Filter>textbuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="modify\ModifyRecords.h">
+      <Filter>modify</Filter>
+    </ClInclude>
+    <ClInclude Include="modify\ModifyGroup.h">
+      <Filter>modify</Filter>
+    </ClInclude>
+    <ClInclude Include="modify\TextModify.h">
+      <Filter>modify</Filter>
+    </ClInclude>
+    <ClInclude Include="io\EditorSetting.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="textbuffer\TextModelMgr.h">
+      <Filter>textbuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\SyntaxHighlightData.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\SyntaxTypes.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\TextSource.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\TextEditDiff.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\SyntaxService.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\TreeSitterParser.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\HighlightCache.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\QueryRegistry.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\TreeSitterLanguageLoader.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\EmbeddedQueries.h">
+      <Filter>syntax</Filter>
+    </ClInclude>
+    <ClInclude Include="search\BackForwardViewSearch.h">
+      <Filter>search</Filter>
+    </ClInclude>
+    <ClInclude Include="syntax\TextFormatter.h" />
+    <ClInclude Include="syntax\plugin\PluginManifest.h" />
+    <ClInclude Include="syntax\plugin\LanguagePluginManager.h" />
+    <ClInclude Include="syntax\plugin\PluginVersion.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="common">
+      <UniqueIdentifier>{55acc940-4ebe-4ed6-a1fb-7dfee3c2883c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core">
+      <UniqueIdentifier>{425e92d8-e3d1-40e1-a455-83a71473a13b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="io">
+      <UniqueIdentifier>{ea91e081-1fa5-4418-b2fd-186130f7848e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utils">
+      <UniqueIdentifier>{223a8051-1d88-4f61-b52a-903cb16dc3a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="textbuffer">
+      <UniqueIdentifier>{82ec9424-8cb4-422a-9c78-64518293a2a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="line">
+      <UniqueIdentifier>{b3d8c36e-0989-4d0c-8e65-5cd83f0541aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{ba574455-a276-49a5-b75a-4f48e08aa295}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="modify">
+      <UniqueIdentifier>{248cc46e-5f7b-4d14-8a1a-fef04ed58d11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ipc">
+      <UniqueIdentifier>{c450a47f-21f9-45c6-aeba-c04590688068}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="syntax">
+      <UniqueIdentifier>{ce286658-74d7-4585-bf39-4973d4f440e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ipc\server">
+      <UniqueIdentifier>{6eb49fc5-09d5-4942-9103-17a952ef8714}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ipc\client">
+      <UniqueIdentifier>{7b72429d-e157-42f5-aa51-3bbd26271613}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="syntax\server">
+      <UniqueIdentifier>{b595b3a4-d422-4ecb-96cc-a179cf27d8e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="syntax\client">
+      <UniqueIdentifier>{3b916349-0162-4bf4-8e76-55bc7c2f068b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="search">
+      <UniqueIdentifier>{a47e5591-1979-4e19-a1b4-1bd5fdd38f74}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res.rc">
+      <Filter>src</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

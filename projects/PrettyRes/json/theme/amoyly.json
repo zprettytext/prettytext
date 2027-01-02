@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "amoyly",
+  "name": "Amoyly",
+  "version": "1.0.0",
+  "isDark": true,
+  "global": {
+    "font": "Segoe UI,14,Normal",
+    "colors": {
+      "WindowBack": "#272822",
+      "PanelBack": "#252526",
+      "PanelHover": "#2A2D2E",
+      "PanelActive": "#333333",
+      "Border": "#333333",
+      "BorderHover": "#454545",
+      "Text": "#D4D4D4",
+      "TextSecondary": "#808080",
+      "TextDisabled": "#555555",
+      "Accent": "#007ACC",
+      "AccentHover": "#1683C7",
+      "TextOnAccent": "#FFFFFF",
+      "SelectionBack": "#264F78",
+      "SelectionFront": "#FFFFFF",
+      "FocusBorder": "#007FD4",
+      "Error": "#F44747",
+      "Warning": "#CCA700",
+      "Success": "#6A9955",
+      "ChromePanel": "#1C1E22C0",
+      "ChromeFrame": "#DCDCDC50",
+      "ChromeFrameHilite": "#DCDCDCA0",
+      "ChromeIndicator": "#007FFFC8",
+      "ChromeIndicatorBright": "#00BEFFC8",
+      "ChromeIndicatorHilite": "#00FEFFC8",
+      "ChromeIcon": "#DCDCDCC8",
+      "ChromeLabel": "#DCDCDCC8",
+      "ChromeScrollbar": "#50505050",
+      "ChromeTextBoxBack": "#1E1E1E",
+      "EditorBack": "#272822",
+      "EditorFront": "#F3F2EF",
+      "EditorLineNumber": "#797974",
+      "EditorLineNumberActive": "#F3F2EF",
+      "EditorCurrentLine": "#373832",
+      "EditorIndentGuide": "#464641",
+      "EditorWhitespace": "#4F504C",
+      "EditorCursor": "#F8F8F0",
+      "EditorSelectionBack": "#7E7E60",
+      "EditorSelectionFront": "#F8F8F6",
+      "EditorHighlightBack": "#5A5A55",
+      "EditorHighlightFront": "#FAFAF9",
+      "EditorSearchPath": "#0287FF",
+      "EditorSearchLabel": "#8D8D88",
+      "EditorBracketMatch": "#50504B",
+      "EditorKeyword": "#F92672",
+      "EditorString": "#E6DB74",
+      "EditorNumber": "#AE81FF",
+      "EditorComment": "#75715E",
+      "EditorVariable": "#A6E22E",
+      "EditorVariableKnown": "#66D9EF",
+      "EditorFunction": "#69CD31",
+      "EditorFunctionDef": "#69CD31",
+      "EditorFunctionDec": "#69CD31",
+      "EditorFunctionCall": "#69CD31",
+      "EditorType": "#A6E22E",
+      "EditorPreprocessor": "#FD971F",
+      "EditorOperator": "#F3F2EF",
+      "EditorPunctuation": "#D4D4D0",
+      "EditorConstant": "#A6E22E",
+      "EditorAttribute": "#66D9EF",
+      "MarkdownBack": "#272822",
+      "MarkdownFront": "#F3F2EF",
+      "MarkdownHeading": "#FFFFFF",
+      "MarkdownLink": "#4EA1F3",
+      "MarkdownCode": "#CE9178",
+      "MarkdownCodeBack": "#252526",
+      "MarkdownQuote": "#A0A0A0",
+      "MarkdownBorder": "#404040",
+      "MarkdownListMarker": "#808080",
+      "MarkdownHorizontalRule": "#404040"
+    },
+    "settings": {
+      "cornerRadius": 4.0,
+      "borderWidth": 1.0,
+      "controlHeight": 30.0,
+      "spacing": 8.0,
+      "padding": 8.0,
+      "scrollbarWidth": 8.0,
+      "frameCornerRadius": 3.0,
+      "disabledOpacity": 0.3,
+      "elementBackgroundOpacity": 0.12549019607843137
+    }
+  },
+  "apps": {
+    "editor": {
+      "fontScale": 1.0,
+      "overrides": {
+        "font": "Cascadia Code",
+        "settings": {
+          "spacing": 4.0,
+          "padding": 8.0
+        }
+      }
+    },
+    "markdown": {
+      "fontScale": 1.1,
+      "overrides": {
+        "font": "Segoe UI",
+        "settings": {
+          "spacing": 10.0,
+          "padding": 12.0
+        }
+      }
+    },
+    "cmd": {
+      "fontScale": 1.0,
+      "overrides": {
+        "font": "Droid Sans Mono,14"
+      }
+    }
+  }
+}

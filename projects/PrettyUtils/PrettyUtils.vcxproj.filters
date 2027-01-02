@@ -1,0 +1,1036 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ui">
+      <UniqueIdentifier>{03d84aaf-cfe5-43f4-a597-4343587c9163}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\render">
+      <UniqueIdentifier>{50242c38-33a0-4ae2-87c7-604a29890d23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\theme">
+      <UniqueIdentifier>{7b2f4d16-9c3a-4e58-a1d6-3f8b0c52e9a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base">
+      <UniqueIdentifier>{ab4dbc15-a687-4fb0-88cd-375a6c561c4e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\string">
+      <UniqueIdentifier>{69e374e3-728f-4342-8100-e821a22e359b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\memory">
+      <UniqueIdentifier>{c5d5a710-57ab-4ca5-8abf-c2cc8a51ba9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\common">
+      <UniqueIdentifier>{e60ca019-4f8d-49f7-a52f-3c63eaac5ff6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\ResourceMgr">
+      <UniqueIdentifier>{e9067991-0c2b-4b28-bc35-fba9e0694a78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\TreeListView">
+      <UniqueIdentifier>{30858141-58db-4db0-afcb-6a54c05d8421}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\dragdrop">
+      <UniqueIdentifier>{84d48702-ef44-4cdb-9ace-f276b5a94970}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\algorithm">
+      <UniqueIdentifier>{1d266ea0-3095-45d1-b82e-c46c198f0071}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\io">
+      <UniqueIdentifier>{01d2ddca-03bb-40c0-b4b4-1e6ccdb5e7d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="helper">
+      <UniqueIdentifier>{5550192b-ff4a-42a0-9818-971f6c1b3a45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\contextmenu">
+      <UniqueIdentifier>{8000d6b3-c3a3-42ce-8cb4-c239f16c479b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\buffer">
+      <UniqueIdentifier>{7c7378c9-d01f-4dea-b362-f86015a1b5d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\webservice">
+      <UniqueIdentifier>{3fd51e8f-f86f-43d8-b1c6-0aecac4934bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\io\couchdb">
+      <UniqueIdentifier>{acc1787e-7e95-400c-8c69-15b1c73c88be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\dirextx">
+      <UniqueIdentifier>{506fd297-5d80-4da5-b542-d9692567fe12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\xmlrpc">
+      <UniqueIdentifier>{a9b30cc6-e07e-4bad-aeaf-18c8bf418b8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\webview">
+      <UniqueIdentifier>{a3efa0fe-e480-4358-b603-c4f9ed92e772}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\print">
+      <UniqueIdentifier>{7d2c4b19-5a6e-4f03-9c81-0b3a6e5d4f21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\webview\message_route">
+      <UniqueIdentifier>{5e499121-2947-445a-8916-ab69a676defc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="filelocksmith">
+      <UniqueIdentifier>{b6f1e2a4-7c3d-4e59-9a10-2f8d4b7c1e33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="syntax">
+      <UniqueIdentifier>{4c2a7d91-3e5b-4a86-9f21-7b0d5c8e1a44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\telemetry">
+      <UniqueIdentifier>{75e19d24-94a8-4d6c-9f74-c069939abe01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\io\syncdb">
+      <UniqueIdentifier>{140ae164-949c-4b22-9d5e-309034cdd66a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\io\r2">
+      <UniqueIdentifier>{64724677-2961-41fa-9a93-b59896d65b6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\io\r2\include">
+      <UniqueIdentifier>{630ffef7-33eb-49fe-b0a3-26046a010d15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\io\r2\include\r2">
+      <UniqueIdentifier>{75096975-cd45-4f52-90c5-460924e4f075}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\io\r2\src">
+      <UniqueIdentifier>{899f6967-b86d-41ea-8e92-b56507c4b9b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\markdown">
+      <UniqueIdentifier>{b41b630f-f478-4336-a222-6cdbbffb6bf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\markdown\md4c">
+      <UniqueIdentifier>{f8d94575-4836-43a5-a561-9fa96ac3c221}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\markdown\tests">
+      <UniqueIdentifier>{8a655e78-a16a-4a22-a28d-7ffd37254889}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\markdown\tests\fixtures">
+      <UniqueIdentifier>{aa44db1c-9136-4dd3-a0d7-9f1bf6a23767}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base\auth">
+      <UniqueIdentifier>{b6c2029d-9ec0-4afc-b437-4fee2cca3869}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="base\string\fast_ascii_op.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\utf8_help.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\ZwString.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\ZwStringSpliter.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\ZwStringTraits.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\render\ZwThemeMgr.h">
+      <Filter>ui\render</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\theme\ThemeTypes.h">
+      <Filter>ui\theme</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\theme\ThemeLoader.h">
+      <Filter>ui\theme</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\theme\ThemeManager.h">
+      <Filter>ui\theme</Filter>
+    </ClInclude>
+    <ClInclude Include="base\memory\ZwMemPool.h">
+      <Filter>base\memory</Filter>
+    </ClInclude>
+    <ClInclude Include="base\memory\ZwEditMemPool.h">
+      <Filter>base\memory</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwFileFind.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwMiniDump.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwMutex.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwNoncopyable.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwSingleton.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwStatus.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwThread.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwBind.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwErrorInfo.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwFile.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwWinTls.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwDebug.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ResourceMgr\ZwGlobalData.h">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ResourceMgr\ZwMonitorMgr.h">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ResourceMgr\ZwResourceContainer.h">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ResourceMgr\ResMgr.h">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ResourceMgr\ZwResourceTypes.h">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ResourceMgr\ZwDpiMgr.h">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\dragdrop\ZwDropSource.h">
+      <Filter>ui\dragdrop</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwIndexDoubleList.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwItemLinkList.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwItemList.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwItemListVirtualMem.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwKmpSearch.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\zwlinklist.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwMemTrie.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwNolockCounter.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\BackendTask.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\boyer-moore.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\Crc32.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\doublelink.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\RedBlackTree.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwBitsOperate.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwBoyerMooreWrapper.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\UsnIndexReader.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\CleanupSrvClient.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\ZwIocpDirectoryChanges.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\ZwIocpPipe.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\ZwIocpPipeManager.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\ZwPipeOpen.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\ZwCompletionPort.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="helper\ZwWinApiHelp.h">
+      <Filter>helper</Filter>
+    </ClInclude>
+    <ClInclude Include="helper\wintools.h">
+      <Filter>helper</Filter>
+    </ClInclude>
+    <ClInclude Include="helper\ZwClipBoard.h">
+      <Filter>helper</Filter>
+    </ClInclude>
+    <ClInclude Include="helper\ZwDisplayConfig.h">
+      <Filter>helper</Filter>
+    </ClInclude>
+    <ClInclude Include="helper\ZwFileClipboard.h">
+      <Filter>helper</Filter>
+    </ClInclude>
+    <ClInclude Include="helper\ZwMonitorPower.h">
+      <Filter>helper</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\digit2str.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\fnmatch.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\ZwEncoder.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\ZwExScanfWrapper.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ResourceMgr\DllResMgr.h">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="base\buffer\ZwBlockBuffer.h">
+      <Filter>base\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="base\buffer\ZwBuffer.h">
+      <Filter>base\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="base\buffer\PrettyBuffer.h">
+      <Filter>base\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="base\webservice\HttpRequestMgr.h">
+      <Filter>base\webservice</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ProcessHelper.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\directx\DirectDeviceFactory.h">
+      <Filter>ui\dirextx</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\directx\DCompTargetImpl.h">
+      <Filter>ui\dirextx</Filter>
+    </ClInclude>
+    <ClInclude Include="base\webservice\AriaDowloadMgr.h">
+      <Filter>base\webservice</Filter>
+    </ClInclude>
+    <ClInclude Include="base\string\StringHelper.h">
+      <Filter>base\string</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\PrettyUtilsDb.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\ArchivePath.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\CloudStorage.h">
+      <Filter>base\io</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\syncdb\engine.h">
+      <Filter>base\io\syncdb</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\syncdb\fraction.h">
+      <Filter>base\io\syncdb</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\syncdb\http_client.h">
+      <Filter>base\io\syncdb</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\syncdb\internal.h">
+      <Filter>base\io\syncdb</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\syncdb\RemoteSyncDb.h">
+      <Filter>base\io\syncdb</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\syncdb\schema.h">
+      <Filter>base\io\syncdb</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\syncdb\syncdb.h">
+      <Filter>base\io\syncdb</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\R2Cloud.h">
+      <Filter>base\io\r2</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\include\r2\R2Async.h">
+      <Filter>base\io\r2\include\r2</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\include\r2\R2Client.h">
+      <Filter>base\io\r2\include\r2</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\include\r2\R2Config.h">
+      <Filter>base\io\r2\include\r2</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\include\r2\R2Error.h">
+      <Filter>base\io\r2\include\r2</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\include\r2\R2Export.h">
+      <Filter>base\io\r2\include\r2</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\include\r2\R2Types.h">
+      <Filter>base\io\r2\include\r2</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\r2\src\Internal.h">
+      <Filter>base\io\r2\src</Filter>
+    </ClInclude>
+    <ClInclude Include="helper\TaskSyncWindow.h">
+      <Filter>helper</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\TaskManager.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwWeakPtr.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ZwThreadRunner.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ThreadSafeQueue.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\Encrypt.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="base\buffer\MemoryStream.h">
+      <Filter>base\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\JsCallParser.h">
+      <Filter>ui\webview</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\MsEdgeWebView2.h">
+      <Filter>ui\webview</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\UnifyWebView.h">
+      <Filter>ui\webview</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\WebAppBundle.h">
+      <Filter>ui\webview</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\ZipArchive.h">
+      <Filter>ui\webview</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\print\ImagePrint.h">
+      <Filter>ui\print</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\BaseMessageHander.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\FileMessageHander.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\GifRecorder.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CleanupShared\CleanupPolicy.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\FileUnlock.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\DiskCleanup.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\CalendarHandlers.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="filelocksmith\filelocksmith.hpp">
+      <Filter>filelocksmith</Filter>
+    </ClInclude>
+    <ClInclude Include="filelocksmith\ntdll_base.hpp">
+      <Filter>filelocksmith</Filter>
+    </ClInclude>
+    <ClInclude Include="filelocksmith\ntdll_extensions.hpp">
+      <Filter>filelocksmith</Filter>
+    </ClInclude>
+    <ClInclude Include="filelocksmith\unique_handle.hpp">
+      <Filter>filelocksmith</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\HttpRequestMessageHander.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\OsMessageHander.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\WebViewMessageRoute.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="base\common\ExecutionTimer.h">
+      <Filter>base\common</Filter>
+    </ClInclude>
+    <ClInclude Include="base\algorithm\ZwAnyOutStack.h">
+      <Filter>base\algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\PseudoConsole.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\ProcessSampler.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\TauriBridge.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\TauriEventBridge.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\webview\messageroute\AppHandlers.h">
+      <Filter>ui\webview\message_route</Filter>
+    </ClInclude>
+    <ClInclude Include="base\telemetry\src\clock.h">
+      <Filter>base\telemetry</Filter>
+    </ClInclude>
+    <ClInclude Include="base\telemetry\src\serializer.h">
+      <Filter>base\telemetry</Filter>
+    </ClInclude>
+    <ClInclude Include="base\telemetry\src\session.h">
+      <Filter>base\telemetry</Filter>
+    </ClInclude>
+    <ClInclude Include="base\telemetry\src\batch.h">
+      <Filter>base\telemetry</Filter>
+    </ClInclude>
+    <ClInclude Include="base\telemetry\src\config.h">
+      <Filter>base\telemetry</Filter>
+    </ClInclude>
+    <ClInclude Include="base\telemetry\src\telemetry.h">
+      <Filter>base\telemetry</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\MarkdownApi.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\MarkdownDraw.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\MarkdownContext.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\LayoutTypes.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\BlockLayout.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\MarkdownLayoutInternal.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\selection.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\markdown.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\document.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\frontmatter.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\frontmatter_ui.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\footnotes.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\image_loader.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\inline_style.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\link_target.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\math_render.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\math_parser.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\math_macros.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\mermaid.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\mermaid_ext.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\settings.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\syntax.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\types.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\markdown\utils.h">
+      <Filter>ui\markdown</Filter>
+    </ClInclude>
+    <ClInclude Include="base\io\ZipExtract.h" />
+    <ClInclude Include="base\auth\AuthApi.h">
+      <Filter>base\auth</Filter>
+    </ClInclude>
+    <ClInclude Include="base\auth\AuthSession.h">
+      <Filter>base\auth</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="stdafx.cpp" />
+    <ClCompile Include="base\string\utf8_help.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\ZwString.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\ZwStringSpliter.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\fast_ascii_op.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\render\ZwThemeMgr.cpp">
+      <Filter>ui\render</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\theme\ThemeLoader.cpp">
+      <Filter>ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\theme\ThemeManager.cpp">
+      <Filter>ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="base\memory\ZwMemPool.cpp">
+      <Filter>base\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="base\memory\ZwVirtuallLinearMemBuf.cpp">
+      <Filter>base\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="base\common\ZwMiniDump.cpp">
+      <Filter>base\common</Filter>
+    </ClCompile>
+    <ClCompile Include="base\common\ZwErrorInfo.cpp">
+      <Filter>base\common</Filter>
+    </ClCompile>
+    <ClCompile Include="base\common\ZwFileFind.cpp">
+      <Filter>base\common</Filter>
+    </ClCompile>
+    <ClCompile Include="base\common\ZwDebug.cpp">
+      <Filter>base\common</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ResourceMgr\ZwGlobalData.cpp">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ResourceMgr\ZwMonitorMgr.cpp">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ResourceMgr\ZwResourceContainer.cpp">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ResourceMgr\ResMgr.cpp">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ResourceMgr\ZwResourceTypes.cpp">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ResourceMgr\ZwDpiMgr.cpp">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\dragdrop\ZwDropSource.cpp">
+      <Filter>ui\dragdrop</Filter>
+    </ClCompile>
+    <ClCompile Include="base\algorithm\boyer-moore.cpp">
+      <Filter>base\algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="base\algorithm\Crc32.cpp">
+      <Filter>base\algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="base\algorithm\ZwBitsOperate.cpp">
+      <Filter>base\algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\UsnIndexReader.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PrettyTextSrv\src\mmf\mmf_store.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\CleanupSrvClient.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\ZwIocpDirectoryChanges.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\ZwIocpPipe.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\ZwIocpPipeManager.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\ZwPipeOpen.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\ZwCompletionPort.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="helper\ZwWinApiHelp.cpp">
+      <Filter>helper</Filter>
+    </ClCompile>
+    <ClCompile Include="helper\wintools.cpp">
+      <Filter>helper</Filter>
+    </ClCompile>
+    <ClCompile Include="helper\ZwDisplayConfig.cpp">
+      <Filter>helper</Filter>
+    </ClCompile>
+    <ClCompile Include="helper\ZwFileClipboard.cpp">
+      <Filter>helper</Filter>
+    </ClCompile>
+    <ClCompile Include="helper\ZwMonitorPower.cpp">
+      <Filter>helper</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\digit2str.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\fnmatch.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\ZwEncoder.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\ZwExScanfWrapper.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ResourceMgr\DllResMgr.cpp">
+      <Filter>ui\ResourceMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="base\webservice\HttpRequestMgr.cpp">
+      <Filter>base\webservice</Filter>
+    </ClCompile>
+    <ClCompile Include="base\common\ProcessHelper.cpp">
+      <Filter>base\common</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\directx\DirectDeviceFactory.cpp">
+      <Filter>ui\dirextx</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\directx\DCompTargetImpl.cpp">
+      <Filter>ui\dirextx</Filter>
+    </ClCompile>
+    <ClCompile Include="base\webservice\AriaDowloadMgr.cpp">
+      <Filter>base\webservice</Filter>
+    </ClCompile>
+    <ClCompile Include="base\string\StringHelper.cpp">
+      <Filter>base\string</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\PrettyUtilsDb.cpp">
+      <Filter>base\io</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\syncdb\engine.cpp">
+      <Filter>base\io\syncdb</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\syncdb\http_client.cpp">
+      <Filter>base\io\syncdb</Filter>
+    </ClCompile>
+    <ClCompile Include="base\auth\AuthSession.cpp">
+      <Filter>base\auth</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\syncdb\RemoteSyncDb.cpp">
+      <Filter>base\io\syncdb</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\syncdb\schema.cpp">
+      <Filter>base\io\syncdb</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\syncdb\syncdb.cpp">
+      <Filter>base\io\syncdb</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\R2Cloud.cpp">
+      <Filter>base\io\r2</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\Helpers.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\R2Client.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\R2Error.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\R2Multipart.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\R2Object.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\R2Presign.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\SigV4.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\Transport.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\Util.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\r2\src\Xml.cpp">
+      <Filter>base\io\r2\src</Filter>
+    </ClCompile>
+    <ClCompile Include="helper\TaskSyncWindow.cpp">
+      <Filter>helper</Filter>
+    </ClCompile>
+    <ClCompile Include="base\common\TaskManager.cpp">
+      <Filter>base\common</Filter>
+    </ClCompile>
+    <ClCompile Include="base\algorithm\BackendTask.cpp">
+      <Filter>base\algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="base\algorithm\Encrypt.cpp">
+      <Filter>base\algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="base\buffer\MemoryStream.cpp">
+      <Filter>base\buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\JsCallParser.cpp">
+      <Filter>ui\webview</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\MsEdgeWebView2.cpp">
+      <Filter>ui\webview</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\WebAppBundle.cpp">
+      <Filter>ui\webview</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\ZipArchive.cpp">
+      <Filter>ui\webview</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\print\ImagePrint.cpp">
+      <Filter>ui\print</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\OsMessageHander.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\WebViewMessageRoute.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\HttpRequestMessageHander.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="base\common\ExecutionTimer.cpp">
+      <Filter>base\common</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\PseudoConsole.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\ProcessSampler.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\AppHandlers.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\FileMessageHander.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\GifRecorder.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CleanupShared\CleanupPolicy.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\FileUnlock.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\DiskCleanup.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\CalendarHandlers.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="filelocksmith\finder.cpp">
+      <Filter>filelocksmith</Filter>
+    </ClCompile>
+    <ClCompile Include="filelocksmith\ntdll_base.cpp">
+      <Filter>filelocksmith</Filter>
+    </ClCompile>
+    <ClCompile Include="filelocksmith\ntdll_extensions.cpp">
+      <Filter>filelocksmith</Filter>
+    </ClCompile>
+    <ClCompile Include="filelocksmith\privilege.cpp">
+      <Filter>filelocksmith</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\TauriBridge.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\webview\messageroute\TauriEventBridge.cpp">
+      <Filter>ui\webview\message_route</Filter>
+    </ClCompile>
+    <ClCompile Include="base\telemetry\src\batch.cpp">
+      <Filter>base\telemetry</Filter>
+    </ClCompile>
+    <ClCompile Include="base\telemetry\src\clock.cpp">
+      <Filter>base\telemetry</Filter>
+    </ClCompile>
+    <ClCompile Include="base\telemetry\src\event.cpp">
+      <Filter>base\telemetry</Filter>
+    </ClCompile>
+    <ClCompile Include="base\telemetry\src\serializer.cpp">
+      <Filter>base\telemetry</Filter>
+    </ClCompile>
+    <ClCompile Include="base\telemetry\src\session.cpp">
+      <Filter>base\telemetry</Filter>
+    </ClCompile>
+    <ClCompile Include="base\telemetry\src\telemetry.cpp">
+      <Filter>base\telemetry</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\document.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\footnotes.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\frontmatter.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\frontmatter_ui.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\image_loader.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\inline_style.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\markdown.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\math_parser.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\math_macros.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\math_render.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_ext.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_seq.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_uml.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_c4.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_pie.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_gantt.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_git.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_grid.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_narrative.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_charts.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_charts2.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid_block.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\mermaid.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\render_helpers.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\render_inline.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\render_blocks.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\render_blocks2.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\render_core.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\render_diagrams.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\render_images.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\selection.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\config_dir.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\syntax.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\syntax_extended.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\themes.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\utils.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\BlockLayout.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\MarkdownContext.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\MarkdownApi.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\MarkdownDraw.cpp">
+      <Filter>ui\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\markdown\md4c\src\md4c.c">
+      <Filter>ui\markdown\md4c</Filter>
+    </ClCompile>
+    <ClCompile Include="base\io\ZipExtract.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ui\markdown\README.md">
+      <Filter>ui\markdown</Filter>
+    </None>
+    <None Include="ui\markdown\tests\README.md">
+      <Filter>ui\markdown\tests</Filter>
+    </None>
+    <None Include="ui\markdown\tests\markdown_block_test.cpp">
+      <Filter>ui\markdown\tests</Filter>
+    </None>
+    <None Include="ui\markdown\tests\mermaid_support_probe.cpp">
+      <Filter>ui\markdown\tests</Filter>
+    </None>
+    <None Include="ui\markdown\tests\fixtures\math.md">
+      <Filter>ui\markdown\tests\fixtures</Filter>
+    </None>
+    <None Include="ui\markdown\tests\fixtures\mermaid.md">
+      <Filter>ui\markdown\tests\fixtures</Filter>
+    </None>
+    <None Include="ui\markdown\tests\fixtures\details.md">
+      <Filter>ui\markdown\tests\fixtures</Filter>
+    </None>
+  </ItemGroup>
+</Project>

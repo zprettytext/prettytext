@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\parser.c" />
+    <ClCompile Include="src\scanner.c" />
+    <ClCompile Include="inline\src\parser.c">
+      <Filter>inline</Filter>
+    </ClCompile>
+    <ClCompile Include="inline\src\scanner.c">
+      <Filter>inline</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="inline">
+      <UniqueIdentifier>{3b927303-0c8f-4051-9ffc-01b9417634ab}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

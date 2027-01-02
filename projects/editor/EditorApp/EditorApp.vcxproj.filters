@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="editor">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="editor\draw">
+      <UniqueIdentifier>{49df66b7-0e9a-43da-bbab-f2522125edda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\logic">
+      <UniqueIdentifier>{9f3c1d0d-2913-4632-9e51-9a0f8551f8bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\global">
+      <UniqueIdentifier>{f348e646-074f-4965-b63c-7f03adeb757b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{7e1bee4b-447f-4c9d-b262-0053be10535e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\utils">
+      <UniqueIdentifier>{7eda482b-a2d2-4020-8b31-e0f95b6c45b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\mvc">
+      <UniqueIdentifier>{fff207ed-29f2-41c7-853b-a2cda80f9d04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app">
+      <UniqueIdentifier>{017184c3-067b-4c48-9c08-9bc4c4ff833b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\file_tree">
+      <UniqueIdentifier>{94d1d3d0-4a81-49ea-95b8-0a2a7e280daf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\search">
+      <UniqueIdentifier>{8069193b-b1bb-4b17-a512-6d310d3df064}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\cmd">
+      <UniqueIdentifier>{d6ec7bdf-0e92-41f1-9734-db130627b583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\file_search">
+      <UniqueIdentifier>{b93eada7-38f5-46a6-9593-2a8367079e48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\notebook">
+      <UniqueIdentifier>{067ef3e4-2885-45db-92f2-1e4989ce57df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\launcher">
+      <UniqueIdentifier>{4f38aed0-725e-4333-94ed-238437a7894c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\apps">
+      <UniqueIdentifier>{d73b3f82-ec00-4448-af52-7a74fc7a8075}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\common">
+      <UniqueIdentifier>{d6fd71be-1086-43d0-a715-3fa8b418f0b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\apps\web">
+      <UniqueIdentifier>{f392f23c-5525-43e5-a952-c2ddea6bf724}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\setting">
+      <UniqueIdentifier>{39c7b50c-02ce-47f3-afd2-e4391f1b3e67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\explorer">
+      <UniqueIdentifier>{74b428df-5bef-444c-ae68-5e1e3e376017}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\preview">
+      <UniqueIdentifier>{5c1d7be4-9a26-4f80-b0a3-6d2e3c7f1a58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\image">
+      <UniqueIdentifier>{b2f4c9d1-6e3a-4c57-9f18-2a7d5e6b8c40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\home">
+      <UniqueIdentifier>{7c4e1a92-3d85-4b16-9f0c-2e6d8a1b5c73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="editor\app\markdown">
+      <UniqueIdentifier>{4b0e86f9-8b5d-4726-a4d4-907a935fd029}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="editor\draw\LineTokenizer.cpp">
+      <Filter>editor\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\draw\LineDrawer.cpp">
+      <Filter>editor\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\draw\LineMarker.cpp">
+      <Filter>editor\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\logic\LineHandler.cpp">
+      <Filter>editor\logic</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\logic\Selection.cpp">
+      <Filter>editor\logic</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\AppApi.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\logic\Heighlight.cpp">
+      <Filter>editor\logic</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\utils\FindStringMmTrie.cpp">
+      <Filter>editor\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\logic\Caret.cpp">
+      <Filter>editor\logic</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\utils\DoubleclickSelectHelp.cpp">
+      <Filter>editor\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\utils\EditorAppUtils.cpp">
+      <Filter>editor\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\AppImpl.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\CmdHandler.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\AppMgr.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\TaskbarBadge.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\mvc\EditorModel.cpp">
+      <Filter>editor\mvc</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\mvc\EditorView.cpp">
+      <Filter>editor\mvc</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\mvc\EditorApp.cpp">
+      <Filter>editor\mvc</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\file_tree\FileDirTreeApp.cpp">
+      <Filter>editor\app\file_tree</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\search\ViewSearchApp.cpp">
+      <Filter>editor\app\search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\cmd\CmdApp.cpp">
+      <Filter>editor\app\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\cmd\CmdBuffer.cpp">
+      <Filter>editor\app\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\cmd\AIPluginServer.cpp">
+      <Filter>editor\app\cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\file_search\FileSearchApp.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\file_search\SearchFileList.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\EditorAppDb.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\file_search\FileContentSearchApp.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\file_search\FileContentSearchSegHelp.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\search\SearchLineSegHelp.cpp">
+      <Filter>editor\app\search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\notebook\NotebookApp.cpp">
+      <Filter>editor\app\notebook</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\EditorStatusBar.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\EditorHelper.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\global\ServerHandler.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\launcher\launcher.cpp">
+      <Filter>editor\app\launcher</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\mvc\BaseApp.cpp">
+      <Filter>editor\mvc</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\apps\AppsApp.cpp">
+      <Filter>editor\app\apps</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\apps\web\WebApp.cpp">
+      <Filter>editor\app\apps\web</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\file_search\FileSearchView.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\apps\AppsData.cpp">
+      <Filter>editor\app\apps</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\apps\AppsPlane.cpp">
+      <Filter>editor\app\apps</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\search\SearchPlane.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\search\QuickOpenPlane.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\search\SearchEditbox.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\search\GlobalSearchEditbox.cpp">
+      <Filter>editor\app\file_search</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\apps\web\WebAppMsgHander.cpp">
+      <Filter>editor\app\apps\web</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\setting\SettingApp.cpp">
+      <Filter>editor\app\setting</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\draw\TerminalBuiltinGlyphs.cpp">
+      <Filter>editor\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\markdown\MarkdownApp.cpp">
+      <Filter>editor\app\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\markdown\MarkdownView.cpp">
+      <Filter>editor\app\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\markdown\MarkdownToolbar.cpp">
+      <Filter>editor\app\markdown</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\PrettyTextSrvClient.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\SrvIocpMessageChannel.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\FileSource.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\FileIconCache.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\ExplorerApp.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\ExplorerModel.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\ExplorerSideBarApp.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\ShellContextMenu.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\explorer\LocalIndex.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\preview\AppPreviewPlane.cpp">
+      <Filter>editor\app\preview</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\image\ImageApp.cpp">
+      <Filter>editor\app\image</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\home\HomeApp.cpp">
+      <Filter>editor\app\home</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\home\HomeRecent.cpp">
+      <Filter>editor\app\home</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\PrettyTextSrv\src\mmf\mmf_client_index.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\PrettyTextSrv\src\mmf\mmf_store.cpp">
+      <Filter>editor\app\explorer</Filter>
+    </ClCompile>
+    <ClCompile Include="editor\app\common\CloudStorageFactory.cpp">
+      <Filter>editor\global</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="editor\draw\LineTokenizer.h">
+      <Filter>editor\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\draw\Syntax.h">
+      <Filter>editor\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\draw\LineDrawer.h">
+      <Filter>editor\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\draw\LineMarker.h">
+      <Filter>editor\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\EditorAppDefine.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\logic\LineHandler.h">
+      <Filter>editor\logic</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\logic\Selection.h">
+      <Filter>editor\logic</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\InnerDefine.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\logic\Heighlight.h">
+      <Filter>editor\logic</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\utils\FindStringMmTrie.h">
+      <Filter>editor\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\logic\Caret.h">
+      <Filter>editor\logic</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\utils\DoubleclickSelectHelp.h">
+      <Filter>editor\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\utils\EditorAppUtils.h">
+      <Filter>editor\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\AppImpl.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\CmdHandler.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\AppMgr.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\mvc\EditorApp.h">
+      <Filter>editor\mvc</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\mvc\EditorModel.h">
+      <Filter>editor\mvc</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\mvc\EditorView.h">
+      <Filter>editor\mvc</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\mvc\BaseApp.h">
+      <Filter>editor\mvc</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\file_tree\FileDirTreeApp.h">
+      <Filter>editor\app\file_tree</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\search\ViewSearchApp.h">
+      <Filter>editor\app\search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\cmd\CmdApp.h">
+      <Filter>editor\app\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\cmd\CmdBuffer.h">
+      <Filter>editor\app\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\cmd\AIPluginProtocol.h">
+      <Filter>editor\app\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\cmd\AIPluginServer.h">
+      <Filter>editor\app\cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\file_search\FileSearchApp.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\file_search\FileSearchView.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\file_search\SearchFileList.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\EditorAppDb.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\file_search\FileContentSearchApp.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\file_search\FileContentSearchSegHelp.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\search\SearchLineSegHelp.h">
+      <Filter>editor\app\search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\notebook\NotebookApp.h">
+      <Filter>editor\app\notebook</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\EditorStatusBar.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\EditorHelper.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\ServerHandler.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\global\TaskbarBadge.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\search\BmhSearch.h">
+      <Filter>editor\app\search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\apps\AppsApp.h">
+      <Filter>editor\app\apps</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\common\CloundBase.h">
+      <Filter>editor\app\common</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\apps\web\WebApp.h">
+      <Filter>editor\app\apps\web</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\apps\AppsData.h">
+      <Filter>editor\app\apps</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\apps\AppsPlane.hpp">
+      <Filter>editor\app\apps</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\search\SearchPlane.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\search\QuickOpenPlane.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\search\SearchEditbox.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\search\GlobalSearchEditbox.h">
+      <Filter>editor\app\file_search</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\apps\web\WebAppMsgHander.h">
+      <Filter>editor\app\apps\web</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\setting\SettingApp.h">
+      <Filter>editor\app\setting</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\draw\TerminalBuiltinGlyphs.h">
+      <Filter>editor\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\PrettyTextSrvProtocol.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\PrettyTextSrvClient.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\SrvIocpMessageChannel.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\FileSource.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\FileIconCache.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\ExplorerApp.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\ExplorerModel.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\ExplorerSideBarApp.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\ShellContextMenu.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\explorer\LocalIndex.h">
+      <Filter>editor\app\explorer</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\preview\AppPreviewPlane.h">
+      <Filter>editor\app\preview</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\image\ImageApp.h">
+      <Filter>editor\app\image</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\home\HomeApp.h">
+      <Filter>editor\app\home</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\home\HomeRecent.h">
+      <Filter>editor\app\home</Filter>
+    </ClInclude>
+    <ClInclude Include="editor\app\common\CloudStorageFactory.h">
+      <Filter>editor\global</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res.rc">
+      <Filter>src</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="editor\draw\TerminalBoxDrawingTable.inl">
+      <Filter>editor\draw</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+# Build artifacts from the batch harnesses / ad-hoc probes.
+*.obj
+*.exe
+*.exp
+*.lib
+*.pdb

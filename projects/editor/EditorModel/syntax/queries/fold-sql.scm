@@ -1,0 +1,23 @@
+; Fold regions for the SQL grammar.
+(select) @fold
+(subquery) @fold
+(cte) @fold
+(create_table) @fold
+(create_function) @fold
+(create_view) @fold
+(create_materialized_view) @fold
+(create_index) @fold
+(create_trigger) @fold
+(create_type) @fold
+(create_sequence) @fold
+(function_body) @fold
+(block) @fold
+(case) @fold
+(parenthesized_expression) @fold
+(array) @fold
+(values) @fold
+(insert) @fold
+(update) @fold
+(delete) @fold
+(comment) @fold
+(comment_statement) @fold

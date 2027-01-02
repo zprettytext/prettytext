@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "dark-and-smooth",
+  "name": "Dark and Smooth",
+  "version": "1.0.0",
+  "isDark": true,
+  "global": {
+    "font": "Segoe UI,14,Normal",
+    "colors": {
+      "WindowBack": "#14191F",
+      "PanelBack": "#252526",
+      "PanelHover": "#2A2D2E",
+      "PanelActive": "#333333",
+      "Border": "#333333",
+      "BorderHover": "#454545",
+      "Text": "#D4D4D4",
+      "TextSecondary": "#808080",
+      "TextDisabled": "#555555",
+      "Accent": "#007ACC",
+      "AccentHover": "#1683C7",
+      "TextOnAccent": "#FFFFFF",
+      "SelectionBack": "#264F78",
+      "SelectionFront": "#FFFFFF",
+      "FocusBorder": "#007FD4",
+      "Error": "#F44747",
+      "Warning": "#CCA700",
+      "Success": "#6A9955",
+      "ChromePanel": "#1C1E22C0",
+      "ChromeFrame": "#DCDCDC50",
+      "ChromeFrameHilite": "#DCDCDCA0",
+      "ChromeIndicator": "#007FFFC8",
+      "ChromeIndicatorBright": "#00BEFFC8",
+      "ChromeIndicatorHilite": "#00FEFFC8",
+      "ChromeIcon": "#DCDCDCC8",
+      "ChromeLabel": "#DCDCDCC8",
+      "ChromeScrollbar": "#50505050",
+      "ChromeTextBoxBack": "#1E1E1E",
+      "EditorBack": "#14191F",
+      "EditorFront": "#7395AA",
+      "EditorLineNumber": "#3A4B57",
+      "EditorLineNumberActive": "#7395AA",
+      "EditorCurrentLine": "#1C232A",
+      "EditorIndentGuide": "#222C34",
+      "EditorWhitespace": "#53575B",
+      "EditorCursor": "#BBC8F0",
+      "EditorSelectionBack": "#232A33",
+      "EditorSelectionFront": "#B2C5D0",
+      "EditorHighlightBack": "#2C3842",
+      "EditorHighlightFront": "#C7D5DD",
+      "EditorSearchPath": "#0287FF",
+      "EditorSearchLabel": "#445764",
+      "EditorBracketMatch": "#27323B",
+      "EditorKeyword": "#9AB77C",
+      "EditorString": "#4FAA79",
+      "EditorNumber": "#4FAA79",
+      "EditorComment": "#697364",
+      "EditorVariable": "#7395AA",
+      "EditorVariableKnown": "#7395AA",
+      "EditorFunction": "#7395AA",
+      "EditorFunctionDef": "#7395AA",
+      "EditorFunctionDec": "#7395AA",
+      "EditorFunctionCall": "#7395AA",
+      "EditorType": "#985E63",
+      "EditorPreprocessor": "#4FAA79",
+      "EditorOperator": "#7395AA",
+      "EditorPunctuation": "#658295",
+      "EditorConstant": "#9AB77C",
+      "EditorAttribute": "#4FAA79",
+      "MarkdownBack": "#14191F",
+      "MarkdownFront": "#7395AA",
+      "MarkdownHeading": "#FFFFFF",
+      "MarkdownLink": "#4EA1F3",
+      "MarkdownCode": "#CE9178",
+      "MarkdownCodeBack": "#252526",
+      "MarkdownQuote": "#A0A0A0",
+      "MarkdownBorder": "#404040",
+      "MarkdownListMarker": "#808080",
+      "MarkdownHorizontalRule": "#404040"
+    },
+    "settings": {
+      "cornerRadius": 4.0,
+      "borderWidth": 1.0,
+      "controlHeight": 30.0,
+      "spacing": 8.0,
+      "padding": 8.0,
+      "scrollbarWidth": 8.0,
+      "frameCornerRadius": 3.0,
+      "disabledOpacity": 0.3,
+      "elementBackgroundOpacity": 0.12549019607843137
+    }
+  },
+  "apps": {
+    "editor": {
+      "fontScale": 1.0,
+      "overrides": {
+        "font": "Cascadia Code",
+        "settings": {
+          "spacing": 4.0,
+          "padding": 8.0
+        }
+      }
+    },
+    "markdown": {
+      "fontScale": 1.1,
+      "overrides": {
+        "font": "Segoe UI",
+        "settings": {
+          "spacing": 10.0,
+          "padding": 12.0
+        }
+      }
+    },
+    "cmd": {
+      "fontScale": 1.0,
+      "overrides": {
+        "font": "Droid Sans Mono,14"
+      }
+    }
+  }
+}

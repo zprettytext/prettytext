@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="ColorPanel.h" />
+    <ClInclude Include="ColorPickerApp.h" />
+    <ClInclude Include="ColorUtils.h" />
+    <ClInclude Include="D2DRenderer.h" />
+    <ClInclude Include="DXGICapture.h" />
+    <ClInclude Include="ScreenCapture.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ColorPickerApp.cpp" />
+    <ClCompile Include="ColorUtils.cpp" />
+    <ClCompile Include="D2DRenderer.cpp" />
+    <ClCompile Include="DXGICapture.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="ScreenCapture.cpp" />
+    <ClCompile Include="ColorPanel.cpp" />
+  </ItemGroup>
+</Project>

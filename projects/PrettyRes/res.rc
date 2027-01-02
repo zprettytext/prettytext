@@ -1,0 +1,98 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include <winres.h>
+#include "include/PrettyUtils/PrettyRes.h"
+#include "include/PrettyUtils/PrettyVersion.h"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+VS_VERSION_INFO VERSIONINFO
+ VERSION_BLOCK_V
+ FILEFLAGSMASK 0x1fL
+ FILEFLAGS 0x8L
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+          VERSION_BLOCK_INFO
+          VALUE "OriginalFilename",	"PrettyRes.dll"
+          VALUE "FileDescription", ""
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+//IDC_DEVHELPER           ICON                    "image\\icon\\DevHelper.ico"
+
+//skin
+
+//IDXML_CMMSTYLE                                        XML             "skin\\CmmStyle.xml"
+//IDXML_COLORRES                                        XML             "skin\\ColorRes.xml"
+//
+//
+//IDJSON_SETTING                                        JSON            "json\\DevHelpSetting.json"
+//IDJSON_SLN_CONFIG                                     JSON            "json\\VSProjectConfig.json"
+////IDWEB_PACKAGE_JFROG                                   ZIP             "web-package\\jfrog.zip"
+////IDWEB_PACKAGE_DEVHELP_CLIENT                          ZIP             "web-package\\devhelper-client.zip"
+//
+////image
+//icon_setting_accessibility.svg                      ZPIMGRES        "image\\icon\\icon_setting_accessibility.svg"
+//btn_blue_24.svg                                     ZPIMGRES        "image\\button\\btn_blue_24.svg"
+//btn_gray_24.svg                                     ZPIMGRES        "image\\button\\btn_gray_24.svg"
+
+IDR_TTF_TEXTICO                TTF                     "font\\TextIco.ttf"
+IDR_TTF_DROID_SANS_MONO        TTF                     "font\\Droid Sans Mono.ttf"
+IDR_TTF_ELEMENTS               TTF                     "font\\elements_basic.ttf"
+
+//IDR_XML_ADD_DIR_DLG        XML                     "xml\\add_dir_dlg.xml"
+//IDR_XML_ADD_NODE_DLG       XML                     "xml\\add_node_dlg.xml"
+//IDR_XML_REPLACE_DLG        XML                     "xml\\replace_dlg.xml"
+//IDR_XML_SEARCH_DLG         XML                     "xml\\search_dlg.xml"
+//IDR_XML_SEARCH_REPLACE     XML                     "xml\\search_replace.xml"
+
+IDR_JSON_CODE_PAGE                JSON                       "json\\codepage.json"
+IDR_JSON_SETTING                  JSON                       "json\\setting_new.json"
+IDR_JSON_WEBAPP_VERSION            JSON                       "json\\webapp_version.json"
+IDR_JSON_THEME_DARK                JSON                       "json\\theme\\dark.json"
+IDR_JSON_THEME_AMOYLY              JSON                       "json\\theme\\amoyly.json"
+IDR_JSON_THEME_CUSTOM_DARK         JSON                       "json\\theme\\custom-dark.json"
+IDR_JSON_THEME_DARK_AND_SMOOTH     JSON                       "json\\theme\\dark-and-smooth.json"
+IDR_JSON_LANGUAGE_CPP             JSON                       "json\\language\\cpp.json"
+IDR_JSON_LANGUAGE_CPP_TEMPLATE    JSON                       "json\\language\\cpp.template"
+IDR_JSON_LANGUAGE_BASH            JSON                       "json\\language\\bash.json"
+IDR_JSON_LANGUAGE_CSS             JSON                       "json\\language\\css.json"
+IDR_JSON_LANGUAGE_GN              JSON                       "json\\language\\gn.json"
+IDR_JSON_LANGUAGE_HTML            JSON                       "json\\language\\html.json"
+IDR_JSON_LANGUAGE_HTML_TEMPLATE   JSON                       "json\\language\\HTML.template"
+IDR_JSON_LANGUAGE_JAVASCRIPT      JSON                       "json\\language\\javascript.json"
+IDR_JSON_LANGUAGE_JSON            JSON                       "json\\language\\json.json"
+IDR_JSON_LANGUAGE_PHP             JSON                       "json\\language\\php.json"
+IDR_JSON_LANGUAGE_PYTHON          JSON                       "json\\language\\python.json"
+IDR_JSON_LANGUAGE_SQL             JSON                       "json\\language\\sql.json"
+IDR_JSON_LANGUAGE_XML             JSON                       "json\\language\\xml.json"
+IDR_JSON_LANGUAGE_HTML_PLAINTTEXT JSON                       "json\\language\\htmlplaintext.json"
+IDR_JS_TAURI_BRIDGE               JS                         "js\\tauri_bridge.js"
+
+
+IDR_SVG_LOADING_SPINNER           SVG                        "svg\\loading_spinner.svg"
+IDR_PNG_NOVA_32                PNG                        "image\\nova\\nova_32.png"
+IDR_PNG_NOVA_64                PNG                        "image\\nova\\nova_64.png"
+IDR_PNG_NOVA_96                PNG                        "image\\nova\\nova_96.png"
+IDR_PNG_NOVA_128               PNG                        "image\\nova\\nova_128.png"
+IDR_PNG_NOVA_192               PNG                        "image\\nova\\nova_192.png"
+IDR_PNG_NOVA_256               PNG                        "image\\nova\\nova_256.png"
+IDR_PNG_NOVA_512               PNG                        "image\\nova\\nova_512.png"
+IDR_PNG_NOVA_NAME_ZH              PNG                        "image\\nova\\nova_name_zh.png"
+IDR_PNG_NOVA_NAME_EN              PNG                        "image\\nova\\nova_name_en.png"
+
+IDR_ZIP_PRETTY_WEBAPP             ZIP                        "zip\\webapps.zip"

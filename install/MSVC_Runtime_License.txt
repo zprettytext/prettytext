@@ -1,0 +1,17 @@
+Third-party notices: Microsoft Visual C++ 2022 runtime
+
+PrettyText includes the following redistributable components from Microsoft
+Visual Studio 2022 (MSVC 14.x), installed next to PrettyText.exe:
+
+  msvcp140.dll
+  vcruntime140.dll
+  vcruntime140_1.dll
+
+These DLLs are redistributed under the license terms of Microsoft Visual
+Studio 2022. The redistribution notice shipped with Visual Studio 2022 reads:
+
+  Distributable Code for Microsoft Visual Studio 2022 (Includes Utilities &
+  BuildServer Files)
+
+  For the latest version of this Redist file, please visit
+  https://aka.ms/vs/17/redist.txt

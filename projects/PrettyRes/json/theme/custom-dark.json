@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "custom-dark",
+  "name": "Custom Dark",
+  "version": "1.0.0",
+  "isDark": true,
+  "global": {
+    "font": "Segoe UI,14,Normal",
+    "colors": {
+      "WindowBack": "#22282A",
+      "PanelBack": "#252526",
+      "PanelHover": "#2A2D2E",
+      "PanelActive": "#333333",
+      "Border": "#333333",
+      "BorderHover": "#454545",
+      "Text": "#BBBBBB",
+      "TextSecondary": "#808080",
+      "TextDisabled": "#555555",
+      "Accent": "#007ACC",
+      "AccentHover": "#1683C7",
+      "TextOnAccent": "#FFFFFF",
+      "SelectionBack": "#EC7600",
+      "SelectionFront": "#22282A",
+      "FocusBorder": "#007FD4",
+      "Error": "#F44747",
+      "Warning": "#CCA700",
+      "Success": "#6A9955",
+      "ChromePanel": "#1C1E22C0",
+      "ChromeFrame": "#DCDCDC50",
+      "ChromeFrameHilite": "#DCDCDCA0",
+      "ChromeIndicator": "#007FFFC8",
+      "ChromeIndicatorBright": "#00BEFFC8",
+      "ChromeIndicatorHilite": "#00FEFFC8",
+      "ChromeIcon": "#DCDCDCC8",
+      "ChromeLabel": "#DCDCDCC8",
+      "ChromeScrollbar": "#50505050",
+      "ChromeTextBoxBack": "#1E1E1E",
+      "EditorBack": "#22282A",
+      "EditorFront": "#BBBBBB",
+      "EditorLineNumber": "#555555",
+      "EditorLineNumberActive": "#FFFF00",
+      "EditorCurrentLine": "#444444",
+      "EditorIndentGuide": "#404040",
+      "EditorWhitespace": "#404040",
+      "EditorCursor": "#AEAFAD",
+      "EditorSelectionBack": "#EC7600",
+      "EditorSelectionFront": "#22282A",
+      "EditorHighlightBack": "#6C7B8B",
+      "EditorHighlightFront": "#FFFFFF",
+      "EditorSearchPath": "#0287FF",
+      "EditorSearchLabel": "#666666",
+      "EditorBracketMatch": "#3A3D41",
+      "EditorKeyword": "#93C763",
+      "EditorString": "#EC7600",
+      "EditorNumber": "#FFCD22",
+      "EditorComment": "#66747B",
+      "EditorVariable": "#00C0C0",
+      "EditorVariableKnown": "#BBBB11",
+      "EditorFunction": "#FF0000",
+      "EditorFunctionDef": "#FF0000",
+      "EditorFunctionDec": "#FF0000",
+      "EditorFunctionCall": "#FF0000",
+      "EditorType": "#93C763",
+      "EditorPreprocessor": "#EE00EE",
+      "EditorOperator": "#BBBBBB",
+      "EditorPunctuation": "#BBBBBB",
+      "EditorConstant": "#BBBB11",
+      "EditorAttribute": "#EE00EE",
+      "MarkdownBack": "#1E1E1E",
+      "MarkdownFront": "#D4D4D4",
+      "MarkdownHeading": "#FFFFFF",
+      "MarkdownLink": "#4EA1F3",
+      "MarkdownCode": "#CE9178",
+      "MarkdownCodeBack": "#252526",
+      "MarkdownQuote": "#A0A0A0",
+      "MarkdownBorder": "#404040",
+      "MarkdownListMarker": "#808080",
+      "MarkdownHorizontalRule": "#404040"
+    },
+    "settings": {
+      "cornerRadius": 4.0,
+      "borderWidth": 1.0,
+      "controlHeight": 30.0,
+      "spacing": 8.0,
+      "padding": 8.0,
+      "scrollbarWidth": 8.0,
+      "frameCornerRadius": 3.0,
+      "disabledOpacity": 0.3,
+      "elementBackgroundOpacity": 0.12549019607843137
+    }
+  },
+  "apps": {
+    "editor": {
+      "fontScale": 1.0,
+      "overrides": {
+        "font": "Cascadia Code",
+        "settings": {
+          "spacing": 4.0,
+          "padding": 8.0
+        }
+      }
+    },
+    "markdown": {
+      "fontScale": 1.1,
+      "overrides": {
+        "font": "Segoe UI",
+        "settings": {
+          "spacing": 10.0,
+          "padding": 12.0
+        }
+      }
+    },
+    "cmd": {
+      "fontScale": 1.0,
+      "overrides": {
+        "font": "Cascadia Code"
+      }
+    }
+  }
+}

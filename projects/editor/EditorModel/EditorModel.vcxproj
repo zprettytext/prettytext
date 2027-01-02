@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="15.0">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="FinalRelease|Win32">
+      <Configuration>FinalRelease</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="FinalRelease|x64">
+      <Configuration>FinalRelease</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4DCE9C32-085E-4605-B37D-40AF93BFF7A8}</ProjectGuid>
+    <RootNamespace>EditorView</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>EditorModel</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="..\..\..\build\props\release.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'" Label="PropertySheets">
+    <Import Project="..\..\..\build\props\final-release.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>15.0.28127.55</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <IntDir>$(Configuration)\$(ProjectName)\</IntDir>
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'">
+    <IntDir>$(Configuration)\$(ProjectName)\</IntDir>
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>../ZwTools/winplatform/base;../ZwTools;./;../ZwTools/third_party/icu/include;../ZwTools/third_party/rapidjson/include;./editor;../ZwTools/third_party/glog/src/windows;../ZwTools/third_party/protobuf/src;../ZwTools/third_party/sqlite3/src;../ZwTools/third_party;../ZwShare;..\ZwTools\third_party\chromium;..\ZwTools\third_party\nano-signal-slot;..\..\..\3rdparty\tree-sitter\tree-sitter\lib\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;EDITORVIEW_DLL;EDITORVIEW_EXPORTS;EDITOR_MODEL_EXPORTS;GLOG_NO_ABBREVIATED_SEVERITIES;USE_CRC_CHECK_TEXT_MODIFY;_DISABLE_DEPRECATE_LTL_MESSAGE;COMPONENT_BUILD;ZWSHARE_DLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <Profile>true</Profile>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>../ZwTools/winplatform/base;../ZwTools;./;../ZwTools/third_party/icu/include;../ZwTools/third_party/rapidjson/include;./editor;../ZwTools/third_party/glog/src/windows;../ZwTools/third_party/protobuf/src;../ZwTools/third_party/sqlite3/src;../ZwTools/third_party;../ZwShare;..\ZwTools\third_party\chromium;..\ZwTools\third_party\nano-signal-slot;..\..\..\3rdparty\tree-sitter\tree-sitter\lib\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;EDITORVIEW_DLL;EDITORVIEW_EXPORTS;EDITOR_MODEL_EXPORTS;GLOG_NO_ABBREVIATED_SEVERITIES;USE_CRC_CHECK_TEXT_MODIFY;_DISABLE_DEPRECATE_LTL_MESSAGE;COMPONENT_BUILD;ZWSHARE_DLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <Profile>true</Profile>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>./;./editor;./include;../;..\..\..\3rdparty\tree-sitter\tree-sitter\lib\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;COMPONENT_BUILD;EDITOR_MODEL_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>MaxSpeed</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link />
+    <Link />
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>onecore.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <DelayLoadDLLs>TreeSitterCore.dll</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>./;./editor;./include;../;..\..\..\3rdparty\tree-sitter\tree-sitter\lib\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;COMPONENT_BUILD;EDITOR_MODEL_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link />
+    <Link />
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>onecore.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <DelayLoadDLLs>TreeSitterCore.dll</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="core\EditorRBTree.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="io\EditorFile.cpp" />
+    <ClCompile Include="io\EditorSetting.cpp" />
+    <ClCompile Include="io\FileMapping.cpp" />
+    <ClCompile Include="io\TextVirtualMemory.cpp" />
+    <ClCompile Include="line\BufferLine.cpp" />
+    <ClCompile Include="line\LogicLine.cpp" />
+    <ClCompile Include="line\NormalLine.cpp" />
+    <ClCompile Include="line\TextLine.cpp" />
+    <ClCompile Include="line\LineIterator.cpp" />
+    <ClCompile Include="line\LineWrapperHelp.cpp" />
+    <ClCompile Include="modify\ModifyRecords.cpp" />
+    <ClCompile Include="modify\ModifyGroup.cpp" />
+    <ClCompile Include="modify\TextModify.cpp" />
+    <ClCompile Include="search\BackForwardViewSearch.cpp" />
+    <ClCompile Include="src\EditorModel.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='OptRelease|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="syntax\SyntaxHighlightData.cpp" />
+    <ClCompile Include="syntax\SyntaxService.cpp" />
+    <ClCompile Include="syntax\TreeSitterParser.cpp" />
+    <ClCompile Include="syntax\HighlightCache.cpp" />
+    <ClCompile Include="syntax\QueryRegistry.cpp" />
+    <ClCompile Include="syntax\TreeSitterLanguageLoader.cpp" />
+    <ClCompile Include="syntax\TextFormatter.cpp" />
+    <ClCompile Include="syntax\plugin\PluginManifest.cpp" />
+    <ClCompile Include="syntax\plugin\LanguagePluginManager.cpp" />
+    <ClCompile Include="textbuffer\TextBlock.cpp" />
+    <ClCompile Include="textbuffer\TextModel.cpp" />
+    <ClCompile Include="textbuffer\TextModelMgr.cpp" />
+    <ClCompile Include="utils\EditorModelUtils.cpp" />
+    <ClCompile Include="utils\TextlineLoadHelp.cpp" />
+    <ClCompile Include="utils\TextLineParser.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="common\LineCol.h" />
+    <ClInclude Include="common\Range.h" />
+    <ClInclude Include="core\EditorRBTree.h" />
+    <ClInclude Include="io\EditorFile.h" />
+    <ClInclude Include="io\EditorSetting.h" />
+    <ClInclude Include="io\FileMapping.h" />
+    <ClInclude Include="io\TextVirtualMemory.h" />
+    <ClInclude Include="line\LogicLine.h" />
+    <ClInclude Include="line\NormalLine.h" />
+    <ClInclude Include="line\BufferLine.h" />
+    <ClInclude Include="line\TextLine.h" />
+    <ClInclude Include="line\LineIterator.h" />
+    <ClInclude Include="line\LineWrapperHelp.h" />
+    <ClInclude Include="modify\ModifyRecords.h" />
+    <ClInclude Include="modify\ModifyGroup.h" />
+    <ClInclude Include="modify\TextModify.h" />
+    <ClInclude Include="search\BackForwardViewSearch.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="syntax\SyntaxHighlightData.h" />
+    <ClInclude Include="syntax\SyntaxTypes.h" />
+    <ClInclude Include="syntax\TextSource.h" />
+    <ClInclude Include="syntax\TextEditDiff.h" />
+    <ClInclude Include="syntax\SyntaxService.h" />
+    <ClInclude Include="syntax\TreeSitterParser.h" />
+    <ClInclude Include="syntax\HighlightCache.h" />
+    <ClInclude Include="syntax\QueryRegistry.h" />
+    <ClInclude Include="syntax\TreeSitterLanguageLoader.h" />
+    <ClInclude Include="syntax\EmbeddedQueries.h" />
+    <ClInclude Include="syntax\TextFormatter.h" />
+    <ClInclude Include="syntax\plugin\PluginManifest.h" />
+    <ClInclude Include="syntax\plugin\LanguagePluginManager.h" />
+    <ClInclude Include="syntax\plugin\PluginVersion.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="textbuffer\TextBlock.h" />
+    <ClInclude Include="textbuffer\SharedLineText.h" />
+    <ClInclude Include="textbuffer\TextSnapshot.h" />
+    <ClInclude Include="textbuffer\TextMemPool.h" />
+    <ClInclude Include="textbuffer\TextModelMgr.h" />
+    <ClInclude Include="textbuffer\TextModel.h" />
+    <ClInclude Include="utils\EditorModelUtils.h" />
+    <ClInclude Include="utils\TextLineParser.h" />
+    <ClInclude Include="utils\TextlineLoadHelp.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\external\zprettyui\3rdparty\elements\build\lib\elements.vcxproj">
+      <Project>{c3ee3708-29c2-3f05-9758-7cd58cd4a176}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\chromium\chromium.vcxproj">
+      <Project>{785baa40-99c8-491e-b95b-a7ea0a8abc78}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\compact_enc_det\compact_enc_det\compact_enc_det\compact_enc_det.vcxproj">
+      <Project>{27e3163b-f20e-4e26-8eee-fd722900c63d}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tinyxml\tinyxml.vcxproj">
+      <Project>{5e053174-349f-4e57-a2a9-304c0e74f146}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\ElementUI\ElementUI.vcxproj">
+      <Project>{2863dac7-80e7-486d-9a2d-90720570c7d6}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\PrettyRes\PrettyRes.vcxproj">
+      <Project>{d8573f1f-777f-411f-9298-538afa2ffd00}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\PrettyUtils\PrettyUtils.vcxproj">
+      <Project>{ce554153-14fa-4ce6-9d27-a189f46ac87d}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\tree-sitter\TreeSitterCore.vcxproj">
+      <Project>{956e5124-b492-407e-9e15-c05dc6a9d38f}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\tree-sitter-c\TreeSitterC.vcxproj">
+      <Project>{29dfd10c-207f-4da1-a639-1d6a2043f2da}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterCmake.vcxproj">
+      <Project>{c04c4701-6ebb-52ae-9e13-15b05f0d362a}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\tree-sitter-cpp\TreeSitterCpp.vcxproj">
+      <Project>{c8e7384f-14bf-44ed-ace4-363e4a628687}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\tree-sitter-rust\TreeSitterRust.vcxproj">
+      <Project>{7b2f5c41-9e3a-4d68-b0c7-1a2e6f845d93}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterJson.vcxproj">
+      <Project>{12bf16de-30ca-577f-9989-610cdca55e7b}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterXml.vcxproj">
+      <Project>{935ae92a-b33a-5653-aca0-61285cdd1b59}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterJavascript.vcxproj">
+      <Project>{c6f47e15-9bc0-5c67-9228-26817ade3c2d}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterTypescript.vcxproj">
+      <Project>{eadf0fac-08ff-58f3-81b8-20f85b4d0e9c}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterHtml.vcxproj">
+      <Project>{61959d46-aa7a-571e-81b4-d9e043211b71}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterCss.vcxproj">
+      <Project>{37536e28-d758-5abe-acce-964d1550681e}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterPython.vcxproj">
+      <Project>{f46edfa4-a5f6-5f31-8e48-9257a0e6f418}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterBash.vcxproj">
+      <Project>{75490ef8-4297-5125-a969-0b2d0255b500}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterSql.vcxproj">
+      <Project>{2d5991dd-fde9-51c5-bda7-3d5404975083}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterPowershell.vcxproj">
+      <Project>{e5325831-50d3-586e-b33e-9e61bff5accc}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterBatch.vcxproj">
+      <Project>{1ad97d99-6cf6-5d68-a7af-8ae3211c0ca0}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterProto.vcxproj">
+      <Project>{940a9eb5-fe74-5f24-86e9-b09b4e9cf14d}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\tree-sitter-markdown\TreeSitterMarkdown.vcxproj">
+      <Project>{be8f7a8b-0d56-4341-a57f-774d96b33f64}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\3rdparty\tree-sitter\plugins\TreeSitterYaml.vcxproj">
+      <Project>{01a775fb-3870-5da6-bde1-1835103824f2}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res.rc">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='OptRelease|x64'">../../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|x64'">../../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">../../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

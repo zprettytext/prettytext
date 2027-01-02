@@ -1,0 +1,1 @@
+{"grammars":[{"name":"proto","camelcase":"Proto","title":"Protocol Buffers","scope":"source.proto","file-types":["proto"],"class-name":"TreeSitterProto"}],"metadata":{"version":"0.1.0","license":"MIT"},"bindings":{"c":true}}

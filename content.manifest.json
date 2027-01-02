@@ -1,0 +1,410 @@
+{
+  "$schema": "./content.manifest.schema.json",
+  "version": 1,
+  "defaults": {
+    "sourceLanguage": "zh",
+    "languages": [
+      "zh",
+      "en"
+    ]
+  },
+  "entries": [
+    {
+      "id": "getting-started/introduction",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/getting-started/introduction",
+      "sourceLanguage": "zh",
+      "category": "getting-started",
+      "slug": "introduction",
+      "order": 1,
+      "format": "md",
+      "title": {
+        "zh": "产品介绍",
+        "en": "What is PrettyText"
+      },
+      "description": {
+        "zh": "一个窗口装下编辑器、终端、文件树与全局搜索 —— 认识 PrettyText 的定位与核心能力。",
+        "en": "An editor, terminals, a file tree and global search in one window — what PrettyText is and what it does."
+      },
+      "tags": [
+        "overview"
+      ],
+      "updated": "2026-11-28",
+      "badge": "updated",
+      "sourceHash": "73f79d84103c359569ceb5c322ce5cb569615438f706b24b5d96b082893248fc",
+      "syncedAt": "2026-11-28T11:14:09.776Z"
+    },
+    {
+      "id": "getting-started/installation",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/getting-started/installation",
+      "sourceLanguage": "zh",
+      "category": "getting-started",
+      "slug": "installation",
+      "order": 2,
+      "format": "md",
+      "title": {
+        "zh": "安装与启动",
+        "en": "Installation"
+      },
+      "description": {
+        "zh": "获取 PrettyText、完成安装，并了解首次启动时的目录与终端行为。",
+        "en": "Get PrettyText, install it, and learn how the first launch behaves."
+      },
+      "tags": [
+        "install",
+        "setup"
+      ],
+      "updated": "2026-11-28",
+      "sourceHash": "16a5ee53c7a1df81316083fd948f9fde5e921993dd9ea2261ef111ff4a9d8942",
+      "syncedAt": "2026-11-28T11:14:09.779Z"
+    },
+    {
+      "id": "getting-started/quickstart",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/getting-started/quickstart",
+      "sourceLanguage": "zh",
+      "category": "getting-started",
+      "slug": "quickstart",
+      "order": 3,
+      "format": "mdx",
+      "title": {
+        "zh": "5 分钟上手",
+        "en": "Five-Minute Tour"
+      },
+      "description": {
+        "zh": "打开文件夹、编辑文件、在终端里运行命令，并确认 Git 分支状态。",
+        "en": "Open a folder, edit a file, run a command, and check your Git branch — in five minutes."
+      },
+      "tags": [
+        "quickstart",
+        "tutorial"
+      ],
+      "updated": "2026-11-28",
+      "sourceHash": "80d647d28b869090eb5eb57ae5e3c1a07dc65ad432853bcebadf836dd554c7d7",
+      "syncedAt": "2026-11-28T11:14:09.780Z"
+    },
+    {
+      "id": "getting-started/interface",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/getting-started/interface",
+      "sourceLanguage": "zh",
+      "category": "getting-started",
+      "slug": "interface",
+      "order": 4,
+      "format": "md",
+      "title": {
+        "zh": "界面总览",
+        "en": "Interface Overview"
+      },
+      "description": {
+        "zh": "顶部 Tab 与搜索框、左侧文件树、中央编辑区、底部状态栏，各自负责什么。",
+        "en": "Tabs and search on top, file tree on the left, editing area in the middle, status bar at the bottom."
+      },
+      "tags": [
+        "ui",
+        "layout"
+      ],
+      "updated": "2026-11-20",
+      "sourceHash": "2a9d588459234c4af28eefe60e9d59e5bc87fdce10ba39397a462d1f006f8bbe",
+      "syncedAt": "2026-11-28T11:14:09.780Z"
+    },
+    {
+      "id": "editor/editing-basics",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/editor/editing-basics",
+      "sourceLanguage": "zh",
+      "category": "editor",
+      "slug": "editing-basics",
+      "order": 1,
+      "format": "md",
+      "title": {
+        "zh": "基础编辑",
+        "en": "Editing Basics"
+      },
+      "description": {
+        "zh": "新建、打开、保存、另存为，自动换行，链接识别，以及 VIM 键位模式的启用。",
+        "en": "New, open, save, Save As, word wrap, link detection, and the VIM keybinding mode."
+      },
+      "tags": [
+        "editing",
+        "workflow"
+      ],
+      "updated": "2026-11-18",
+      "sourceHash": "77130a2034354db109d074f900518a42d5c07d4e77b7ebc31bd92ebd961915fb",
+      "syncedAt": "2026-11-28T11:14:09.781Z"
+    },
+    {
+      "id": "editor/syntax-and-folding",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/editor/syntax-and-folding",
+      "sourceLanguage": "zh",
+      "category": "editor",
+      "slug": "syntax-and-folding",
+      "order": 2,
+      "format": "md",
+      "title": {
+        "zh": "语法高亮与折叠",
+        "en": "Syntax Highlighting & Folding"
+      },
+      "description": {
+        "zh": "C++ 函数折叠、高亮重算与字符串/URL 高亮的实现方式与使用建议。",
+        "en": "C++ function folding, highlight recomputation, and how string and URL highlighting works."
+      },
+      "tags": [
+        "editor",
+        "highlight"
+      ],
+      "updated": "2026-11-18",
+      "sourceHash": "a339519f459e5c7ba1ce0700692bb6e76ba0d9a5948b2dac6042df0fd40862fd",
+      "syncedAt": "2026-11-28T11:14:09.781Z"
+    },
+    {
+      "id": "editor/large-files",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/editor/large-files",
+      "sourceLanguage": "zh",
+      "category": "editor",
+      "slug": "large-files",
+      "order": 3,
+      "format": "md",
+      "title": {
+        "zh": "大文件与编码",
+        "en": "Large Files & Encodings"
+      },
+      "description": {
+        "zh": "打开几百 MB 的日志、在乱码与正确编码之间切换，并避免保存时破坏原文件。",
+        "en": "Open hundred-megabyte logs, fix garbled text, and avoid damaging files when saving."
+      },
+      "tags": [
+        "performance",
+        "encoding"
+      ],
+      "updated": "2026-11-12",
+      "sourceHash": "3be2d7ae4226f28e3c2db99b801efb9084ebcde3a538ce068dfc4f9219709983",
+      "syncedAt": "2026-11-28T11:14:09.782Z"
+    },
+    {
+      "id": "editor/image-viewer",
+      "type": "guide",
+      "status": "published",
+      "source": "docs/image-viewer.md",
+      "sourceLanguage": "zh",
+      "category": "editor",
+      "slug": "image-viewer",
+      "order": 4,
+      "format": "md",
+      "title": {
+        "zh": "图片查看器",
+        "en": "Image Viewer"
+      },
+      "description": {
+        "zh": "在内置查看器中打开图片：缩放、平移、旋转、逐帧播放动画，查看 EXIF 信息并打印。",
+        "en": "Open images in the built-in viewer: zoom, pan, rotate, step through animations, inspect EXIF and print."
+      },
+      "tags": [
+        "images",
+        "viewer",
+        "print"
+      ],
+      "badge": "new",
+      "updated": "2026-11-28",
+      "sourceHash": "976ad79dee49c3104d37b954d595331c531433e4040e3a4438f69824d86ccb2c",
+      "syncedAt": "2026-11-28T11:14:09.782Z"
+    },
+    {
+      "id": "terminal/terminal-basics",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/terminal/terminal-basics",
+      "sourceLanguage": "zh",
+      "category": "terminal",
+      "slug": "terminal-basics",
+      "order": 1,
+      "format": "md",
+      "title": {
+        "zh": "终端基础",
+        "en": "Terminal Basics"
+      },
+      "description": {
+        "zh": "新建 CMD 与 PowerShell 终端、设置启动目录，以及剪贴板与拖放的操作细节。",
+        "en": "Create CMD and PowerShell terminals, set the start directory, and use copy/paste and drag-and-drop."
+      },
+      "tags": [
+        "terminal",
+        "shell"
+      ],
+      "updated": "2026-11-25",
+      "sourceHash": "6a22d4a3d8f067f96050ed978ab504c339440b18e30a84873137df1546545020",
+      "syncedAt": "2026-11-28T11:14:09.782Z"
+    },
+    {
+      "id": "terminal/git-prompt",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/terminal/git-prompt",
+      "sourceLanguage": "zh",
+      "category": "terminal",
+      "slug": "git-prompt",
+      "order": 2,
+      "format": "md",
+      "title": {
+        "zh": "提示符显示 Git 分支",
+        "en": "Git Branch in the Prompt"
+      },
+      "description": {
+        "zh": "在 CMD 与 PowerShell 提示符上直接看到当前分支、ahead/behind 与工作区改动。",
+        "en": "See the current branch, ahead/behind and dirty state directly in CMD and PowerShell prompts."
+      },
+      "tags": [
+        "git",
+        "terminal",
+        "prompt"
+      ],
+      "updated": "2026-11-25",
+      "badge": "new",
+      "sourceHash": "92864317b131ab6ffb2196f0b0b936d2d7cffb15f2d3dacd43a6a4402d85bead",
+      "syncedAt": "2026-11-28T11:14:09.783Z"
+    },
+    {
+      "id": "search/global-search",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/search/global-search",
+      "sourceLanguage": "zh",
+      "category": "search",
+      "slug": "global-search",
+      "order": 1,
+      "format": "md",
+      "title": {
+        "zh": "全局搜索",
+        "en": "Global Search"
+      },
+      "description": {
+        "zh": "限定文件夹范围搜索文件内容，处理结果列表，并恢复上一次搜索会话。",
+        "en": "Search file contents within a folder, work through results, and restore your last session."
+      },
+      "tags": [
+        "search",
+        "workflow"
+      ],
+      "updated": "2026-11-22",
+      "sourceHash": "d66a96ed02329a6a1f481bc7222493ce04367f901243e9cdb226d84439341661",
+      "syncedAt": "2026-11-28T11:14:09.783Z"
+    },
+    {
+      "id": "files/file-tree",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/files/file-tree",
+      "sourceLanguage": "zh",
+      "category": "files",
+      "slug": "file-tree",
+      "order": 1,
+      "format": "md",
+      "title": {
+        "zh": "文件树与目录浏览",
+        "en": "File Tree & Folders"
+      },
+      "description": {
+        "zh": "打开文件夹、浏览目录树、访问最近目录，以及中文路径与自动刷新的处理。",
+        "en": "Open folders, browse the tree, reopen recent folders, and how Chinese paths and auto-refresh behave."
+      },
+      "tags": [
+        "files",
+        "navigation"
+      ],
+      "updated": "2026-11-15",
+      "sourceHash": "fdbe91ade9c67b55243ac7f5e2be4319e7814723960959e7fa4e08f5617b5437",
+      "syncedAt": "2026-11-28T11:17:15.576Z"
+    },
+    {
+      "id": "settings/settings-and-keybindings",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/settings/settings-and-keybindings",
+      "sourceLanguage": "zh",
+      "category": "settings",
+      "slug": "settings-and-keybindings",
+      "order": 1,
+      "format": "md",
+      "title": {
+        "zh": "设置与快捷键",
+        "en": "Settings & Keybindings"
+      },
+      "description": {
+        "zh": "主题与颜色、编辑器与终端选项、全局快捷键，以及配置动态生效的行为。",
+        "en": "Theme and colours, editor and terminal options, global shortcuts, and how settings apply live."
+      },
+      "tags": [
+        "settings",
+        "shortcuts",
+        "theme"
+      ],
+      "updated": "2026-11-26",
+      "sourceHash": "dc825eb00527a92e7eb61ec5255addb5cfb7d8a6c63594e0383e7e8115af469d",
+      "syncedAt": "2026-11-28T11:14:09.785Z"
+    },
+    {
+      "id": "advanced/performance-and-stability",
+      "type": "guide",
+      "status": "published",
+      "source": "content-src/docs/advanced/performance-and-stability",
+      "sourceLanguage": "zh",
+      "category": "advanced",
+      "slug": "performance-and-stability",
+      "order": 1,
+      "format": "md",
+      "title": {
+        "zh": "性能与稳定性",
+        "en": "Performance & Stability"
+      },
+      "description": {
+        "zh": "启动速度、崩溃自恢复、单实例与内存分析 —— 让它一直开着也不心慌。",
+        "en": "Startup time, crash recovery, single-instance behaviour and memory analysis for all-day use."
+      },
+      "tags": [
+        "performance",
+        "stability"
+      ],
+      "updated": "2026-11-16",
+      "sourceHash": "f016250bce47bf9e569078eb111cd7227d40db3ef1d359fe30d1d630318d5d1c",
+      "syncedAt": "2026-11-28T11:14:09.785Z"
+    },
+    {
+      "id": "blog/startup-performance",
+      "type": "blog",
+      "status": "published",
+      "source": "docs/startup-performance.md",
+      "sourceLanguage": "zh",
+      "category": "engineering",
+      "slug": "startup-performance",
+      "format": "md",
+      "date": "2026-11-28",
+      "title": {
+        "zh": "启动性能：把磁盘 I/O 从 UI 线程上挪走",
+        "en": "Startup performance: moving disk I/O off the UI thread"
+      },
+      "description": {
+        "zh": "从 WMI 换成注册表，到笔记目录改为后台枚举：一次启动路径的瘦身记录。",
+        "en": "From replacing WMI with a registry read to enumerating notes on a worker: trimming the startup path."
+      },
+      "tags": [
+        "performance",
+        "startup",
+        "windows"
+      ],
+      "author": "PrettyText",
+      "featured": false,
+      "sourceHash": "0f8060de18b645d7534311cf5736573bbacb6a8b86905dc0b035dbe26f2a4b2e",
+      "syncedAt": "2026-11-28T11:14:09.785Z"
+    }
+  ]
+}

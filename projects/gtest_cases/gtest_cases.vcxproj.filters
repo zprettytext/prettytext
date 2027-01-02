@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="test.cpp" />
+    <ClCompile Include="pch.cpp" />
+    <ClCompile Include="test_explorer.cpp" />
+    <ClCompile Include="textbox\TextEditorBuffer.cpp">
+      <Filter>textbox</Filter>
+    </ClCompile>
+    <ClCompile Include="textbox\Commands.cpp">
+      <Filter>textbox</Filter>
+    </ClCompile>
+    <ClCompile Include="test_textbox.cpp" />
+    <ClCompile Include="test_editor_file_load.cpp" />
+    <ClCompile Include="test_emoji.cpp" />
+    <ClCompile Include="css\css_lexer.cpp">
+      <Filter>css</Filter>
+    </ClCompile>
+    <ClCompile Include="test_css_parser.cpp" />
+    <ClCompile Include="css\yoga_layout.cpp">
+      <Filter>layout</Filter>
+    </ClCompile>
+    <ClCompile Include="layout\FlexBoxNode.cpp">
+      <Filter>layout</Filter>
+    </ClCompile>
+    <ClCompile Include="css\css_applier.cpp" />
+    <ClCompile Include="css\css_parser.cpp" />
+    <ClCompile Include="css_applier_test.cpp" />
+    <ClCompile Include="test_gumbo.cpp" />
+    <ClCompile Include="test_yoga.cpp" />
+    <ClCompile Include="test_SearchResultPresenter.cpp" />
+    <ClCompile Include="test_strzilla.cpp" />
+    <ClCompile Include="test_syntax_service.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="textbox\TextEditorBuffer.h">
+      <Filter>textbox</Filter>
+    </ClInclude>
+    <ClInclude Include="textbox\Commands.h">
+      <Filter>textbox</Filter>
+    </ClInclude>
+    <ClInclude Include="css\css_token.h">
+      <Filter>css</Filter>
+    </ClInclude>
+    <ClInclude Include="css\css_ast.h">
+      <Filter>css</Filter>
+    </ClInclude>
+    <ClInclude Include="css\css_lexer.h">
+      <Filter>css</Filter>
+    </ClInclude>
+    <ClInclude Include="layout\FlexBoxNode.h">
+      <Filter>layout</Filter>
+    </ClInclude>
+    <ClInclude Include="css\css_applier.h" />
+    <ClInclude Include="css\css_parser.h" />
+    <ClInclude Include="SearchResultPresenter.h">
+      <Filter>textbox</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="textbox">
+      <UniqueIdentifier>{e78d8029-c201-4296-9b39-16d1d0087b28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="css">
+      <UniqueIdentifier>{f34fee1a-0043-427b-aaa4-17027eb65821}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="layout">
+      <UniqueIdentifier>{81a389c8-c1f3-4bb3-9384-ac3ed4a212ce}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

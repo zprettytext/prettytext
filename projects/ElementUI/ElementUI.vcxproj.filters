@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{7e1bee4b-447f-4c9d-b262-0053be10535e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{4243e6ea-885d-4982-a768-e23eec220d8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{d12c5447-e06b-48b7-a605-7765fc6201bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="yaga">
+      <UniqueIdentifier>{42ca911d-65ef-4e0e-a98f-31fa5d3857a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="treeview">
+      <UniqueIdentifier>{27b07eb3-2fb9-44aa-a4f6-2d41b38cc5f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\control">
+      <UniqueIdentifier>{6d54e246-0871-477f-9f92-ecc852ce47cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="listview">
+      <UniqueIdentifier>{bad361f5-7433-4840-811b-fe800f2e4ece}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\yoga\yoga.cpp">
+      <Filter>yaga</Filter>
+    </ClCompile>
+    <ClCompile Include="src\yoga\yoga_tab.cpp">
+      <Filter>yaga</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\LocalFileDirTreeDataSource.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\JsonTreeDataSource.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\TreeBaseItem.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\TreeData.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\TreeItemIterator.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\TreeItemList.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\TreeView.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\treeview\FileDirTreeClient.cpp">
+      <Filter>treeview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\listview\ListData.cpp">
+      <Filter>listview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\listview\ListView.cpp">
+      <Filter>listview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\listview\ListHeaderView.cpp">
+      <Filter>listview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\control\dropdown_editbox.cpp">
+      <Filter>src\control</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\CommonUI.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\StatusBar.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\control\webview.cpp">
+      <Filter>src\control</Filter>
+    </ClCompile>
+    <ClCompile Include="src\yoga\bottom_tab_vew.cpp">
+      <Filter>yaga</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\ElementUIDefine.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\InnerDefine.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\yoga\yoga_tab.hpp">
+      <Filter>yaga</Filter>
+    </ClInclude>
+    <ClInclude Include="include\ElementUI.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\yoga\yoga.hpp">
+      <Filter>yaga</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\FileDirTreeDataSource.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\LocalFileDirTreeDataSource.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\JsonTreeDataSource.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\TreeBaseItem.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\TreeData.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\TreeItemIterator.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\TreeItemList.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\TreeView.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\treeview\FileDirTreeClient.h">
+      <Filter>treeview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\control\editbox.h">
+      <Filter>src\control</Filter>
+    </ClInclude>
+    <ClInclude Include="src\listview\ListData.h">
+      <Filter>listview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\listview\ListView.h">
+      <Filter>listview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\listview\ListHeaderView.h">
+      <Filter>listview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\control\dropdown_editbox.h">
+      <Filter>src\control</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\CommonUI.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\control\tab_view.h">
+      <Filter>src\control</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\StatusBar.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\control\webview.h">
+      <Filter>src\control</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\IconButton.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\yoga\bottom_tab_vew.h">
+      <Filter>yaga</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res.rc">
+      <Filter>src</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

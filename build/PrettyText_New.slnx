@@ -1,0 +1,247 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="FinalRelease" />
+    <BuildType Name="Release" />
+    <Platform Name="Any CPU" />
+    <Platform Name="ARM" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Apps/">
+    <Project Path="../projects/ElementUI/ElementUI.vcxproj" Id="2863dac7-80e7-486d-9a2d-90720570c7d6">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../projects/PrettyColorPicker/PrettyColorPicker.vcxproj" Id="9621817b-5dd4-4890-a91f-61b05826dc01">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../projects/PrettyScreenShot/PrettyScreenShot.vcxproj" Id="e0751646-3141-4ae2-8a6a-aa794b8aed59">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../projects/PrettyText/PrettyText.vcxproj" Id="04a3edf3-8525-46f1-a47f-1ce8cbb2859c">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../projects/PrettyTextSrv/PrettyTextSrv.vcxproj" Id="a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/editor/">
+    <Project Path="../projects/editor/EditorApp/EditorApp.vcxproj" Id="c4409cab-88d4-42cb-8d20-195dfd14a202">
+      <BuildDependency Project="../external/contour/build/vs2022/terminal.vcxproj" />
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../projects/editor/EditorModel/EditorModel.vcxproj" Id="4dce9c32-085e-4605-b37d-40af93bff7a8">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/editor/terminal/">
+    <Project Path="../external/contour/build/vs2022/crispy-core.vcxproj" Id="8e5d3af3-b19b-3c05-91ac-9e6f30eb6172">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/contour/build/vs2022/terminal.vcxproj" Id="cdd3f78f-ad7e-3e74-bbae-ffce57b7db7c">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/contour/build/vs2022/unicode.vcxproj" Id="c69a6097-5e29-386b-b131-c691ff7d9ebe">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/contour/build/vs2022/unicode_ucd.vcxproj" Id="26c0cd5f-bc22-3686-a057-f618ed653556">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/contour/build/vs2022/vtbackend.vcxproj" Id="d2b3e91a-edec-32c1-a0c4-9147e4553233">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/contour/build/vs2022/vtparser.vcxproj" Id="edb33d67-73dd-3b6e-addb-a6411055bc28">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/contour/build/vs2022/vtpty.vcxproj" Id="91ad3bea-1ca4-3258-8e46-c6363243ac1f">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/include/" />
+  <Folder Name="/include/editor/" />
+  <Folder Name="/include/editor/app/">
+    <File Path="../include/editor/app/EditorAppApi.h" />
+  </Folder>
+  <Folder Name="/include/editor/model/">
+    <File Path="../include/editor/model/EditorModel.h" />
+    <File Path="../include/editor/model/EditorModelDefine.h" />
+  </Folder>
+  <Folder Name="/include/PrettyUtils/">
+    <File Path="../include/PrettyUtils/PrettyRes.h" />
+    <File Path="../include/PrettyUtils/PrettyUtils.h" />
+    <File Path="../include/PrettyUtils/PrettyUtilsDefine.h" />
+    <File Path="../include/PrettyUtils/PrettyVersion.h" />
+  </Folder>
+  <Folder Name="/include/thirdparty/">
+    <File Path="../include/thirdparty/chromebase.h" />
+    <File Path="../include/thirdparty/compact_enc.h" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="../projects/gtest_cases/gtest_cases.vcxproj" Id="ca2dad5e-15ce-47b5-8671-ba6be0c49ea2">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+      <Build Solution="*|x64" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/thirdparty/">
+    <Project Path="../external/zprettyui/3rdparty/elements/build/lib/elements.vcxproj" Id="c3ee3708-29c2-3f05-9758-7cd58cd4a176">
+      <Platform Project="x64" />
+      <Build Solution="Release|x86" Project="false" />
+    </Project>
+    <Project Path="../3rdparty/chromium/chromium.vcxproj" Id="785baa40-99c8-491e-b95b-a7ea0a8abc78">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/compact_enc_det/compact_enc_det/compact_enc_det/compact_enc_det.vcxproj" Id="27e3163b-f20e-4e26-8eee-fd722900c63d">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tinyxml/tinyxml.vcxproj" Id="5e053174-349f-4e57-a2a9-304c0e74f146">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/yoga/build/yoga/yogacore.vcxproj" Id="da025758-23d1-3585-9dae-32a372f01f77">
+      <Platform Project="x64" />
+      <Build Solution="Release|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/thirdparty/corehost/">
+    <Project Path="../external/console/corehost/build/common/common.vcxproj" Id="b0e20a7d-5a11-3c31-9684-cc76dcc38d0d">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/console/corehost/build/corehost/corehost.vcxproj" Id="eca2c175-a850-39d8-a9a1-b62de8e69d8f">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/console/corehost/build/poc_conpty/poc_conpty.vcxproj" Id="e95a0bfa-99e8-3aab-a1be-f9c7978ec160">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/console/corehost/build/third_parties/libunicode/src/libunicode/unicode.vcxproj" Id="b237462e-d6e9-35a0-90f5-c6d286d1578c">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/console/corehost/build/third_parties/libunicode/src/libunicode/unicode_ucd.vcxproj" Id="29dd4feb-5d81-30a8-abfe-3e0c248165c7">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="../external/console/corehost/build/ZERO_CHECK.vcxproj" Id="c60d1bbe-f7e7-321f-9287-691b5533fd17">
+      <BuildType Solution="FinalRelease|*" Project="MinSizeRel" />
+      <Platform Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/thirdparty/tree-siter/">
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterBash.vcxproj" Id="75490ef8-4297-5125-a969-0b2d0255b500">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterBatch.vcxproj" Id="1ad97d99-6cf6-5d68-a7af-8ae3211c0ca0">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterCmake.vcxproj" Id="c04c4701-6ebb-52ae-9e13-15b05f0d362a">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterCss.vcxproj" Id="37536e28-d758-5abe-acce-964d1550681e">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterHtml.vcxproj" Id="61959d46-aa7a-571e-81b4-d9e043211b71">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterJavascript.vcxproj" Id="c6f47e15-9bc0-5c67-9228-26817ade3c2d">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterJson.vcxproj" Id="12bf16de-30ca-577f-9989-610cdca55e7b">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterPowershell.vcxproj" Id="e5325831-50d3-586e-b33e-9e61bff5accc">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterProto.vcxproj" Id="940a9eb5-fe74-5f24-86e9-b09b4e9cf14d">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterPython.vcxproj" Id="f46edfa4-a5f6-5f31-8e48-9257a0e6f418">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterSql.vcxproj" Id="2d5991dd-fde9-51c5-bda7-3d5404975083">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterTsx.vcxproj" Id="f924cad0-f9b7-568d-b067-bfd7f90d8ab2">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterTypescript.vcxproj" Id="eadf0fac-08ff-58f3-81b8-20f85b4d0e9c">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterVue.vcxproj" Id="6a668404-076c-5c97-be92-9a8216b36539">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterXml.vcxproj" Id="935ae92a-b33a-5653-aca0-61285cdd1b59">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/plugins/TreeSitterYaml.vcxproj" Id="01a775fb-3870-5da6-bde1-1835103824f2">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/tree-sitter-c/TreeSitterC.vcxproj" Id="29dfd10c-207f-4da1-a639-1d6a2043f2da">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/tree-sitter-cpp/TreeSitterCpp.vcxproj" Id="c8e7384f-14bf-44ed-ace4-363e4a628687">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/tree-sitter-markdown/TreeSitterMarkdown.vcxproj" Id="be8f7a8b-0d56-4341-a57f-774d96b33f64">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/tree-sitter-rust/TreeSitterRust.vcxproj" Id="7b2f5c41-9e3a-4d68-b0c7-1a2e6f845d93">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../3rdparty/tree-sitter/tree-sitter/TreeSitterCore.vcxproj" Id="956e5124-b492-407e-9e15-c05dc6a9d38f">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/Utils/">
+    <Project Path="../projects/PrettyRes/PrettyRes.vcxproj" Id="d8573f1f-777f-411f-9298-538afa2ffd00">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+    <Project Path="../projects/PrettyUtils/PrettyUtils.vcxproj" Id="ce554153-14fa-4ce6-9d27-a189f46ac87d">
+      <Platform Solution="*|ARM" Project="x64" />
+      <Platform Solution="*|ARM64" Project="x64" />
+    </Project>
+  </Folder>
+  <Properties Name="Performance">
+    <Property Name="HasPerformanceSessions" Value="true" />
+  </Properties>
+</Solution>

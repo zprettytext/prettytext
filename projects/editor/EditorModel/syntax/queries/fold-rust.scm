@@ -1,0 +1,19 @@
+; Fold regions for the Rust grammar.
+(function_item) @fold
+(function_signature_item) @fold
+(impl_item) @fold
+(trait_item) @fold
+(mod_item) @fold
+(match_expression) @fold
+(if_expression) @fold
+(loop_expression) @fold
+(while_expression) @fold
+(for_expression) @fold
+(block) @fold
+(macro_definition) @fold
+(token_tree) @fold
+(declaration_list) @fold
+(field_declaration_list) @fold
+(enum_variant_list) @fold
+(line_comment) @fold
+(block_comment) @fold

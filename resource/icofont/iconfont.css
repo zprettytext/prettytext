@@ -1,0 +1,205 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1673079614288') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-close:before {
+  content: "\e619";
+}
+
+.icon-folder:before {
+  content: "\e648";
+}
+
+.icon-ic_expand_more:before {
+  content: "\e631";
+}
+
+.icon-rightDTriangles:before {
+  content: "\e61a";
+}
+
+.icon-more:before {
+  content: "\e606";
+}
+
+.icon-close-square:before {
+  content: "\e793";
+}
+
+.icon-folder-open:before {
+  content: "\e7d1";
+}
+
+.icon-expandless:before {
+  content: "\e723";
+}
+
+.icon-expandmore:before {
+  content: "\e602";
+}
+
+.icon-expandless1:before {
+  content: "\e603";
+}
+
+.icon-save:before {
+  content: "\e639";
+}
+
+.icon-expand_more_px:before {
+  content: "\e6ba";
+}
+
+.icon-maximize:before {
+  content: "\e7bf";
+}
+
+.icon-xia:before {
+  content: "\e609";
+}
+
+.icon-navigation-expand-more:before {
+  content: "\e72c";
+}
+
+.icon-play:before {
+  content: "\e604";
+}
+
+.icon-minus:before {
+  content: "\e605";
+}
+
+.icon-fork:before {
+  content: "\e607";
+}
+
+.icon-ptz-left:before {
+  content: "\e608";
+}
+
+.icon-ptz-down:before {
+  content: "\e60a";
+}
+
+.icon-ptz-right:before {
+  content: "\e60b";
+}
+
+.icon-window-maximize:before {
+  content: "\e60c";
+}
+
+.icon-page-next:before {
+  content: "\e60d";
+}
+
+.icon-page-last:before {
+  content: "\e60e";
+}
+
+.icon-window-restore:before {
+  content: "\e60f";
+}
+
+.icon-refresh:before {
+  content: "\e610";
+}
+
+.icon-pause:before {
+  content: "\e611";
+}
+
+.icon-shezhi:before {
+  content: "\e612";
+}
+
+.icon-sousuo:before {
+  content: "\e63c";
+}
+
+.icon-quanping1:before {
+  content: "\e63d";
+}
+
+.icon-xiazai01:before {
+  content: "\e649";
+}
+
+.icon-zuixiaohuaxi:before {
+  content: "\e64c";
+}
+
+.icon-zuidahuaxi:before {
+  content: "\e64d";
+}
+
+.icon-huifuxi:before {
+  content: "\e64e";
+}
+
+.icon-ptz-left1:before {
+  content: "\e66b";
+}
+
+.icon-ptz-down1:before {
+  content: "\e66c";
+}
+
+.icon-ptz-right1:before {
+  content: "\e66d";
+}
+
+.icon-play1:before {
+  content: "\e66e";
+}
+
+.icon-search:before {
+  content: "\e66f";
+}
+
+.icon-ptz-up:before {
+  content: "\e670";
+}
+
+.icon-window-restore1:before {
+  content: "\e673";
+}
+
+.icon-file-record:before {
+  content: "\e674";
+}
+
+.icon-pause1:before {
+  content: "\e675";
+}
+
+.icon-play2:before {
+  content: "\e676";
+}
+
+.icon-fasongyoujian:before {
+  content: "\e68e";
+}
+
+.icon-shezhi1:before {
+  content: "\e696";
+}
+
+.icon-jingshi:before {
+  content: "\e6c5";
+}
+
+.icon-close1:before {
+  content: "\e71f";
+}
+

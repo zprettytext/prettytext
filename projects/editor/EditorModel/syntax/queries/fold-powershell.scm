@@ -1,0 +1,23 @@
+; Fold regions for the PowerShell grammar.
+(function_statement) @fold
+(if_statement) @fold
+(elseif_clause) @fold
+(else_clause) @fold
+(while_statement) @fold
+(do_statement) @fold
+(for_statement) @fold
+(foreach_statement) @fold
+(try_statement) @fold
+(catch_clause) @fold
+(finally_clause) @fold
+(switch_statement) @fold
+(class_statement) @fold
+(script_block) @fold
+(script_block_body) @fold
+(param_block) @fold
+(hash_literal_body) @fold
+(array_literal_expression) @fold
+(array_expression) @fold
+(sub_expression) @fold
+(statement_block) @fold
+(comment) @fold

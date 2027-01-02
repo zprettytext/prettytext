@@ -1,0 +1,38 @@
+syntax = "proto2";
+
+
+message VarCacheType1
+{
+  repeated bytes cache_text = 1;
+}
+
+/*message VarCachSearchFileDir
+{
+  repeated bytes cache_text = 1;
+}
+
+message VarCachSearchFileText
+{
+  repeated bytes cache_text = 1;
+}
+
+message VarCachSearchFileName
+{
+  repeated bytes cache_text = 1;
+}*/
+
+
+
+message VarCache 
+{
+  enum  MSG
+ {
+  	TYPE1 = 0;
+  	TYPE2 = 1;
+  	TYPE3 = 2;
+  	TYPE4 = 3;
+  }
+
+ required MSG  msgType = 1;
+ optional VarCacheType1 VarCacheType1 = 2;
+}

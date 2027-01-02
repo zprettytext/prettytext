@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="..\..\..\yoga\yoga\YGConfig.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\YGEnums.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\YGNode.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\YGNodeLayout.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\YGNodeStyle.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\YGPixelGrid.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\YGValue.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\algorithm\AbsoluteLayout.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\algorithm\Baseline.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\algorithm\Cache.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\algorithm\CalculateLayout.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\algorithm\FlexLine.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\algorithm\PixelGrid.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\config\Config.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\debug\AssertFatal.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\debug\Log.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\event\event.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\node\LayoutResults.cpp" />
+    <ClCompile Include="..\..\..\yoga\yoga\node\Node.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{DF323E3B-6DE6-3020-9682-2D29320E291B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

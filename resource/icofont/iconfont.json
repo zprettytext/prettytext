@@ -1,0 +1,345 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "208649",
+      "name": "close",
+      "font_class": "close",
+      "unicode": "e619",
+      "unicode_decimal": 58905
+    },
+    {
+      "icon_id": "974264",
+      "name": "folder",
+      "font_class": "folder",
+      "unicode": "e648",
+      "unicode_decimal": 58952
+    },
+    {
+      "icon_id": "2870601",
+      "name": "ic_expand_more",
+      "font_class": "ic_expand_more",
+      "unicode": "e631",
+      "unicode_decimal": 58929
+    },
+    {
+      "icon_id": "3629581",
+      "name": "rightDTriangles",
+      "font_class": "rightDTriangles",
+      "unicode": "e61a",
+      "unicode_decimal": 58906
+    },
+    {
+      "icon_id": "4505459",
+      "name": "more",
+      "font_class": "more",
+      "unicode": "e606",
+      "unicode_decimal": 58886
+    },
+    {
+      "icon_id": "4765964",
+      "name": "close-square",
+      "font_class": "close-square",
+      "unicode": "e793",
+      "unicode_decimal": 59283
+    },
+    {
+      "icon_id": "4766847",
+      "name": "folder-open",
+      "font_class": "folder-open",
+      "unicode": "e7d1",
+      "unicode_decimal": 59345
+    },
+    {
+      "icon_id": "7057441",
+      "name": "expand less",
+      "font_class": "expandless",
+      "unicode": "e723",
+      "unicode_decimal": 59171
+    },
+    {
+      "icon_id": "9843549",
+      "name": "expand more",
+      "font_class": "expandmore",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "9843551",
+      "name": "expand less",
+      "font_class": "expandless1",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "10168371",
+      "name": "save",
+      "font_class": "save",
+      "unicode": "e639",
+      "unicode_decimal": 58937
+    },
+    {
+      "icon_id": "10766631",
+      "name": "expand_more_24px",
+      "font_class": "expand_more_px",
+      "unicode": "e6ba",
+      "unicode_decimal": 59066
+    },
+    {
+      "icon_id": "14341983",
+      "name": "maximize",
+      "font_class": "maximize",
+      "unicode": "e7bf",
+      "unicode_decimal": 59327
+    },
+    {
+      "icon_id": "15076530",
+      "name": "triangle",
+      "font_class": "xia",
+      "unicode": "e609",
+      "unicode_decimal": 58889
+    },
+    {
+      "icon_id": "15314360",
+      "name": "navigation-expand-more",
+      "font_class": "navigation-expand-more",
+      "unicode": "e72c",
+      "unicode_decimal": 59180
+    },
+    {
+      "icon_id": "18309108",
+      "name": "play",
+      "font_class": "play",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "18309111",
+      "name": "minus",
+      "font_class": "minus",
+      "unicode": "e605",
+      "unicode_decimal": 58885
+    },
+    {
+      "icon_id": "18309112",
+      "name": "fork",
+      "font_class": "fork",
+      "unicode": "e607",
+      "unicode_decimal": 58887
+    },
+    {
+      "icon_id": "18309115",
+      "name": "ptz-left",
+      "font_class": "ptz-left",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    },
+    {
+      "icon_id": "18309116",
+      "name": "ptz-down",
+      "font_class": "ptz-down",
+      "unicode": "e60a",
+      "unicode_decimal": 58890
+    },
+    {
+      "icon_id": "18309121",
+      "name": "ptz-right",
+      "font_class": "ptz-right",
+      "unicode": "e60b",
+      "unicode_decimal": 58891
+    },
+    {
+      "icon_id": "18309134",
+      "name": "window-maximize",
+      "font_class": "window-maximize",
+      "unicode": "e60c",
+      "unicode_decimal": 58892
+    },
+    {
+      "icon_id": "18309135",
+      "name": "page-next",
+      "font_class": "page-next",
+      "unicode": "e60d",
+      "unicode_decimal": 58893
+    },
+    {
+      "icon_id": "18309139",
+      "name": "page-last",
+      "font_class": "page-last",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "18309140",
+      "name": "window-restore",
+      "font_class": "window-restore",
+      "unicode": "e60f",
+      "unicode_decimal": 58895
+    },
+    {
+      "icon_id": "18309145",
+      "name": "refresh",
+      "font_class": "refresh",
+      "unicode": "e610",
+      "unicode_decimal": 58896
+    },
+    {
+      "icon_id": "18309148",
+      "name": "pause",
+      "font_class": "pause",
+      "unicode": "e611",
+      "unicode_decimal": 58897
+    },
+    {
+      "icon_id": "18309270",
+      "name": "设 置",
+      "font_class": "shezhi",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "18311268",
+      "name": "搜索",
+      "font_class": "sousuo",
+      "unicode": "e63c",
+      "unicode_decimal": 58940
+    },
+    {
+      "icon_id": "18311269",
+      "name": "全屏 ",
+      "font_class": "quanping1",
+      "unicode": "e63d",
+      "unicode_decimal": 58941
+    },
+    {
+      "icon_id": "18311494",
+      "name": "下载",
+      "font_class": "xiazai01",
+      "unicode": "e649",
+      "unicode_decimal": 58953
+    },
+    {
+      "icon_id": "18311584",
+      "name": "最小化 细",
+      "font_class": "zuixiaohuaxi",
+      "unicode": "e64c",
+      "unicode_decimal": 58956
+    },
+    {
+      "icon_id": "18311585",
+      "name": "最大化 细",
+      "font_class": "zuidahuaxi",
+      "unicode": "e64d",
+      "unicode_decimal": 58957
+    },
+    {
+      "icon_id": "18311586",
+      "name": "恢复 细",
+      "font_class": "huifuxi",
+      "unicode": "e64e",
+      "unicode_decimal": 58958
+    },
+    {
+      "icon_id": "18365402",
+      "name": "ptz-left",
+      "font_class": "ptz-left1",
+      "unicode": "e66b",
+      "unicode_decimal": 58987
+    },
+    {
+      "icon_id": "18365405",
+      "name": "ptz-down",
+      "font_class": "ptz-down1",
+      "unicode": "e66c",
+      "unicode_decimal": 58988
+    },
+    {
+      "icon_id": "18365414",
+      "name": "ptz-right",
+      "font_class": "ptz-right1",
+      "unicode": "e66d",
+      "unicode_decimal": 58989
+    },
+    {
+      "icon_id": "18365417",
+      "name": "play",
+      "font_class": "play1",
+      "unicode": "e66e",
+      "unicode_decimal": 58990
+    },
+    {
+      "icon_id": "18365425",
+      "name": "search",
+      "font_class": "search",
+      "unicode": "e66f",
+      "unicode_decimal": 58991
+    },
+    {
+      "icon_id": "18365428",
+      "name": "ptz-up",
+      "font_class": "ptz-up",
+      "unicode": "e670",
+      "unicode_decimal": 58992
+    },
+    {
+      "icon_id": "18366420",
+      "name": "window-restore",
+      "font_class": "window-restore1",
+      "unicode": "e673",
+      "unicode_decimal": 58995
+    },
+    {
+      "icon_id": "18366424",
+      "name": "file-record",
+      "font_class": "file-record",
+      "unicode": "e674",
+      "unicode_decimal": 58996
+    },
+    {
+      "icon_id": "18366430",
+      "name": "pause",
+      "font_class": "pause1",
+      "unicode": "e675",
+      "unicode_decimal": 58997
+    },
+    {
+      "icon_id": "18366431",
+      "name": "play",
+      "font_class": "play2",
+      "unicode": "e676",
+      "unicode_decimal": 58998
+    },
+    {
+      "icon_id": "18368453",
+      "name": "发送邮件",
+      "font_class": "fasongyoujian",
+      "unicode": "e68e",
+      "unicode_decimal": 59022
+    },
+    {
+      "icon_id": "18379488",
+      "name": "设 置",
+      "font_class": "shezhi1",
+      "unicode": "e696",
+      "unicode_decimal": 59030
+    },
+    {
+      "icon_id": "19043356",
+      "name": "警示",
+      "font_class": "jingshi",
+      "unicode": "e6c5",
+      "unicode_decimal": 59077
+    },
+    {
+      "icon_id": "19698205",
+      "name": "close",
+      "font_class": "close1",
+      "unicode": "e71f",
+      "unicode_decimal": 59167
+    }
+  ]
+}

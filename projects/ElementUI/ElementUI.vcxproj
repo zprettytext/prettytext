@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="15.0">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="FinalRelease|Win32">
+      <Configuration>FinalRelease</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="FinalRelease|x64">
+      <Configuration>FinalRelease</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2863DAC7-80E7-486D-9A2D-90720570C7D6}</ProjectGuid>
+    <RootNamespace>EditorView</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="..\..\build\props\release.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'" Label="PropertySheets">
+    <Import Project="..\..\build\props\final-release.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="..\..\build\props\release.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'" Label="PropertySheets">
+    <Import Project="..\..\build\props\release.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>15.0.28127.55</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <IntDir>$(Configuration)\$(ProjectName)\</IntDir>
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'">
+    <IntDir>$(Configuration)\$(ProjectName)\</IntDir>
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+    <PostBuildEventUseInBuild>false</PostBuildEventUseInBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">
+    <EnableClangTidyCodeAnalysis>false</EnableClangTidyCodeAnalysis>
+    <PostBuildEventUseInBuild>false</PostBuildEventUseInBuild>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>../ZwTools/winplatform/base;../ZwTools;./;../ZwTools/third_party/icu/include;../ZwTools/third_party/rapidjson/include;./editor;../ZwTools/third_party/glog/src/windows;../ZwTools/third_party/protobuf/src;../ZwTools/third_party/sqlite3/src;../ZwTools/third_party;../ZwShare;..\ZwTools\third_party\chromium;..\ZwTools\third_party\nano-signal-slot;../ZwTools/third_party/nlohmann-json/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;EDITORVIEW_DLL;EDITORVIEW_EXPORTS;GLOG_NO_ABBREVIATED_SEVERITIES;USE_CRC_CHECK_TEXT_MODIFY;_DISABLE_DEPRECATE_LTL_MESSAGE;COMPONENT_BUILD;ZWSHARE_DLL;_HAS_STD_BYTE=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <Profile>true</Profile>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|Win32'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>../ZwTools/winplatform/base;../ZwTools;./;../ZwTools/third_party/icu/include;../ZwTools/third_party/rapidjson/include;./editor;../ZwTools/third_party/glog/src/windows;../ZwTools/third_party/protobuf/src;../ZwTools/third_party/sqlite3/src;../ZwTools/third_party;../ZwShare;..\ZwTools\third_party\chromium;..\ZwTools\third_party\nano-signal-slot;../ZwTools/third_party/nlohmann-json/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;EDITORVIEW_DLL;EDITORVIEW_EXPORTS;GLOG_NO_ABBREVIATED_SEVERITIES;USE_CRC_CHECK_TEXT_MODIFY;_DISABLE_DEPRECATE_LTL_MESSAGE;COMPONENT_BUILD;ZWSHARE_DLL;_HAS_STD_BYTE=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <Profile>true</Profile>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>./;./src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NOMINMAX;ELEMENTUI_EXPORTS;_WINDOWS;_USRDLL;EDITORAPP_EXPORTS;USE_CRC_CHECK_TEXT_MODIFY;COMPONENT_BUILD;LIBGITAPI_DLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link />
+    <Link />
+    <Link>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>onecore.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(OutDir)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy $(OutDir)$(TargetName)$(TargetExt) z:\$(TargetName)$(TargetExt)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>./;./src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NOMINMAX;ELEMENTUI_EXPORTS;_WINDOWS;_USRDLL;EDITORAPP_EXPORTS;USE_CRC_CHECK_TEXT_MODIFY;COMPONENT_BUILD;LIBGITAPI_DLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ShowIncludes>false</ShowIncludes>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4251;4275;4018;4530;4005;4273</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link />
+    <Link />
+    <Link>
+      <AdditionalOptions>/ignore:4099 /ignore:4049 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>onecore.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(OutDir)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy $(OutDir)$(TargetName)$(TargetExt) z:\$(TargetName)$(TargetExt)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="src\common\CommonUI.cpp" />
+    <ClCompile Include="src\common\StatusBar.cpp" />
+    <ClCompile Include="src\control\dropdown_editbox.cpp" />
+    <ClCompile Include="src\control\webview.cpp" />
+    <ClCompile Include="src\listview\ListData.cpp" />
+    <ClCompile Include="src\listview\ListHeaderView.cpp" />
+    <ClCompile Include="src\listview\ListView.cpp" />
+    <ClCompile Include="src\treeview\FileDirTreeClient.cpp" />
+    <ClCompile Include="src\treeview\LocalFileDirTreeDataSource.cpp" />
+    <ClCompile Include="src\treeview\JsonTreeDataSource.cpp" />
+    <ClCompile Include="src\treeview\TreeBaseItem.cpp" />
+    <ClCompile Include="src\treeview\TreeData.cpp" />
+    <ClCompile Include="src\treeview\TreeItemIterator.cpp" />
+    <ClCompile Include="src\treeview\TreeItemList.cpp" />
+    <ClCompile Include="src\treeview\TreeView.cpp" />
+    <ClCompile Include="src\treeview\TreeCaption.cpp" />
+    <ClCompile Include="src\yoga\bottom_tab_vew.cpp" />
+    <ClCompile Include="src\yoga\yoga.cpp" />
+    <ClCompile Include="src\yoga\yoga_tab.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='OptRelease|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\ElementUI.h" />
+    <ClInclude Include="include\ElementUIDefine.h" />
+    <ClInclude Include="src\common\CommonUI.h" />
+    <ClInclude Include="src\common\IconButton.h" />
+    <ClInclude Include="src\common\InnerDefine.h" />
+    <ClInclude Include="src\common\StatusBar.h" />
+    <ClInclude Include="src\control\dropdown_editbox.h" />
+    <ClInclude Include="src\control\editbox.h" />
+    <ClInclude Include="src\control\tab_view.h" />
+    <ClInclude Include="src\control\webview.h" />
+    <ClInclude Include="src\listview\ListData.h" />
+    <ClInclude Include="src\listview\ListHeaderView.h" />
+    <ClInclude Include="src\listview\ListView.h" />
+    <ClInclude Include="src\treeview\FileDirTreeClient.h" />
+    <ClInclude Include="src\treeview\FileDirTreeDataSource.h" />
+    <ClInclude Include="src\treeview\LocalFileDirTreeDataSource.h" />
+    <ClInclude Include="src\treeview\JsonTreeDataSource.h" />
+    <ClInclude Include="src\treeview\TreeBaseItem.h" />
+    <ClInclude Include="src\treeview\TreeData.h" />
+    <ClInclude Include="src\treeview\TreeItemIterator.h" />
+    <ClInclude Include="src\treeview\TreeItemList.h" />
+    <ClInclude Include="src\treeview\TreeView.h" />
+    <ClInclude Include="src\treeview\TreeCaption.h" />
+    <ClInclude Include="src\yoga\bottom_tab_vew.h" />
+    <ClInclude Include="src\yoga\yoga.hpp" />
+    <ClInclude Include="src\yoga\yoga_tab.hpp" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res.rc">
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|x64'">../../include;%(AdditionalIncludeDirectories);</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='FinalRelease|x64'">../../include;%(AdditionalIncludeDirectories);</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='OptRelease|x64'">../../include;%(AdditionalIncludeDirectories);</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\external\zprettyui\3rdparty\elements\build\lib\elements.vcxproj">
+      <Project>{c3ee3708-29c2-3f05-9758-7cd58cd4a176}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\3rdparty\chromium\chromium.vcxproj">
+      <Project>{785baa40-99c8-491e-b95b-a7ea0a8abc78}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\..\3rdparty\yoga\build\yoga\yogacore.vcxproj">
+      <Project>{da025758-23d1-3585-9dae-32a372f01f77}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\PrettyUtils\PrettyUtils.vcxproj">
+      <Project>{ce554153-14fa-4ce6-9d27-a189f46ac87d}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

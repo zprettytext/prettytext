@@ -1,0 +1,12 @@
+[submodule "external/zprettyui"]
+	path = external/zprettyui
+	url = https://github.com/zprettytext/zprettyui.git
+	branch = main
+[submodule "external/contour"]
+	path = external/contour
+	url = https://github.com/zprettytext/contour.git
+	branch = main
+[submodule "external/console/corehost"]
+	path = external/console/corehost
+	url = https://github.com/zprettytext/corehost.git
+	branch = main
