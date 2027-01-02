@@ -1,80 +1,80 @@
 # PrettyText
 
-**简体中文 | [English](README.en.md)**
+**English | [简体中文](README.zh-CN.md)**
 
-PrettyText 是一款面向 Windows 的 **编辑器 × 终端 × 文件工具** 一体化桌面工作台。它把文本/代码编辑、CMD/PowerShell 终端、文件树、全局搜索、便签和扩展应用收进同一个窗口，适合需要频繁查看日志、修改配置、执行命令和检索文件的开发者与日常用户。
+PrettyText is an all-in-one **editor × terminal × file tools** desktop workbench for Windows. It brings text/code editing, CMD/PowerShell terminals, file tree browsing, global search, notes, and bundled apps into a single window. It is designed for developers and everyday users who frequently read logs, edit configuration files, run commands, and search across files.
 
-- 项目主页：<https://github.com/zprettytext/prettytext>
-- 下载发布版：<https://github.com/zprettytext/prettytext/releases>
-- 产品文档：[PRODUCT.md](PRODUCT.md)
+- Repository: <https://github.com/zprettytext/prettytext>
+- Downloads: <https://github.com/zprettytext/prettytext/releases>
+- Product notes (Chinese): [PRODUCT.md](PRODUCT.md)
 
-## 功能特性
+## Features
 
-- **编辑与终端一体化**：多文档 Tab 与终端共用一个窗口，切换文档时终端可跟随当前目录；支持 CMD / PowerShell 以及 Windows Terminal / 进程内 ConPTY 终端。
-- **代码编辑**：按需加载的 tree-sitter 语法高亮与代码折叠、多编码（含中文编码）支持、大文件打开、自动换行、URL 识别与点击打开。
-- **终端体验**：提示符显示当前 Git 分支与工作区状态、多终端并存、文件拖放并自动引用路径、完整的复制粘贴与右键菜单。
-- **文件与搜索**：文件树浏览、最近目录、全局内容搜索、结果跳转、搜索历史与会话恢复。
-- **效率工具**：便签/Notebook、内置扩展应用（日历、磁盘清理、文件解锁、GIF 录制、图片查看等）、主题与快捷键自定义。
-- **稳定可靠**：单实例运行、崩溃自恢复、文件外部修改监视与同步提示、内存与堆栈诊断支持。
-- **原生性能**：C++20 + 自研界面/编辑内核 + 自研 Direct2D 渲染层，应用内嵌 WebView2 承载扩展应用。
+- **Editor + terminal in one window**: multi-document tabs and terminals share the same window; terminals can follow the currently opened directory. Supports CMD / PowerShell as well as Windows Terminal / in-process ConPTY terminal backends.
+- **Code editing**: on-demand tree-sitter syntax highlighting and code folding, multiple encodings (including Chinese encodings), large-file support, word wrap, URL detection and click-to-open.
+- **Terminal experience**: Git branch and working-tree status in the prompt, multiple terminals, drag-and-drop files with automatic path quoting, clipboard support and context menus.
+- **Files and search**: file tree browsing, recent folders, global content search, jump-to-result, search history and session restore.
+- **Productivity tools**: notes/Notebook, bundled apps (calendar, disk cleanup, file unlocker, GIF recorder, image viewer, etc.), themes and customizable shortcuts.
+- **Reliability**: single-instance execution, crash recovery, external file-change monitoring and sync prompts, memory and stack diagnostics.
+- **Native performance**: C++20, custom UI/editing core, custom Direct2D rendering layer, and embedded WebView2 for bundled web apps.
 
-## 下载与使用
+## Download and Usage
 
-所有发布包均可在 [GitHub Releases](https://github.com/zprettytext/prettytext/releases) 下载。
+All release packages are available on [GitHub Releases](https://github.com/zprettytext/prettytext/releases).
 
-### 安装版
+### Installers
 
-| 安装包 | 说明 |
+| Package | Description |
 | --- | --- |
-| `prettytext_<version>_min.exe` | 精简版：内置 JSON / XML / Markdown 基础语法高亮 |
-| `prettytext_<version>_full.exe` | 完整版：内置全部 tree-sitter 语法高亮插件 |
+| `prettytext_<version>_min.exe` | Minimal edition: ships baseline JSON / XML / Markdown syntax highlighting |
+| `prettytext_<version>_full.exe` | Full edition: ships all bundled tree-sitter grammar plugins |
 
-安装版默认安装到 `%LOCALAPPDATA%\PrettyText`，当前用户安装，不需要管理员权限。
+Installers install per-user to `%LOCALAPPDATA%\PrettyText` by default and do not require administrator privileges.
 
-### 便携版（解压即用）
+### Portable Archives (extract and run)
 
-| 压缩包 | 说明 |
+| Archive | Description |
 | --- | --- |
-| `prettytext_<version>_min_portable.zip` | 精简便携版：基础语法高亮 |
-| `prettytext_<version>_full_portable.zip` | 完整便携版：全部内置语法高亮 |
+| `prettytext_<version>_min_portable.zip` | Minimal portable edition: baseline grammars |
+| `prettytext_<version>_full_portable.zip` | Full portable edition: all bundled grammars |
 
-使用方式：
+How to use:
 
-1. 将压缩包解压到任意目录（例如 `D:\Apps\PrettyText`）。
-2. 进入解压后的 `PrettyText` 目录，双击运行 `PrettyText.exe`。
-3. 无需安装，也无需单独安装本程序依赖的运行库（MSVC 运行时已随包附带）。
-4. 用户配置与数据保存在 `%APPDATA%\prettytext`，与安装版共用；卸载安装版不会删除该目录。
+1. Extract the archive to any folder (for example `D:\Apps\PrettyText`).
+2. Open the extracted `PrettyText` folder and double-click `PrettyText.exe`.
+3. No installation is required. The bundled MSVC runtime DLLs are included; no separate runtime installation is needed.
+4. User settings and data are stored in `%APPDATA%\prettytext`, shared with the installed edition. Uninstalling the installed edition does not remove that folder.
 
-> 系统要求：Windows 10 / Windows 11（x64）。扩展应用依赖 **Microsoft Edge WebView2 Runtime**，Windows 11 通常已自带；如缺失请从微软官网安装。
+> Requirements: Windows 10 / Windows 11 (x64). Bundled web apps depend on **Microsoft Edge WebView2 Runtime**. Windows 11 normally includes it; install it from Microsoft if missing.
 
-## 从源码构建
+## Building from Source
 
-### 环境要求
+### Requirements
 
 - Windows 10/11 x64
-- Visual Studio 2022（安装「使用 C++ 的桌面开发」工作负载，MSVC v143 工具集）
-- Windows SDK `10.0.26100.0` 或更新版本
-- Git（支持子模块）
+- Visual Studio 2022 with the "Desktop development with C++" workload (MSVC v143 toolset)
+- Windows SDK `10.0.26100.0` or newer
+- Git (with submodule support)
 - Python 3.10+
-- CMake 4.3+（GitHub Actions 使用 CMake 4.5.1）
+- CMake 4.3+ (GitHub Actions uses CMake 4.5.1)
 - vcpkg
-- NSIS（仅生成安装包时需要，`makensis` 需在 `PATH` 中）
-- Node.js（仅生成更新清单 `latest.json` 时需要）
+- NSIS (only needed for installers; `makensis` must be on `PATH`)
+- Node.js (only needed to generate `latest.json`)
 
-### 1. 获取源码
+### 1. Get the Source
 
 ```powershell
 git clone --recurse-submodules https://github.com/zprettytext/prettytext.git
 cd prettytext
 ```
 
-如果克隆时没有递归拉取子模块，可以补执行：
+If submodules were not fetched during clone:
 
 ```powershell
 git submodule update --init --recursive
 ```
 
-### 2. 安装 vcpkg 依赖
+### 2. Install vcpkg Dependencies
 
 ```powershell
 vcpkg install `
@@ -93,113 +93,113 @@ vcpkg install `
 vcpkg integrate install
 ```
 
-`3rdparty/vcpkg-ports/webview2` 固定了 WebView2 SDK 版本。
+`3rdparty/vcpkg-ports/webview2` pins the WebView2 SDK version.
 
-### 3. 配置 corehost CMake 工程
+### 3. Configure the corehost CMake Project
 
-`external/console/corehost` 子模块中的 VS 工程在 CMake 配置阶段生成，不随仓库提交：
+The Visual Studio projects under the `external/console/corehost` submodule are generated by CMake and are not committed to the repository:
 
 ```powershell
 pwsh -NoProfile -ExecutionPolicy Bypass -File scripts\configure_corehost.ps1
 ```
 
-脚本会自动查找 Visual Studio 与 Windows SDK 中的 `dxc.exe`，并将 `PRETTYTEXT_BIN_DIR` 指向主仓库的 `bin` 目录。也可以显式指定 CMake 路径：
+The script locates Visual Studio and `dxc.exe` from the Windows SDK, and points `PRETTYTEXT_BIN_DIR` at the main repository's `bin` directory. You can also pass an explicit CMake path:
 
 ```powershell
 pwsh -NoProfile -ExecutionPolicy Bypass -File scripts\configure_corehost.ps1 -Cmake "C:\path\to\cmake.exe"
 ```
 
-### 4. 编译
+### 4. Build
 
 ```powershell
-# 写入版本头文件（版本号格式为 x.y.z.n）
+# Write the version header (version format: x.y.z.n)
 python scripts\build_prettytext.py 0.7.5.390
 
-# 使用 VS 2022 的 MSBuild 构建 Release x64
+# Build Release x64 with VS 2022 MSBuild
 msbuild build\PrettyText_New.slnx /t:Rebuild /p:Configuration=FinalRelease /p:Platform=x64 /m
 ```
 
-生成产物位于 `bin\FinalRelease\x64`。也可以直接用 Visual Studio 2022 打开 `build\PrettyText_New.slnx`，选择 `FinalRelease | x64` 构建。
+Build outputs go to `bin\FinalRelease\x64`. You can also open `build\PrettyText_New.slnx` in Visual Studio 2022 and build the `FinalRelease | x64` configuration.
 
-### 5. 打包发布
+### 5. Package a Release
 
 ```powershell
-# 收集第三方运行时 DLL、CRT 与 corehost 的 conpty_inproc.dll
+# Collect third-party runtime DLLs, CRT DLLs, and corehost's conpty_inproc.dll
 python scripts\stage_runtime_deps.py --config FinalRelease
 
-# 整理公开版发布目录 release\PrettyText
+# Prepare the public release folder release\PrettyText
 python scripts\release_to_github.py `
   --src_folder bin\FinalRelease\x64 `
   --version 0.7.5.390
 
-# 生成 Min / Full 安装包与便携版压缩包
+# Generate Min / Full installers and portable archives
 python scripts\release_prettytext.py 0.7.5.390 1 `
   --bin-path release\PrettyText `
   --no-latest --no-sync
 ```
 
-打包结果位于 `release\client\<version>\`：
+Packaged outputs are written to `release\client\<version>\`:
 
 - `prettytext_<version>_min.exe` / `prettytext_<version>_full.exe`
 - `prettytext_<version>_min_portable.zip` / `prettytext_<version>_full_portable.zip`
-- `config.json`、`release-note_<version>.txt`
+- `config.json`, `release-note_<version>.txt`
 
-### GitHub Actions 自动发布
+### GitHub Actions Release Workflow
 
-仓库内置 `.github/workflows/release.yml`，支持两种触发方式：
+The repository includes `.github/workflows/release.yml`, which can be triggered in two ways:
 
-1. 在 GitHub 页面进入 **Actions → Release → Run workflow**，填写版本号（如 `0.7.5.390`）。
-2. 推送形如 `v0.7.5.390` 的 tag：
+1. In GitHub, go to **Actions → Release → Run workflow** and enter a version (for example `0.7.5.390`).
+2. Push a tag such as `v0.7.5.390`:
 
    ```powershell
    git tag v0.7.5.390
    git push origin v0.7.5.390
    ```
 
-工作流会自动拉取子模块、安装 vcpkg 依赖、配置 corehost、构建 `FinalRelease | x64`、生成 Min/Full 安装包与便携版压缩包，并上传到 GitHub Release。
+The workflow checks out submodules recursively, installs vcpkg dependencies, configures corehost, builds `FinalRelease | x64`, generates Min/Full installers and portable archives, and uploads all assets to the GitHub Release.
 
-## 仓库结构
+## Repository Layout
 
 ```text
 prettytext/
-├── projects/                 # 应用与组件源码
-│   ├── PrettyText/           # 主程序壳层、窗口、托盘、WebView2 容器
-│   ├── PrettyUtils/          # 基础工具、Direct2D 渲染、Markdown、WebView 消息路由、R2 等
-│   ├── PrettyRes/            # 资源与多语言字符串
-│   ├── ElementUI/            # 基于 elements 的 UI 控件层
-│   ├── editor/               # 编辑器内核 EditorModel 与 EditorApp
-│   ├── CleanupShared/        # 磁盘清理共享策略
-│   └── ...                   # 截图、取色器、文件索引服务等
-├── include/                  # 公共头文件、版本头、第三方单头文件
-├── external/                 # Git 子模块
-│   ├── zprettyui/            # UI 相关代码与 elements 依赖
-│   ├── contour/              # 终端模拟器（contour fork）
-│   └── console/corehost/     # Windows Terminal / ConPTY 后端
-├── 3rdparty/                 # 第三方源码、tree-sitter 语法、vcpkg overlay ports、预编译运行库
-├── build/                    # PrettyText_New.slnx 与 MSBuild props
-├── install/                  # NSIS 安装脚本、图标、运行时许可说明
-├── scripts/                  # 构建、打包、发布与版本脚本
-├── docs/                     # 设计与功能文档
-├── webapp/                   # 独立仓库：内置 Web 应用（本地工作区可选，不参与桌面构建）
-├── backend/                  # 独立后端仓库（本地工作区可选，不参与桌面构建）
-└── web/                      # 独立站点仓库（本地工作区可选，不参与桌面构建）
+├── projects/                 # Application and component sources
+│   ├── PrettyText/           # Main shell, windows, tray, WebView2 container
+│   ├── PrettyUtils/          # Utilities, Direct2D rendering, Markdown, WebView routing, R2, etc.
+│   ├── PrettyRes/            # Resources and localized strings
+│   ├── ElementUI/            # UI controls built on elements
+│   ├── editor/               # Editor core EditorModel and EditorApp
+│   ├── CleanupShared/        # Shared disk-cleanup policies
+│   └── ...                   # Screenshot, color picker, file index service, etc.
+├── include/                  # Public headers, version header, third-party single headers
+├── external/                 # Git submodules
+│   ├── zprettyui/            # UI-related code and elements dependency
+│   ├── contour/              # Terminal emulator (contour fork)
+│   └── console/corehost/     # Windows Terminal / ConPTY backend
+├── 3rdparty/                 # Third-party sources, tree-sitter grammars, vcpkg overlay ports, prebuilt runtimes
+├── build/                    # PrettyText_New.slnx and MSBuild props
+├── install/                  # NSIS installer script, icons, runtime license notice
+├── scripts/                  # Build, packaging, release, and version scripts
+├── docs/                     # Design and feature documents
+├── webapp/                   # Separate repo: bundled web apps (optional local workspace, not part of desktop build)
+├── backend/                  # Separate backend repo (optional local workspace, not part of desktop build)
+└── web/                      # Separate site repo (optional local workspace, not part of desktop build)
 ```
 
-> 注：`webapp/`、`backend/`、`web/` 是独立 Git 仓库，已从主仓库忽略；仅桌面主程序源码发布在本仓库中。
+> Note: `webapp/`, `backend/`, and `web/` are independent Git repositories ignored by the main repository. Only the desktop application sources are published in this repository.
 
-## 子模块
+## Submodules
 
-主仓库构建依赖以下公开子模块，默认分支均为 `main`：
+The main build depends on the following public submodules (all use `main` as the default branch):
 
-- [zprettytext/zprettyui](https://github.com/zprettytext/zprettyui) — UI 组件与 elements 集成
-- [zprettytext/contour](https://github.com/zprettytext/contour) — 终端模拟器
-- [zprettytext/corehost](https://github.com/zprettytext/corehost) — ConPTY / corehost 后端
+- [zprettytext/zprettyui](https://github.com/zprettytext/zprettyui) — UI components and elements integration
+- [zprettytext/contour](https://github.com/zprettytext/contour) — terminal emulator
+- [zprettytext/corehost](https://github.com/zprettytext/corehost) — ConPTY / corehost backend
 
-`webapp` 独立发布在 [zprettytext/webapp](https://github.com/zprettytext/webapp)。
+The web apps are published separately at [zprettytext/webapp](https://github.com/zprettytext/webapp).
 
-## 说明与致谢
+## Notes and Credits
 
-- 终端能力基于 contour 及其依赖项目，ConPTY 后端基于 Windows Terminal / corehost 相关开源实现。
-- UI 控件与布局使用了 elements、yoga 等开源项目；语法高亮基于 tree-sitter 及社区 grammar；Markdown 渲染基于 md4c 等项目。
-- 第三方组件的版权与许可归各自作者所有，详见对应源码目录中的 LICENSE 文件。
-- 发布包使用 GitHub Actions 自动构建；如需启用代码签名或同步到自建更新服务器，请在仓库 Secrets 中配置证书与部署凭据后扩展 `release.yml`。
+- Terminal support is based on contour and its dependencies; the ConPTY backend is based on Windows Terminal / corehost open-source implementations.
+- UI controls and layout use elements, yoga, and other open-source projects; syntax highlighting uses tree-sitter and community grammars; Markdown rendering uses md4c and related projects.
+- Copyrights and licenses of third-party components belong to their respective authors. See the LICENSE files in the corresponding source directories.
+- Release packages are built automatically with GitHub Actions. To enable code signing or synchronization to a self-hosted update server, configure certificates and deployment credentials in repository Secrets and extend `release.yml`.
